@@ -1,0 +1,33 @@
+{
+  "auto_mode": false,
+  "max_depth_symbols": 10,
+  "locked_symbols": [
+    "RELIANCE",
+    "HDFCBANK",
+    "ICICIBANK",
+    "SBIN",
+    "INFY",
+    "TCS",
+    "AXISBANK",
+    "KOTAKBANK",
+    "BAJFINANCE",
+    "MARUTI"
+  ],
+  "manual_symbols": [],
+  "auto_promoted_symbols": [
+    "NSE_EQ|INE0BX301013",
+    "NSE_EQ|INE317I01021",
+    "NSE_EQ|INE232I01014",
+    "NSE_EQ|INE684F01012",
+    "NSE_EQ|INE0GGX23010",
+    "NSE_EQ|INE0JVO01026"
+  ],
+  "auto_promoted_confidence": {
+    "NSE_EQ|INE0BX301013": 33.86,
+    "NSE_EQ|INE317I01021": 31.97,
+    "NSE_EQ|INE232I01014": 26.39,
+    "NSE_EQ|INE684F01012": 24.59,
+    "NSE_EQ|INE0GGX23010": 23.33,
+    "NSE_EQ|INE0JVO01026": 19.3
+  }
+}

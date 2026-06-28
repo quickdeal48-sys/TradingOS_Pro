@@ -1,0 +1,698 @@
+{
+  "generated_at": "2026-05-23 19:14:35 IST",
+  "project_root": "/mnt/e/Trading/TradingOS_Pro",
+  "critical_files": {
+    "core/orchestrator.py": {
+      "sha256": "a7712f04df7b2693301fbda79513645cbcca9de84f83e01c023d62faef568f98",
+      "size": 8268,
+      "modified": "2026-05-20 09:28:03"
+    },
+    "ingestion/upstox_ws_engine.py": {
+      "sha256": "b947a9565e67285bb4fbc267865d85102696cf0c5d02c345624209b227374e77",
+      "size": 28651,
+      "modified": "2026-05-22 17:46:28"
+    },
+    "ingestion/upstox_orderflow_ws_engine.py": {
+      "sha256": "b9c5a93c3dafd82fc8e62b5b2d04805da5bd36a57fc0e04ceb2f7262ae8b3b0e",
+      "size": 20118,
+      "modified": "2026-05-21 15:11:06"
+    },
+    "intelligence/rank_signals.py": {
+      "sha256": "12c078e8fb88e503c7cad82ddccd1a7b492b52a71e9810b54003946c0228d06b",
+      "size": 3962,
+      "modified": "2026-05-22 13:58:11"
+    },
+    "intelligence/rank_signals_pro.py": {
+      "sha256": "7a84960cb41a2141ea3eedb35aded086efcc4c33b067fffdd2032ea9775bec3f",
+      "size": 10697,
+      "modified": "2026-05-22 14:45:03"
+    },
+    "intelligence/signal_builder_pro.py": {
+      "sha256": "98e2b129a1ec1636543599c0050f67289f0f15466a143eaf2c98f4dff5efbbe2",
+      "size": 12161,
+      "modified": "2026-05-22 18:16:19"
+    },
+    "intelligence/pro_rank_scheduler.py": {
+      "sha256": "30482b0ae9278d2e8f7103e6642bf00645001b24a1a8a01fc812d7ffcd0fffbc",
+      "size": 2216,
+      "modified": "2026-05-22 14:49:07"
+    },
+    "execution/paper_executor.py": {
+      "sha256": "e6e260872612cf64842ed688b4ad93f1b8475e31569ab94e8a71171edc51d06d",
+      "size": 10756,
+      "modified": "2026-05-08 15:09:45"
+    },
+    "execution/exit_engine.py": {
+      "sha256": "214dde3fbea342fadd2ac3a1fae05c794561b588a2de07db06261af3f3e799ea",
+      "size": 5618,
+      "modified": "2026-05-01 20:40:44"
+    },
+    "portfolio/risk_engine.py": {
+      "sha256": "d6955c90550ccee25f1b7c59da03b1d90018bef503462afc3d772f1e83782ceb",
+      "size": 4263,
+      "modified": "2026-04-27 15:15:16"
+    },
+    "ui/alert_router.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "modified": "2026-04-25 10:39:03"
+    }
+  },
+  "all_files": {
+    "24_dhan_ws_BATCH_v3_engine_SAFE.py": {
+      "sha256": "d292a91596ad63015b1c9bb08777f54f6b98d661459954ac5ebc636e045aaec4",
+      "size": 24014,
+      "modified": "2026-05-06 15:35:13"
+    },
+    "TRADING_REQUIREMENTS.md": {
+      "sha256": "2e059369651e50cbd1f34cf4fb6b8c1ed272bf8b500a2e80070febd4f0f9dbdc",
+      "size": 562,
+      "modified": "2026-05-21 21:03:52"
+    },
+    "TradingOS_START.bat": {
+      "sha256": "7bb29877e16202b3298c700e18027581963d5c5171d1772f9409091562b5307f",
+      "size": 732,
+      "modified": "2026-05-21 09:22:06"
+    },
+    "TradingOS_STOP.bat": {
+      "sha256": "a64179fa639137eece80f7a944cf69723be0e9f0835bc4cfe91fd09d9de48b14",
+      "size": 972,
+      "modified": "2026-05-21 08:43:41"
+    },
+    "TradingOS_UI_Launcher.bat": {
+      "sha256": "18068b07bde919ff59769397b37d0eb5bf806926c4fbc52d91741efd56085dc2",
+      "size": 1013,
+      "modified": "2026-05-21 08:49:20"
+    },
+    "alerts/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "modified": "2026-04-27 12:05:17"
+    },
+    "alerts/telegram_alerts.py": {
+      "sha256": "bca6f92541cdf614ae3d91d1f9b5b15d9e6cbd93b7381fa9ff33ca394fce030a",
+      "size": 1270,
+      "modified": "2026-04-27 12:05:30"
+    },
+    "alerts/telegram_smart.py": {
+      "sha256": "0c27909a73b5c25cbb81ff5842015573c2c5755b4d7162777df5fd1eeec54859",
+      "size": 3080,
+      "modified": "2026-05-01 23:54:15"
+    },
+    "analytics/absorption_detector.py": {
+      "sha256": "c90a7b9b9033de6d6ed693e957aef495e5cea12d8cc061600cc74d84790ad325",
+      "size": 6130,
+      "modified": "2026-05-19 14:36:45"
+    },
+    "analytics/imbalance_engine.py": {
+      "sha256": "9a0e024428e0c9d3b56c2095073e5767fa575a9e800060f828b62de8ad6c2e0c",
+      "size": 5656,
+      "modified": "2026-05-19 14:09:20"
+    },
+    "analytics/orderflow_fusion_engine.py": {
+      "sha256": "e05a2aaa5c13ba9b71113a2c66ef2cb8f8876c228027ab1be1b36b985cd9e33a",
+      "size": 7264,
+      "modified": "2026-05-19 15:16:05"
+    },
+    "analytics/performance_report.py": {
+      "sha256": "f1a12030f2773c0824db9b9c796a47f7d8340c2689700f3f6bf61c8fe02f4f79",
+      "size": 2344,
+      "modified": "2026-04-25 22:27:21"
+    },
+    "analytics/spoof_detector.py": {
+      "sha256": "0d37dc83efbd205a045fde65e07f3cb242a8bdb79fd7923f6fdcfc9b4966d36c",
+      "size": 6772,
+      "modified": "2026-05-19 14:49:03"
+    },
+    "analytics/stacked_liquidity_engine.py": {
+      "sha256": "30e01995f55f17e3acabfc3501b2e3a11a8128de602d662923f59829f983f4e5",
+      "size": 6157,
+      "modified": "2026-05-19 15:07:01"
+    },
+    "build_nse_equity_master.py": {
+      "sha256": "d36c5ec71706c4b6460b1439aa64fe993c43722c66944da18db934349a44d2e1",
+      "size": 1463,
+      "modified": "2026-05-02 17:18:46"
+    },
+    "build_smart_400_universe.py": {
+      "sha256": "de4ae3d88aed04e52aeb8eeeaf328df4507b65a7e2e1efbc9373b6b24c5cbc31",
+      "size": 2936,
+      "modified": "2026-05-02 17:47:20"
+    },
+    "build_trading_universe_pro.py": {
+      "sha256": "a38761325c7e832dbfddc132958e739cb8a066e29b2d1b14bf98cef85b983d2d",
+      "size": 3415,
+      "modified": "2026-05-02 17:30:34"
+    },
+    "cache/nse_equity_2y_clean_checkpoint.json": {
+      "sha256": "ed8533e02fe9e5e22f385825b89f790854c53e3bd9081affd72676f1e7bdc8e8",
+      "size": 41513652,
+      "modified": "2026-05-16 01:29:15"
+    },
+    "cache/nse_feb_apr_checkpoint.json": {
+      "sha256": "b5bd7e1837e59bb0faad6542050b7ebdbf8b7bee4b3b0b2e06b79066a680a880",
+      "size": 2772220,
+      "modified": "2026-05-12 19:02:37"
+    },
+    "cache/upstox_gap_repair_checkpoint.json": {
+      "sha256": "61ce236455174ed3799148a9ab7d39b8d11a57f65bf25ce117a7140c3dd54c48",
+      "size": 1850640,
+      "modified": "2026-05-12 17:14:48"
+    },
+    "check_raw_universe.py": {
+      "sha256": "f5a278e07b4fd2aeeb2ce74eb8329c06181ddaea1ff7b914fef26ad3f5bc5f2a",
+      "size": 1717,
+      "modified": "2026-05-02 22:29:06"
+    },
+    "clean_and_load_dhan_master.py": {
+      "sha256": "32ed810d79910f26175dece1164b585061f30294d58fb7ab337acecb2e5be7a7",
+      "size": 1306,
+      "modified": "2026-04-27 18:23:19"
+    },
+    "config/env.py": {
+      "sha256": "a9a4fbcb31013ca4949232e574b1658f358463424156f7b0065814e6c596b960",
+      "size": 1339,
+      "modified": "2026-04-27 11:21:39"
+    },
+    "config/market_calendar.py": {
+      "sha256": "12309ac7510e17f9104aa4345aab0fcb3149b6994a518618051592d49741b8b6",
+      "size": 647,
+      "modified": "2026-04-27 06:34:57"
+    },
+    "control_flags.json": {
+      "sha256": "fe9ce0687eb45a80dbcf9321429b16e6115677d3e0e3823c5f474e055be40bdc",
+      "size": 113,
+      "modified": "2026-04-28 23:04:07"
+    },
+    "core/db.py": {
+      "sha256": "f44755c6877a5b399203d29a1a8e9a5db79d791d4d3b4acf1a3c4e2d0f44bade",
+      "size": 205,
+      "modified": "2026-04-25 11:02:35"
+    },
+    "core/logging_utils.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "modified": "2026-04-25 10:39:03"
+    },
+    "core/ohlc_engine.py": {
+      "sha256": "9210135472cc9c35e1aa4076e5d6adcd9441cc93bb2281b45d5a2a4e1626ab5d",
+      "size": 2041,
+      "modified": "2026-05-04 13:49:05"
+    },
+    "core/orchestrator.py": {
+      "sha256": "a7712f04df7b2693301fbda79513645cbcca9de84f83e01c023d62faef568f98",
+      "size": 8268,
+      "modified": "2026-05-20 09:28:03"
+    },
+    "core/orchestrator_backup_v1.py": {
+      "sha256": "c775757d83ff4f390acdd43773e026927dd2efa2d7c99a4d65902b4d305152c3",
+      "size": 4934,
+      "modified": "2026-05-19 20:47:36"
+    },
+    "core/orchestrator_tmux_auto.py": {
+      "sha256": "d55c157809b5ca27f8c6fbd48acb027c35c77fef5ff722cb5d0e1b7ebae4546a",
+      "size": 7253,
+      "modified": "2026-05-08 18:46:37"
+    },
+    "core/scheduler.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "modified": "2026-04-25 10:39:03"
+    },
+    "core/watchdog.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "modified": "2026-04-25 10:39:03"
+    },
+    "create_bse_cash_eod.sql": {
+      "sha256": "48577e3dbdc382f1724d5b48dd904a8a355c33eb2a64b646213aaf8b68b8b8fa",
+      "size": 789,
+      "modified": "2026-05-10 13:51:04"
+    },
+    "create_eod_vwap_delivery.sql": {
+      "sha256": "b8eb6084a5036ca00912a56f10a9555f062d95457d213e5db6a6ca4829c1330f",
+      "size": 894,
+      "modified": "2026-05-10 16:29:11"
+    },
+    "create_equity_adjusted_daily.sql": {
+      "sha256": "910a7c02b5c1063d2c2564f8ad3d208cc312a2197f5762da95fe328f8ccbe939",
+      "size": 610,
+      "modified": "2026-05-10 16:09:43"
+    },
+    "create_index_daily.sql": {
+      "sha256": "b8b84a5f8bfb31a46921d63a92d4de034af3c680b18f4a28de8e17ac346dd125",
+      "size": 600,
+      "modified": "2026-05-10 17:10:39"
+    },
+    "create_instrument_master.sql": {
+      "sha256": "93899c52597c8201e416a9cd1b84a8409f3e44c04f23e235e1d516daaa1fc204",
+      "size": 863,
+      "modified": "2026-05-10 15:05:12"
+    },
+    "create_kite_1m_load_log.sql": {
+      "sha256": "ca357d953765992fc086fe504e5b609bae591774ce5c36ab24a5256aed78187c",
+      "size": 304,
+      "modified": "2026-05-10 21:23:30"
+    },
+    "create_mcx_eod.sql": {
+      "sha256": "6c3d15310a32d03f91ab3ca87d2a7328345629c187fd38fd0064a65f0be475b5",
+      "size": 993,
+      "modified": "2026-05-10 13:34:09"
+    },
+    "create_ml_features_table.sql": {
+      "sha256": "ea657c5017c559a0dc13dcca0face85b6c8da0cfa7859149e302dd535ed2748d",
+      "size": 920,
+      "modified": "2026-05-10 11:29:26"
+    },
+    "create_nse_cash_eod.sql": {
+      "sha256": "4f5687e325f1a86fd1986f80cc2b6fe7ab5349876bf2adc8c58f0f7fdfa6cd1d",
+      "size": 762,
+      "modified": "2026-05-10 11:54:52"
+    },
+    "create_nse_fo_eod.sql": {
+      "sha256": "8cea0102923870ee99bef6afd102fe4a6001d2b0a57a74e7bd64604476e14172",
+      "size": 961,
+      "modified": "2026-05-10 12:41:12"
+    },
+    "dashboard/active_watchlist.json": {
+      "sha256": "c1512e512757b347052e49e5b9386bbefc783a1a05b59656f3c6d4358a6e9660",
+      "size": 684,
+      "modified": "2026-05-21 18:17:37"
+    },
+    "dashboard/live_orderflow_dashboard.py": {
+      "sha256": "02af388e48c8bb406a1b8f58bec3319efa098a93dd86ce40afaec0438cc77628",
+      "size": 7739,
+      "modified": "2026-05-21 11:49:22"
+    },
+    "dashboard/live_orderflow_dashboard_phase1_backup.py": {
+      "sha256": "7287ae1a7e4dc5d25c05ff5cdc9396b398cbb230462105a02dc34ab031a07570",
+      "size": 5684,
+      "modified": "2026-05-21 11:48:14"
+    },
+    "engines/ltp_activity_ranker.py": {
+      "sha256": "1cf1b67594bafe4864c3a1ae0ff3f70c242069ed609882c6c75a23d0336e0146",
+      "size": 6105,
+      "modified": "2026-05-21 14:35:30"
+    },
+    "engines/ltp_activity_ranker_backup_v1.py": {
+      "sha256": "224433f0cc0d30c8df9b799df0fe6cec3df08529edf02c0248572a1a18688628",
+      "size": 6253,
+      "modified": "2026-05-21 14:19:44"
+    },
+    "engines/upstox_ltpc_activity_ranker.py": {
+      "sha256": "337b083dcc902f5ff6d27ef746ee201039d8c1ebc35ba2b73180507615eac148",
+      "size": 5354,
+      "modified": "2026-05-21 14:52:10"
+    },
+    "engines/upstox_market_ranker.py": {
+      "sha256": "74d5ba00760b94cb5196a52aec0d43c6b2bd231b2ee35c6859d8fd9c95f1dc57",
+      "size": 12902,
+      "modified": "2026-05-22 08:52:01"
+    },
+    "engines/upstox_market_ranker_backup_phase2g.py": {
+      "sha256": "c8f2e1f8eb5fdabc35e0ad3780427dd5bc12ead92a8f4f9fd28a026b99167d4b",
+      "size": 10513,
+      "modified": "2026-05-21 17:48:38"
+    },
+    "engines/upstox_market_ranker_backup_phase2h.py": {
+      "sha256": "275d8bb1df49555d44229d911e4d952933670b897bcaddab5979877a90514f2b",
+      "size": 12621,
+      "modified": "2026-05-21 17:57:08"
+    },
+    "engines/upstox_market_ranker_backup_tier1.py": {
+      "sha256": "59f992ca19f7c85b420be47b66a4e368164c41d1048d4b9f60d0cdd42f626654",
+      "size": 8599,
+      "modified": "2026-05-21 17:13:05"
+    },
+    "eod/daily_eod_orchestrator.py": {
+      "sha256": "d885399734326d377f1fc69b80a9ea0b796258f475f1b49b82eecb2514f83de4",
+      "size": 9529,
+      "modified": "2026-05-18 10:59:19"
+    },
+    "eod/eod_master_pipeline.py": {
+      "sha256": "3bcc30c9510b147bb43dd245d3ea15afc6881b50213cd5689fa7c6d89c36f703",
+      "size": 9536,
+      "modified": "2026-05-16 15:18:32"
+    },
+    "eod/load_official_udiff.py": {
+      "sha256": "d2d9fcfdb7137376552a167d86e32f2f368fd13a8386288aa7b6a3ce905804b0",
+      "size": 9729,
+      "modified": "2026-05-16 14:55:59"
+    },
+    "eod/official_eod_downloader.py": {
+      "sha256": "8064e3af3cb4379bad08a0897da7e2a097acaf79ee9e764bcf12abc3005d945e",
+      "size": 5350,
+      "modified": "2026-05-16 14:29:30"
+    },
+    "execution/execution_worker.py": {
+      "sha256": "7f5b2109f1f247ababbf5f0f693b356f591997be5132349dc03c9ba982812eb2",
+      "size": 2340,
+      "modified": "2026-04-30 16:14:57"
+    },
+    "execution/exit_engine.py": {
+      "sha256": "214dde3fbea342fadd2ac3a1fae05c794561b588a2de07db06261af3f3e799ea",
+      "size": 5618,
+      "modified": "2026-05-01 20:40:44"
+    },
+    "execution/order_router.py": {
+      "sha256": "95f204e8ee2f59bd3cdb62dc074708f85c9a82287ca6d871af24f7d89c078274",
+      "size": 6090,
+      "modified": "2026-04-27 19:40:29"
+    },
+    "execution/paper_executor.py": {
+      "sha256": "e6e260872612cf64842ed688b4ad93f1b8475e31569ab94e8a71171edc51d06d",
+      "size": 10756,
+      "modified": "2026-05-08 15:09:45"
+    },
+    "features/feature_intraday.py": {
+      "sha256": "42222e6097464d131f4cc936b1d106c7829a8735bd9c0192b86876b623ca8aaf",
+      "size": 2238,
+      "modified": "2026-04-26 07:56:17"
+    },
+    "features/feature_intraday_backfill.py": {
+      "sha256": "3a3dbf60e6c38393d0b65937955d03d6438e04bcda20752e977e786d90e57303",
+      "size": 2713,
+      "modified": "2026-04-28 10:16:24"
+    },
+    "features/orderflow_engine.py": {
+      "sha256": "21240032f70537b06833f62f022b9c22acee4c3bc5daac1444d6e7b4d21783f2",
+      "size": 15589,
+      "modified": "2026-05-05 22:45:42"
+    },
+    "features/worldquant_20_alpha_engine.py": {
+      "sha256": "c0988dcb552fd46edd160401f02391e3441c90284480bec6d4830676c3d30bc4",
+      "size": 9672,
+      "modified": "2026-05-14 07:13:04"
+    },
+    "infra/telegram_alerts.py": {
+      "sha256": "d1a52674cc5fdf66161ba09bc31ccd8b0cae899c600f3d0d1d356d118eb325be",
+      "size": 698,
+      "modified": "2026-04-30 13:19:15"
+    },
+    "ingestion/dhan_depth20_worker.py": {
+      "sha256": "4578638dc9728d2be74cdcffa2922e012069b345c7dc9f39590ec57cd63ef4e6",
+      "size": 1840,
+      "modified": "2026-05-11 18:34:44"
+    },
+    "ingestion/dhan_multi_ws_batch_engine.py": {
+      "sha256": "a86e0faf5b1070e0b8ae3f8d26ba8f548baf2f504c72265f2e34b124ff11e50f",
+      "size": 27582,
+      "modified": "2026-05-08 12:56:31"
+    },
+    "ingestion/dhan_ws_batch_engine.py": {
+      "sha256": "35d20290113ddf5d33c6c2a0e319af77cced75007cbb2d406e47cda56f6643b6",
+      "size": 26788,
+      "modified": "2026-05-18 14:07:53"
+    },
+    "ingestion/dhan_ws_batch_engine_WORKING.py": {
+      "sha256": "a475fc8cf7fd9078f6761d228e8dd82f8226c35ab23ed3fba872dc60c6228e10",
+      "size": 24016,
+      "modified": "2026-05-07 11:08:44"
+    },
+    "ingestion/dhan_ws_engine.py": {
+      "sha256": "4601fe1a10bd8cb2089e0ef54d142671e61909a86208c7cd40ebf25b8a17b6cb",
+      "size": 23682,
+      "modified": "2026-05-07 08:42:12"
+    },
+    "ingestion/dhan_ws_engine_test.py": {
+      "sha256": "0449854390c064a2e8d5d11c1ec02b41676a583dc989d43f917b13359d376fac",
+      "size": 3488,
+      "modified": "2026-05-05 13:59:32"
+    },
+    "ingestion/find_bad_instruments.py": {
+      "sha256": "9990c0bf199ab6131654f376ff8ec53c1ce74e39bfdba004851cdfc26bf828d2",
+      "size": 2190,
+      "modified": "2026-05-05 13:50:58"
+    },
+    "ingestion/load_dhan_env.py": {
+      "sha256": "0e27e4e9e5002a01f40132db66af0f671e70544726582f9a17c0be53419e50c2",
+      "size": 367,
+      "modified": "2026-04-27 09:49:56"
+    },
+    "ingestion/preused_dhan_ws_batch_engine.py": {
+      "sha256": "d292a91596ad63015b1c9bb08777f54f6b98d661459954ac5ebc636e045aaec4",
+      "size": 24014,
+      "modified": "2026-05-07 15:43:07"
+    },
+    "ingestion/replay_engine.py": {
+      "sha256": "f5ae15e8c3341a53fb1c5119d4fe0bb8ded52f1ba42426cd7f66aa0e56166b7c",
+      "size": 1515,
+      "modified": "2026-04-26 08:04:41"
+    },
+    "ingestion/tick_store.py": {
+      "sha256": "15aa8921765173b2513f3c2abb5cbcba9b968b89cb44330b853bf8967f4c4207",
+      "size": 871,
+      "modified": "2026-05-01 09:44:31"
+    },
+    "ingestion/upstox_orderflow_ws_engine.py": {
+      "sha256": "b9c5a93c3dafd82fc8e62b5b2d04805da5bd36a57fc0e04ceb2f7262ae8b3b0e",
+      "size": 20118,
+      "modified": "2026-05-21 15:11:06"
+    },
+    "ingestion/upstox_orderflow_ws_engine_backup_hybrid_v3.py": {
+      "sha256": "cf2a965660db90b7e0170c1eea80920875becc18b3758192c8b1d60e12eee07f",
+      "size": 16142,
+      "modified": "2026-05-21 15:09:52"
+    },
+    "ingestion/upstox_orderflow_ws_engine_backup_phase2b.py": {
+      "sha256": "3729d30728c39a9eedc1d7da806328c8f87ac6d4eaccf1af637f6ab7fc1da213",
+      "size": 9986,
+      "modified": "2026-05-21 12:38:31"
+    },
+    "ingestion/upstox_ws_engine.py": {
+      "sha256": "b947a9565e67285bb4fbc267865d85102696cf0c5d02c345624209b227374e77",
+      "size": 28651,
+      "modified": "2026-05-22 17:46:28"
+    },
+    "ingestion/upstox_ws_engine_backup_20260522_1301.py": {
+      "sha256": "0ad330f65ab8206d4bba9dd087a7599ec124d97c00285c567c584b5588ebc42f",
+      "size": 28084,
+      "modified": "2026-05-22 13:01:47"
+    },
+    "ingestion/upstox_ws_engine_backup_before_market_harden_20260522_1647.py": {
+      "sha256": "0ad330f65ab8206d4bba9dd087a7599ec124d97c00285c567c584b5588ebc42f",
+      "size": 28084,
+      "modified": "2026-05-22 16:47:19"
+    },
+    "ingestion/upstox_ws_engine_backup_before_market_harden_20260522_1649.py": {
+      "sha256": "0ad330f65ab8206d4bba9dd087a7599ec124d97c00285c567c584b5588ebc42f",
+      "size": 28084,
+      "modified": "2026-05-22 16:49:55"
+    },
+    "ingestion/upstox_ws_engine_backup_market_harden_20260522_1714.py": {
+      "sha256": "0ad330f65ab8206d4bba9dd087a7599ec124d97c00285c567c584b5588ebc42f",
+      "size": 28084,
+      "modified": "2026-05-22 17:14:32"
+    },
+    "ingestion/upstox_ws_engine_hardened.py": {
+      "sha256": "e08f8dbf64dcfafeff1f74980cc451634704d86dd215b2fa0c954d6d69cb0ca8",
+      "size": 27293,
+      "modified": "2026-05-22 16:43:44"
+    },
+    "intelligence/ml_rank_signals.py": {
+      "sha256": "25c487038a8b97fe9820f9930f8fae35906953318ad4422c3ee3726cc8b96181",
+      "size": 2529,
+      "modified": "2026-04-28 10:50:59"
+    },
+    "intelligence/pro_rank_scheduler.py": {
+      "sha256": "30482b0ae9278d2e8f7103e6642bf00645001b24a1a8a01fc812d7ffcd0fffbc",
+      "size": 2216,
+      "modified": "2026-05-22 14:49:07"
+    },
+    "intelligence/rank_signals.py": {
+      "sha256": "12c078e8fb88e503c7cad82ddccd1a7b492b52a71e9810b54003946c0228d06b",
+      "size": 3962,
+      "modified": "2026-05-22 13:58:11"
+    },
+    "intelligence/rank_signals_pro.py": {
+      "sha256": "7a84960cb41a2141ea3eedb35aded086efcc4c33b067fffdd2032ea9775bec3f",
+      "size": 10697,
+      "modified": "2026-05-22 14:45:03"
+    },
+    "intelligence/signal_builder_pro.py": {
+      "sha256": "98e2b129a1ec1636543599c0050f67289f0f15466a143eaf2c98f4dff5efbbe2",
+      "size": 12161,
+      "modified": "2026-05-22 18:16:19"
+    },
+    "learning/auto_learning.py": {
+      "sha256": "cdbea59521335e6a21b0137cc089087850a3fb678807db049453d8cb47e51297",
+      "size": 2313,
+      "modified": "2026-04-27 22:33:08"
+    },
+    "learning/backtest_engine.py": {
+      "sha256": "edfbec55c9978e964b9565892ee7180e47b73b25494a27e10f01c0b19bcd4240",
+      "size": 3317,
+      "modified": "2026-04-28 08:05:51"
+    },
+    "learning/trade_outcome_updater.py": {
+      "sha256": "abb60f90845384a40e4192eab5162fcd931b0a2acc01d0e24bbb9f3175fe13dd",
+      "size": 27,
+      "modified": "2026-04-25 10:41:09"
+    },
+    "learning/train_win_model.py": {
+      "sha256": "f36e26980a5fb78f11a81ee64a45f1b7854332c5a7451a5a7c91f22ec83de75f",
+      "size": 2352,
+      "modified": "2026-04-28 10:45:22"
+    },
+    "load_bse_bhavcopy.py": {
+      "sha256": "9c84289d9e3b8812c3fd053af3cb9414b39a6077ffcd32c3992322fef5d6ae05",
+      "size": 2458,
+      "modified": "2026-05-10 13:52:27"
+    },
+    "load_eod_vwap_delivery.py": {
+      "sha256": "06374c715427a9a025fb59907c33884d0adcd305d109ddca22899ac815427a1e",
+      "size": 5536,
+      "modified": "2026-05-10 16:40:53"
+    },
+    "load_equity_adjusted_daily.py": {
+      "sha256": "6e80c179cc0fce67e3efd64b694f9bb35f1a208bc1301da048d47c827c810884",
+      "size": 1931,
+      "modified": "2026-05-10 16:11:26"
+    },
+    "load_index_daily.py": {
+      "sha256": "bea15c80a2f9a7d37d44b8be0b5096a2c24fa3099fea49673a682083764d0bdb",
+      "size": 4604,
+      "modified": "2026-05-10 17:12:04"
+    },
+    "load_kite_1m_archive.py": {
+      "sha256": "f2780f1bd471113b90abdb068b5808b7e3f90e94c8e12498538bbfbb6c48427a",
+      "size": 5458,
+      "modified": "2026-05-10 21:25:14"
+    },
+    "load_latest_nse_bhavcopy.py": {
+      "sha256": "bf749c0dc5625edf9dd28e7c7a30766e0b14823238bcedbd605a3f20d6f23222",
+      "size": 2815,
+      "modified": "2026-05-10 12:15:23"
+    },
+    "load_mcx_bhavcopy.py": {
+      "sha256": "3d9c2400aa5eb87d732af8539c710f5e4885667cd76e22879a9c32e30685813d",
+      "size": 2623,
+      "modified": "2026-05-10 13:35:24"
+    },
+    "load_ml_features.py": {
+      "sha256": "3811e711b537af6fc08d2eef9442a85ad68dab946c0cc38e6c451ac7dcc1b5d5",
+      "size": 1870,
+      "modified": "2026-05-10 11:31:51"
+    },
+    "load_nse_bhavcopy.py": {
+      "sha256": "a28fbe80f97317552a542fc948c349c44121b6427f779c88abdd06dd56d5cde2",
+      "size": 2783,
+      "modified": "2026-05-10 11:57:04"
+    },
+    "load_nse_fo_bhavcopy.py": {
+      "sha256": "ee47312b6fd5730d3f30ca51b94fe72483cf77ab8ce1382040b6039cdfaaff29",
+      "size": 2535,
+      "modified": "2026-05-10 12:42:51"
+    },
+    "orchestrator.py": {
+      "sha256": "1b9392a13e09626f8a2ab5791abf3c18a50a8611441c96b26807645e08ad23b4",
+      "size": 7361,
+      "modified": "2026-05-03 10:33:10"
+    },
+    "portfolio/risk_engine.py": {
+      "sha256": "d6955c90550ccee25f1b7c59da03b1d90018bef503462afc3d772f1e83782ceb",
+      "size": 4263,
+      "modified": "2026-04-27 15:15:16"
+    },
+    "print_compact_universe.py": {
+      "sha256": "4019981a94642c17d7b4f937afa739c9188f6ece3108fb4ec5db7099d7e500c2",
+      "size": 807,
+      "modified": "2026-05-02 22:50:15"
+    },
+    "repair/build_nse_equity_2y_clean.py": {
+      "sha256": "751ab2849e9f126dae0e1f1a2b95e64a15732c18fd169339a1c9f313f5646b86",
+      "size": 19202,
+      "modified": "2026-05-16 01:28:29"
+    },
+    "repair/historical_gap_repair_upstox_prod.py": {
+      "sha256": "c5df7d26b5488c160548c471f1c39a9160c4749eaf018c750f177da06d39f056",
+      "size": 13699,
+      "modified": "2026-05-12 15:35:05"
+    },
+    "retry_failed_kite_1m.py": {
+      "sha256": "af5a0ed12590051778ab9aeece8a65bab9fc238ee69ea5ee1df83380fd01b57a",
+      "size": 7005,
+      "modified": "2026-05-11 01:36:37"
+    },
+    "signals/ohlc_signal_engine.py": {
+      "sha256": "bf0c8dda2733182deb494ec38eb15596451443f4c11e9b7cf2f530fdadbbc32b",
+      "size": 2015,
+      "modified": "2026-05-04 15:36:22"
+    },
+    "sql/create_orderbook_depth_30.sql": {
+      "sha256": "4675d587153647a71cc6302c8db43c30532ce23ad039b71fec22bd75bdad129f",
+      "size": 2417,
+      "modified": "2026-05-19 13:23:52"
+    },
+    "strategies/breakout.py": {
+      "sha256": "f9637b5dc625088b985424b5785c4e38190d6a2613736de11a9a9a0d8009e369",
+      "size": 3224,
+      "modified": "2026-04-27 12:50:39"
+    },
+    "strategies/signal_engine.py": {
+      "sha256": "c833b60709715183c1f63ef97829f9f2f1727fdfbfa52c550e00e33aa6f9de5b",
+      "size": 2648,
+      "modified": "2026-04-30 16:06:25"
+    },
+    "system_memory/build_system_memory.py": {
+      "sha256": "edf9c40c7819df42476281a4d17feafcb4ed6d6d552cb90048393e8d39000661",
+      "size": 18171,
+      "modified": "2026-05-23 19:08:40"
+    },
+    "test_telegram.py": {
+      "sha256": "d66b6b390eb024b4559c0cb417da449036f1e37d310af24ff91d6bc46dbf3095",
+      "size": 114,
+      "modified": "2026-04-30 09:56:24"
+    },
+    "tests/test_dhan_20depth.py": {
+      "sha256": "620764b6a2fbed53f7d6cce93841f9d057687d9ba97cdbcbe0ab93dcb5790ac8",
+      "size": 1864,
+      "modified": "2026-05-19 09:47:07"
+    },
+    "tests/test_dhan_depth20.py": {
+      "sha256": "995d03461f981137b8d750481944c7483e8de9ea6b4d0f6914d9f1adff7b0f2e",
+      "size": 1187,
+      "modified": "2026-05-19 10:15:15"
+    },
+    "tests/test_dhan_depth20_decode.py": {
+      "sha256": "1c2f7c5fc738dfb8aae9415025fd1b8e9c2630fb800e00774bb416d4ab198819",
+      "size": 2160,
+      "modified": "2026-05-19 10:38:13"
+    },
+    "tests/test_dhan_live.py": {
+      "sha256": "cd74663e0ec3ef379f492ddfe97bc587e9ad1bc6d815075fe258bbe918de11cb",
+      "size": 1093,
+      "modified": "2026-05-19 09:56:52"
+    },
+    "tests/test_upstox_depth30.py": {
+      "sha256": "943be440bdc77a70973663759932a437d1f25bdd68e3733891fbdf675af41f8f",
+      "size": 2063,
+      "modified": "2026-05-19 11:39:07"
+    },
+    "tests/test_upstox_depth30_direct.py": {
+      "sha256": "20e8de44b45872133bc06cab6155cda5f39cd7ae906c10045dd27ddbbf9e150e",
+      "size": 2442,
+      "modified": "2026-05-19 11:49:04"
+    },
+    "ui/alert_router.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "modified": "2026-04-25 10:39:03"
+    },
+    "ui/pnl_dashboard.py": {
+      "sha256": "4b9e90a62b97d830bff4f3d5619987503424014782f2dea8a96541ca140b77ac",
+      "size": 3207,
+      "modified": "2026-05-01 19:26:16"
+    },
+    "ui/streamlit_app.py": {
+      "sha256": "c181785e27df2413a63290612ad2305ff5357748cc1a048d5dcc53afddac3b7c",
+      "size": 2067,
+      "modified": "2026-04-25 22:53:35"
+    },
+    "utils/symbol_utils.py": {
+      "sha256": "f735eec7da3c3d9f4ba7aca81afbf680afa993dc5a9ac7e85c10f6b0993e913e",
+      "size": 333,
+      "modified": "2026-04-27 18:30:09"
+    }
+  }
+}

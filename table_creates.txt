@@ -1,0 +1,75 @@
+./01_build_symbol_master.py:    CREATE TABLE IF NOT EXISTS research.symbol_master (
+./06_load_sector_files.py:CREATE TABLE IF NOT EXISTS research.sector_import_v2
+./24_dhan_ws_BATCH_v3_engine_SAFE.py:    CREATE TABLE IF NOT EXISTS trading_os.ohlc_1m(
+./24_dhan_ws_BATCH_v3_engine_SAFE.py:    CREATE TABLE IF NOT EXISTS dhan_quote_state (
+./analytics/absorption_detector.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.{OUT_TABLE} (
+./analytics/imbalance_engine.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.{SIGNAL_TABLE} (
+./analytics/orderflow_fusion_engine.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.{OUT_TABLE} (
+./analytics/spoof_detector.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.{OUT_TABLE} (
+./analytics/stacked_liquidity_engine.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.{OUT_TABLE} (
+./backups/weekend_20260523/features/orderflow_engine.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.orderflow_1m (
+./backups/weekend_20260523/features/orderflow_engine.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.orderflow_signals (
+./backups/weekend_20260523/ingestion/dhan_multi_ws_batch_engine.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.ohlc_1m (
+./backups/weekend_20260523/ingestion/dhan_multi_ws_batch_engine.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.dhan_quote_state (
+./backups/weekend_20260523/ingestion/dhan_ws_batch_engine.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.ohlc_1m (
+./backups/weekend_20260523/ingestion/dhan_ws_batch_engine.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.dhan_quote_state (
+./backups/weekend_20260523/ingestion/dhan_ws_batch_engine_WORKING.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.ohlc_1m (
+./backups/weekend_20260523/ingestion/dhan_ws_batch_engine_WORKING.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.dhan_quote_state (
+./backups/weekend_20260523/ingestion/dhan_ws_engine.py:        CREATE TABLE IF NOT EXISTS trading_os_pro.ohlc_1m (
+./backups/weekend_20260523/ingestion/dhan_ws_engine.py:        CREATE TABLE IF NOT EXISTS trading_os_pro.dhan_quote_state (
+./backups/weekend_20260523/ingestion/preused_dhan_ws_batch_engine.py:    CREATE TABLE IF NOT EXISTS trading_os.ohlc_1m(
+./backups/weekend_20260523/ingestion/preused_dhan_ws_batch_engine.py:    CREATE TABLE IF NOT EXISTS dhan_quote_state (
+./backups/weekend_20260523/ingestion/upstox_orderflow_ws_engine.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.{LTPC_TABLE} (
+./backups/weekend_20260523/ingestion/upstox_ws_engine.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.ohlc_1m (
+./backups/weekend_20260523/ingestion/upstox_ws_engine.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.dhan_quote_state (
+./backups/weekend_20260523/ingestion/upstox_ws_engine_backup_20260522_1301.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.ohlc_1m (
+./backups/weekend_20260523/ingestion/upstox_ws_engine_backup_20260522_1301.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.dhan_quote_state (
+./backups/weekend_20260523/ingestion/upstox_ws_engine_backup_before_market_harden_20260522_1647.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.ohlc_1m (
+./backups/weekend_20260523/ingestion/upstox_ws_engine_backup_before_market_harden_20260522_1647.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.dhan_quote_state (
+./backups/weekend_20260523/ingestion/upstox_ws_engine_backup_before_market_harden_20260522_1649.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.ohlc_1m (
+./backups/weekend_20260523/ingestion/upstox_ws_engine_backup_before_market_harden_20260522_1649.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.dhan_quote_state (
+./backups/weekend_20260523/ingestion/upstox_ws_engine_backup_market_harden_20260522_1714.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.ohlc_1m (
+./backups/weekend_20260523/ingestion/upstox_ws_engine_backup_market_harden_20260522_1714.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.dhan_quote_state (
+./backups/weekend_20260523/ingestion/upstox_ws_engine_hardened.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.ohlc_1m (
+./backups/weekend_20260523/ingestion/upstox_ws_engine_hardened.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.dhan_quote_state (
+./backups/weekend_20260523/intelligence/rank_signals.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.signal_scores (
+./backups/weekend_20260523/intelligence/rank_signals_pro.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.signal_scores (
+./backups/weekend_20260523/intelligence/signal_builder_pro.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.trade_signals (
+./batch/full_daily_2657_ohlcv_refresh.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.{TABLE} (
+./batch/refresh_index_daily_full.py:            CREATE TABLE IF NOT EXISTS public.index_daily (
+./data_sources/morningstar/yahoo_adjusted_backfill.py:        CREATE TABLE IF NOT EXISTS research.equity_adj_eod_yahoo (
+./features/orderflow_engine.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.orderflow_1m (
+./features/orderflow_engine.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.orderflow_signals (
+./import_samco_research_warehouse_v2.py:    CREATE TABLE IF NOT EXISTS archive.ingestion_checkpoint (
+./ingestion/dhan_multi_ws_batch_engine.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.ohlc_1m (
+./ingestion/dhan_multi_ws_batch_engine.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.dhan_quote_state (
+./ingestion/dhan_ws_batch_engine.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.ohlc_1m (
+./ingestion/dhan_ws_batch_engine.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.dhan_quote_state (
+./ingestion/dhan_ws_batch_engine_WORKING.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.ohlc_1m (
+./ingestion/dhan_ws_batch_engine_WORKING.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.dhan_quote_state (
+./ingestion/dhan_ws_engine.py:        CREATE TABLE IF NOT EXISTS trading_os_pro.ohlc_1m (
+./ingestion/dhan_ws_engine.py:        CREATE TABLE IF NOT EXISTS trading_os_pro.dhan_quote_state (
+./ingestion/preused_dhan_ws_batch_engine.py:    CREATE TABLE IF NOT EXISTS trading_os.ohlc_1m(
+./ingestion/preused_dhan_ws_batch_engine.py:    CREATE TABLE IF NOT EXISTS dhan_quote_state (
+./ingestion/upstox_fetch_1m_backup.py:CREATE TABLE IF NOT EXISTS ohlc_intraday(
+./ingestion/upstox_fetch_1m_backup_PRE_DB_QUEUE.py:CREATE TABLE IF NOT EXISTS ohlc_intraday(
+./ingestion/upstox_orderflow_ws_engine.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.{LTPC_TABLE} (
+./ingestion/upstox_ws_engine.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.ohlc_1m (
+./ingestion/upstox_ws_engine.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.dhan_quote_state (
+./ingestion/upstox_ws_engine_backup_20260522_1301.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.ohlc_1m (
+./ingestion/upstox_ws_engine_backup_20260522_1301.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.dhan_quote_state (
+./ingestion/upstox_ws_engine_backup_before_market_harden_20260522_1647.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.ohlc_1m (
+./ingestion/upstox_ws_engine_backup_before_market_harden_20260522_1647.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.dhan_quote_state (
+./ingestion/upstox_ws_engine_backup_before_market_harden_20260522_1649.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.ohlc_1m (
+./ingestion/upstox_ws_engine_backup_before_market_harden_20260522_1649.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.dhan_quote_state (
+./ingestion/upstox_ws_engine_backup_market_harden_20260522_1714.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.ohlc_1m (
+./ingestion/upstox_ws_engine_backup_market_harden_20260522_1714.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.dhan_quote_state (
+./ingestion/upstox_ws_engine_hardened.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.ohlc_1m (
+./ingestion/upstox_ws_engine_hardened.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.dhan_quote_state (
+./intelligence/rank_signals.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.signal_scores (
+./intelligence/rank_signals_pro.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.signal_scores (
+./intelligence/signal_builder_pro.py:        CREATE TABLE IF NOT EXISTS {SCHEMA}.trade_signals (
+./patch_upstox_db_queue.py:CREATE TABLE IF NOT EXISTS ohlc_intraday(
+./patch_upstox_db_queue.py:CREATE TABLE IF NOT EXISTS ohlc_intraday(
+./repair/build_nse_equity_2y_clean.py:        CREATE TABLE IF NOT EXISTS {TARGET_TABLE}
+./repair_upstox_intraday_ohlcv.py:    CREATE TABLE IF NOT EXISTS {TABLE} (

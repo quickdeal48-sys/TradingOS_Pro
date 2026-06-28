@@ -1,0 +1,15 @@
+{
+  "version": "V2",
+  "target_date": "2026-05-22",
+  "workers": 2,
+  "batch_size": 100,
+  "cooldown_seconds": 45,
+  "total_universe": 2513,
+  "done": 2513,
+  "ok": 2513,
+  "failed": 0,
+  "candles_fetched": 854176,
+  "rows_inserted": 0,
+  "failures": [],
+  "generated_at": "2026-05-24 10:08:24 IST"
+}

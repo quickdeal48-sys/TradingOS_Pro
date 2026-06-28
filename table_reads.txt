@@ -1,0 +1,72 @@
+./alerts/telegram_smart.py:            FROM trading_os_pro.instrument_master
+./analytics/performance_report.py:        FROM trading_os_pro.trade_exits
+./analytics/performance_report.py:        FROM trading_os_pro.positions
+./analytics/performance_report.py:        FROM trading_os_pro.orders
+./backups/weekend_20260523/execution/exit_engine.py:        FROM trading_os_pro.positions
+./backups/weekend_20260523/execution/exit_engine.py:        FROM trading_os_pro.dhan_quote_state
+./backups/weekend_20260523/execution/exit_engine.py:            DELETE FROM trading_os_pro.positions
+./backups/weekend_20260523/execution/order_router.py:        FROM trading_os_pro.positions
+./backups/weekend_20260523/execution/order_router.py:        FROM trading_os_pro.feature_intraday
+./backups/weekend_20260523/execution/order_router.py:        FROM trading_os_pro.signals
+./backups/weekend_20260523/execution/order_router.py:        DELETE FROM trading_os_pro.positions
+./backups/weekend_20260523/execution/paper_executor.py:            FROM trading_os_pro.signals s
+./backups/weekend_20260523/execution/paper_executor.py:        FROM trading_os_pro.dhan_quote_state
+./backups/weekend_20260523/execution/paper_executor.py:        FROM trading_os_pro.ohlc_1m
+./backups/weekend_20260523/execution/paper_executor.py:        FROM trading_os_pro.positions
+./backups/weekend_20260523/execution/paper_executor.py:        FROM trading_os_pro.positions
+./backups/weekend_20260523/execution/paper_executor.py:        FROM trading_os_pro.positions
+./backups/weekend_20260523/execution/paper_executor.py:        FROM trading_os_pro.trade_cooldown
+./backups/weekend_20260523/features/feature_intraday_backfill.py:        FROM trading_os_pro.ohlc_1m
+./backups/weekend_20260523/features/worldquant_20_alpha_engine.py:    FROM trading_os_pro.ohlc_1m
+./backups/weekend_20260523/ingestion/replay_engine.py:    cur.execute("SELECT COUNT(*) FROM trading_os_pro.ohlc_1m_replay;")
+./backups/weekend_20260523/ingestion/replay_engine.py:        FROM trading_os_pro.ohlc_1m
+./backups/weekend_20260523/intelligence/ml_rank_signals.py:        FROM trading_os_pro.signals s
+./backups/weekend_20260523/portfolio/risk_engine.py:        FROM trading_os_pro.positions
+./backups/weekend_20260523/portfolio/risk_engine.py:        FROM trading_os_pro.feature_intraday
+./backups/weekend_20260523/ui/pnl_dashboard.py:    FROM trading_os_pro.trade_outcomes
+./backups/weekend_20260523/ui/pnl_dashboard.py:    FROM trading_os_pro.positions p
+./backups/weekend_20260523/ui/pnl_dashboard.py:    FROM trading_os_pro.trade_outcomes
+./backups/weekend_20260523/ui/pnl_dashboard.py:    FROM trading_os_pro.trade_outcomes
+./backups/weekend_20260523/ui/pnl_dashboard.py:    FROM trading_os_pro.trade_outcomes
+./backups/weekend_20260523/ui/streamlit_app.py:    positions = pd.read_sql("SELECT * FROM trading_os_pro.positions", conn)
+./backups/weekend_20260523/ui/streamlit_app.py:        FROM trading_os_pro.orders
+./backups/weekend_20260523/ui/streamlit_app.py:        FROM trading_os_pro.trade_exits
+./backups/weekend_20260523/ui/streamlit_app.py:        FROM trading_os_pro.signal_scores
+./execution/exit_engine.py:        FROM trading_os_pro.positions
+./execution/exit_engine.py:        FROM trading_os_pro.dhan_quote_state
+./execution/exit_engine.py:            DELETE FROM trading_os_pro.positions
+./execution/order_router.py:        FROM trading_os_pro.positions
+./execution/order_router.py:        FROM trading_os_pro.feature_intraday
+./execution/order_router.py:        FROM trading_os_pro.signals
+./execution/order_router.py:        DELETE FROM trading_os_pro.positions
+./execution/paper_executor.py:            FROM trading_os_pro.signals s
+./execution/paper_executor.py:        FROM trading_os_pro.dhan_quote_state
+./execution/paper_executor.py:        FROM trading_os_pro.ohlc_1m
+./execution/paper_executor.py:        FROM trading_os_pro.positions
+./execution/paper_executor.py:        FROM trading_os_pro.positions
+./execution/paper_executor.py:        FROM trading_os_pro.positions
+./execution/paper_executor.py:        FROM trading_os_pro.trade_cooldown
+./features/feature_intraday_backfill.py:        FROM trading_os_pro.ohlc_1m
+./features/worldquant_20_alpha_engine.py:    FROM trading_os_pro.ohlc_1m
+./ingestion/replay_engine.py:    cur.execute("SELECT COUNT(*) FROM trading_os_pro.ohlc_1m_replay;")
+./ingestion/replay_engine.py:        FROM trading_os_pro.ohlc_1m
+./intelligence/ml_rank_signals.py:        FROM trading_os_pro.signals s
+./learning/auto_learning.py:        FROM trading_os_pro.trade_outcomes
+./learning/backtest_engine.py:        FROM trading_os_pro.ohlc_1m
+./learning/train_win_model.py:        FROM trading_os_pro.trade_outcomes t
+./portfolio/risk_engine.py:        FROM trading_os_pro.positions
+./portfolio/risk_engine.py:        FROM trading_os_pro.feature_intraday
+./signals/ohlc_signal_engine.py:                FROM trading_os_pro.ohlc_1m
+./signals/ohlc_signal_engine.py:                FROM trading_os_pro.ohlc_1m
+./strategies/breakout.py:    FROM trading_os_pro.feature_intraday
+./system_memory/ops_health_audit.py:                    FROM trading_os_pro.signal_scores
+./ui/pnl_dashboard.py:    FROM trading_os_pro.trade_outcomes
+./ui/pnl_dashboard.py:    FROM trading_os_pro.positions p
+./ui/pnl_dashboard.py:    FROM trading_os_pro.trade_outcomes
+./ui/pnl_dashboard.py:    FROM trading_os_pro.trade_outcomes
+./ui/pnl_dashboard.py:    FROM trading_os_pro.trade_outcomes
+./ui/streamlit_app.py:    positions = pd.read_sql("SELECT * FROM trading_os_pro.positions", conn)
+./ui/streamlit_app.py:        FROM trading_os_pro.orders
+./ui/streamlit_app.py:        FROM trading_os_pro.trade_exits
+./ui/streamlit_app.py:        FROM trading_os_pro.signal_scores
+./utils/symbol_utils.py:        FROM trading_os_pro.instrument_master

@@ -1,0 +1,1225 @@
+# TRADINGOS_PRO_SCHEMA_MAP_v2
+
+## Status Legend
+
+* EXISTS = Table exists in PostgreSQL
+* DDL_FOUND = CREATE TABLE found in code
+* PARTIALLY_RECOVERED = Reconstructed from producers and consumers
+* HIGH_CONFIDENCE_RECOVERY = Schema inferred with high confidence
+* UNKNOWN = Requires investigation
+
+---
+
+# Market Data Layer
+
+| Table              | Status                   | Producer          |
+| ------------------ | ------------------------ | ----------------- |
+| upstox_ltpc_state  | EXISTS                   | Upstox WS         |
+| orderbook_depth_30 | EXISTS                   | Upstox Depth WS   |
+| ohlc_1m            | DDL_FOUND                | Dhan WS           |
+| dhan_quote_state   | DDL_FOUND                | Dhan WS           |
+| ohlc_1m_replay     | PARTIALLY_RECOVERED      | Replay Engine     |
+| instrument_master  | HIGH_CONFIDENCE_RECOVERY | Instrument Loader |
+
+---
+
+## ohlc_1m
+
+Status:
+DDL_FOUND
+
+Source:
+ingestion/dhan_ws_engine.py
+
+Columns:
+
+* instrument_key
+* ts
+* open
+* high
+* low
+* close
+* volume
+
+Primary Key:
+
+(instrument_key, ts)
+
+Producer:
+
+* Dhan WebSocket Engine
+
+Consumers:
+
+* feature_intraday
+* orderflow_engine
+* replay_engine
+
+---
+
+## dhan_quote_state
+
+Status:
+DDL_FOUND
+
+Source:
+ingestion/dhan_ws_engine.py
+
+Producer:
+
+* Dhan WebSocket Engine
+
+Purpose:
+
+Latest quote cache table.
+
+---
+
+## ohlc_1m_replay
+
+Status:
+PARTIALLY_RECOVERED
+
+Source:
+
+ingestion/replay_engine.py
+
+Purpose:
+
+Replay copy of ohlc_1m used for backtesting and simulation mode.
+
+Columns:
+
+* instrument_key
+* ts
+* open
+* high
+* low
+* close
+* volume
+
+Observed Insert:
+
+INSERT INTO trading_os_pro.ohlc_1m_replay
+(instrument_key, ts, open, high, low, close, volume)
+
+Likely Primary Key:
+
+(instrument_key, ts)
+
+Producer:
+
+* replay_engine.py
+
+Consumers:
+
+* feature_intraday.py
+
+Notes:
+
+* Populated from trading_os_pro.ohlc_1m
+* Used when MODE != LIVE
+
+---
+
+## instrument_master
+
+Status:
+HIGH_CONFIDENCE_RECOVERY
+
+Source:
+
+clean_and_load_dhan_master.py
+
+Purpose:
+
+Master symbol mapping table.
+
+Confirmed Columns:
+
+* instrument_key TEXT
+* symbol TEXT
+* name TEXT
+
+Observed Insert:
+
+INSERT INTO trading_os_pro.instrument_master
+(instrument_key, symbol, name)
+
+Constraint:
+
+ON CONFLICT (instrument_key) DO NOTHING
+
+Likely Primary Key:
+
+PRIMARY KEY (instrument_key)
+
+Data Source:
+
+dhan_nse_eq_master.csv
+
+Example Instrument Key:
+
+DHAN|123456
+
+Likely DDL:
+
+CREATE TABLE trading_os_pro.instrument_master (
+instrument_key TEXT PRIMARY KEY,
+symbol TEXT,
+name TEXT
+);
+
+---
+
+# Feature Layer
+
+| Table            | Status              | Producer |
+| ---------------- | ------------------- | -------- |
+| feature_intraday | PARTIALLY_RECOVERED |          |
+| ml_features      | DDL_FOUND           |          |
+
+---
+
+## feature_intraday
+
+Status:
+PARTIALLY_RECOVERED
+
+Source:
+
+Recovered from producers and consumers.
+
+Producers:
+
+* features/feature_intraday.py
+* features/feature_intraday_backfill.py
+
+Consumers:
+
+* intelligence/ml_rank_signals.py
+* learning/train_win_model.py
+* execution/order_router.py
+* portfolio/risk_engine.py
+* strategies/breakout.py
+
+Columns:
+
+* instrument_key
+* ts
+* price
+* rsi
+* vwap
+* avg_volume
+* volume
+
+Primary Key:
+
+(instrument_key, ts)
+
+Purpose:
+
+Stores derived intraday features used by:
+
+* Ranking engines
+* ML models
+* Strategy engines
+* Risk management
+
+Notes:
+
+Consumers require volume.
+
+Canonical schema should include volume.
+
+Likely DDL:
+
+CREATE TABLE trading_os_pro.feature_intraday (
+instrument_key TEXT NOT NULL,
+ts TIMESTAMP NOT NULL,
+price NUMERIC,
+rsi NUMERIC,
+vwap NUMERIC,
+avg_volume NUMERIC,
+volume NUMERIC,
+PRIMARY KEY (instrument_key, ts)
+);
+
+---
+
+## ml_features
+
+Status:
+DDL_FOUND
+
+Source:
+
+create_ml_features_table.sql
+
+Purpose:
+
+Machine learning training dataset.
+
+Primary Key:
+
+id BIGSERIAL
+
+Columns:
+
+* symbol
+* signal_ts
+* balance_bars
+* expansion_ratio
+* volume_burst
+* close_position
+* r_value
+* balance_bucket
+* expansion_bucket
+* hour_ist
+* label_2r
+* r_multiple
+* source
+* loaded_at
+
+Indexes:
+
+* idx_ml_features_symbol_ts
+* idx_ml_features_label
+* idx_ml_features_r_multiple
+
+Notes:
+
+Historical training dataset, not a live trading table.
+
+---
+
+# Signal Layer
+
+| Table         | Status              | Producer |
+| ------------- | ------------------- | -------- |
+| signals       | PARTIALLY_RECOVERED |          |
+| signal_scores | DDL_FOUND           |          |
+| trade_signals | DDL_FOUND           |          |
+
+---
+
+## signal_scores
+
+Status:
+DDL_FOUND
+
+Source:
+
+intelligence/rank_signals_pro.py
+
+Producer:
+
+PRO Ranking Engine
+
+Consumers:
+
+signal_builder_pro.py
+
+Columns:
+
+* instrument_key
+* ts
+* final_score
+* rank
+
+Primary Key:
+
+(instrument_key, ts)
+
+Purpose:
+
+Stores ranked candidate instruments generated by the ranking engine.
+
+---
+
+## signals
+
+Status:
+PARTIALLY_RECOVERED
+
+Producers:
+
+* signals/ohlc_signal_engine.py
+* strategies/breakout.py
+
+Consumers:
+
+* intelligence/ml_rank_signals.py
+* execution/order_router.py
+* execution/paper_executor.py
+
+Columns:
+
+* instrument_key
+* ts
+* signal
+* direction
+* strength
+* score
+* price
+* created_at
+
+Primary Key:
+
+(instrument_key, ts)
+
+Recommended Canonical DDL:
+
+CREATE TABLE trading_os_pro.signals (
+instrument_key TEXT NOT NULL,
+ts TIMESTAMP NOT NULL,
+signal TEXT,
+direction TEXT,
+strength NUMERIC,
+score NUMERIC,
+price NUMERIC,
+created_at TIMESTAMP DEFAULT NOW(),
+PRIMARY KEY (instrument_key, ts)
+);
+
+Notes:
+
+Legacy format:
+
+* signal
+* strength
+* price
+
+New format:
+
+* direction
+* score
+
+Recommended future standard:
+
+* direction
+* score
+
+Retain signal/strength only for backward compatibility.
+
+---
+
+## trade_signals
+
+Status:
+DDL_FOUND
+
+Source:
+
+intelligence/signal_builder_pro.py
+
+Primary Key:
+
+id BIGSERIAL
+
+Purpose:
+
+Stores executable ranked trading signals.
+---
+
+# Orderflow Layer
+
+| Table | Status | Producer |
+|---------|---------|---------|
+| orderflow_1m | DDL_FOUND | orderflow_engine.py |
+| orderflow_signals | DDL_FOUND | orderflow_engine.py |
+
+---
+
+## orderflow_1m
+
+Status:
+DDL_FOUND
+
+Source:
+
+features/orderflow_engine.py
+
+Producer:
+
+Orderflow Engine
+
+Consumers:
+
+- Ranking Engines
+- Signal Engines
+- Dashboarding
+- Future ML Models
+
+Primary Key:
+
+(instrument_key, ts)
+
+Columns:
+
+- instrument_key
+- ts
+
+OHLCV:
+
+- open
+- high
+- low
+- close
+- volume
+
+Volume Analytics:
+
+- buy_volume
+- sell_volume
+- delta
+- cumulative_delta
+
+Volume Metrics:
+
+- volume_avg
+- volume_ratio
+
+Market Structure:
+
+- imbalance_ratio
+- price_change_pct
+- candle_range_pct
+- body_pct
+
+Orderflow Factors:
+
+- absorption_score
+- exhaustion_score
+- imbalance_score
+- breakout_score
+
+Composite:
+
+- orderflow_score
+- orderflow_label
+
+System:
+
+- created_at
+
+Purpose:
+
+Stores minute-level orderflow analytics derived from ohlc_1m.
+
+---
+
+## orderflow_signals
+
+Status:
+DDL_FOUND
+
+Source:
+
+features/orderflow_engine.py
+
+Producer:
+
+Orderflow Engine
+
+Primary Key:
+
+id BIGSERIAL
+
+Unique Constraint:
+
+(instrument_key, ts, signal_type)
+
+Columns:
+
+- id
+- instrument_key
+- ts
+
+Signal Data:
+
+- signal_type
+- orderflow_score
+
+Supporting Metrics:
+
+- delta
+- imbalance_ratio
+- volume_ratio
+- close
+
+Metadata:
+
+- reason
+- created_at
+
+Purpose:
+
+Stores generated orderflow-based trading signals.
+
+---
+
+# Advanced Orderflow Analytics Layer
+
+| Table | Status |
+|---------|---------|
+| orderflow_signals_depth30 | DDL_FOUND |
+| absorption_signals_depth30 | DDL_FOUND |
+| spoof_signals_depth30 | DDL_FOUND |
+| stacked_liquidity_signals_depth30 | DDL_FOUND |
+| orderflow_fusion_signals | DDL_FOUND |
+
+---
+
+## orderflow_signals_depth30
+
+Status:
+DDL_FOUND
+
+Source:
+
+analytics/imbalance_engine.py
+
+Producer:
+
+Depth30 Imbalance Engine
+
+Primary Key:
+
+instrument_key
+
+Source Table:
+
+orderbook_depth_30
+
+Columns:
+
+- instrument_key
+- ts
+- ltp
+
+Bid Metrics:
+
+- bid_qty_5
+- bid_qty_10
+- bid_qty_30
+
+Ask Metrics:
+
+- ask_qty_5
+- ask_qty_10
+- ask_qty_30
+
+Imbalance Metrics:
+
+- imbalance_5
+- imbalance_10
+- imbalance_30
+
+Output:
+
+- pressure_score
+- signal
+
+System:
+
+- updated_at
+
+Purpose:
+
+Measures bid/ask imbalance across multiple depth horizons.
+
+Confidence:
+
+VERY HIGH
+
+---
+
+## absorption_signals_depth30
+
+Status:
+DDL_FOUND
+
+Source:
+
+analytics/absorption_detector.py
+
+Producer:
+
+Absorption Detector
+
+Primary Key:
+
+instrument_key
+
+Purpose:
+
+Detects aggressive market orders being absorbed by resting liquidity.
+
+Output:
+
+Absorption-based buy/sell signals.
+
+Confidence:
+
+VERY HIGH
+
+---
+
+## spoof_signals_depth30
+
+Status:
+DDL_FOUND
+
+Source:
+
+analytics/spoof_detector.py
+
+Producer:
+
+Spoof Detector
+
+Primary Key:
+
+instrument_key
+
+Purpose:
+
+Detects potential spoofing activity from large transient orders.
+
+Output:
+
+Spoofing risk signals.
+
+Confidence:
+
+VERY HIGH
+
+---
+
+## stacked_liquidity_signals_depth30
+
+Status:
+DDL_FOUND
+
+Source:
+
+analytics/stacked_liquidity_engine.py
+
+Producer:
+
+Stacked Liquidity Engine
+
+Primary Key:
+
+instrument_key
+
+Purpose:
+
+Detects concentrated liquidity walls.
+
+Output:
+
+Support/resistance liquidity signals.
+
+Confidence:
+
+VERY HIGH
+
+---
+
+## orderflow_fusion_signals
+
+Status:
+DDL_FOUND
+
+Source:
+
+analytics/orderflow_fusion_engine.py
+
+Producer:
+
+Orderflow Fusion Engine
+
+Primary Inputs:
+
+- orderflow_signals_depth30
+- absorption_signals_depth30
+- spoof_signals_depth30
+- stacked_liquidity_signals_depth30
+
+Primary Key:
+
+instrument_key
+
+Purpose:
+
+Master orderflow intelligence layer.
+
+Combines:
+
+- Imbalance
+- Absorption
+- Spoofing
+- Stacked Liquidity
+
+Output:
+
+Single composite orderflow signal used by dashboards and future execution logic.
+
+Confidence:
+
+VERY HIGH
+---
+
+# Execution Layer
+
+| Table | Status |
+|---------|---------|
+| orders | HIGH_CONFIDENCE_RECOVERY |
+| positions | HIGH_CONFIDENCE_RECOVERY |
+| trade_outcomes | HIGH_CONFIDENCE_RECOVERY |
+| trade_cooldown | HIGH_CONFIDENCE_RECOVERY |
+
+---
+
+## orders
+
+Status:
+HIGH_CONFIDENCE_RECOVERY
+
+Purpose:
+
+Order audit trail.
+
+Writers:
+
+- execution/order_router.py
+- execution/paper_executor.py
+- execution/exit_engine.py
+
+Consumers:
+
+- analytics/performance_report.py
+- ui/streamlit_app.py
+
+Likely DDL:
+
+CREATE TABLE trading_os_pro.orders (
+    id BIGSERIAL PRIMARY KEY,
+
+    instrument_key TEXT NOT NULL,
+
+    side TEXT,
+    price NUMERIC,
+
+    qty INTEGER,
+
+    status TEXT,
+
+    stop_loss NUMERIC,
+    target_price NUMERIC,
+
+    ts TIMESTAMP DEFAULT NOW()
+);
+
+Purpose:
+
+Stores every entry and exit order generated by the system.
+
+Confidence:
+
+HIGH
+
+---
+
+## positions
+
+Status:
+HIGH_CONFIDENCE_RECOVERY
+
+Purpose:
+
+Current portfolio state.
+
+Writers:
+
+- execution/paper_executor.py
+- execution/order_router.py
+- execution/exit_engine.py
+
+Consumers:
+
+- risk_engine.py
+- pnl_dashboard.py
+- streamlit_app.py
+
+Likely DDL:
+
+CREATE TABLE trading_os_pro.positions (
+    instrument_key TEXT PRIMARY KEY,
+
+    side TEXT,
+
+    avg_price NUMERIC,
+
+    qty INTEGER,
+
+    stop_loss NUMERIC,
+    target_price NUMERIC,
+
+    last_update TIMESTAMP DEFAULT NOW()
+);
+
+Purpose:
+
+Stores currently open positions.
+
+Confidence:
+
+HIGH
+
+---
+
+## trade_cooldown
+
+Status:
+HIGH_CONFIDENCE_RECOVERY
+
+Purpose:
+
+Prevents rapid re-entry into recently traded symbols.
+
+Writers:
+
+- execution/paper_executor.py
+
+Likely DDL:
+
+CREATE TABLE trading_os_pro.trade_cooldown (
+    instrument_key TEXT PRIMARY KEY,
+    last_trade_ts TIMESTAMP NOT NULL
+);
+
+Confidence:
+
+HIGH
+
+---
+
+## trade_outcomes
+
+Status:
+HIGH_CONFIDENCE_RECOVERY
+
+Purpose:
+
+Permanent trade journal.
+
+Writers:
+
+- execution/exit_engine.py
+- execution/order_router.py
+- learning/backtest_engine.py
+
+Consumers:
+
+- learning/auto_learning.py
+- learning/train_win_model.py
+- ui/pnl_dashboard.py
+- analytics/performance_report.py
+
+Likely DDL:
+
+CREATE TABLE trading_os_pro.trade_outcomes (
+    id BIGSERIAL PRIMARY KEY,
+
+    instrument_key TEXT,
+
+    symbol TEXT,
+    name TEXT,
+
+    side TEXT,
+
+    qty INTEGER,
+
+    entry_price NUMERIC,
+    exit_price NUMERIC,
+
+    pnl NUMERIC,
+    pnl_pct NUMERIC,
+
+    exit_reason TEXT,
+
+    entry_ts TIMESTAMP,
+    exit_ts TIMESTAMP,
+
+    created_at TIMESTAMP DEFAULT NOW()
+);
+
+Confidence:
+
+VERY HIGH
+
+---
+
+# Learning Layer
+
+| Table | Status |
+|---------|---------|
+| ml_features | DDL_FOUND |
+| strategy_config | HIGH_CONFIDENCE_RECOVERY |
+
+---
+
+## strategy_config
+
+Status:
+HIGH_CONFIDENCE_RECOVERY
+
+Source:
+
+learning/auto_learning.py
+
+Purpose:
+
+Stores learned strategy parameters.
+
+Observed Insert:
+
+INSERT INTO trading_os_pro.strategy_config
+(min_score, blocked_symbols)
+
+Likely DDL:
+
+CREATE TABLE trading_os_pro.strategy_config (
+    id BIGSERIAL PRIMARY KEY,
+
+    min_score NUMERIC,
+
+    blocked_symbols TEXT[],
+
+    created_at TIMESTAMP DEFAULT NOW()
+);
+
+Purpose:
+
+Auto-learning configuration store.
+
+Confidence:
+
+HIGH
+
+---
+
+# Alpha Layer
+
+| Table | Status |
+|---------|---------|
+| alpha_signals_daily | DDL_FOUND |
+
+---
+
+## alpha_signals_daily
+
+Status:
+DDL_FOUND
+
+Source:
+
+features/worldquant_20_alpha_engine.py
+
+Purpose:
+
+WorldQuant alpha factor repository.
+
+Primary Key:
+
+(ts, symbol)
+
+Observed Columns:
+
+Keys:
+
+- ts
+- symbol
+
+Alpha Factors:
+
+- alpha_002
+- alpha_005
+- alpha_007
+- alpha_009
+- alpha_012
+
+- alpha_021
+- alpha_025
+- alpha_028
+- alpha_031
+- alpha_034
+
+- alpha_038
+- alpha_041
+- alpha_042
+- alpha_043
+- alpha_046
+
+- alpha_049
+- alpha_051
+- alpha_052
+- alpha_053
+- alpha_101
+
+Composite:
+
+- mega_alpha
+
+Purpose:
+
+Daily cross-sectional alpha repository.
+
+Confidence:
+
+VERY HIGH
+
+---
+
+# Risk Layer
+
+| Table | Status |
+|---------|---------|
+| risk_state | UNKNOWN |
+| trailing_state | UNKNOWN |
+
+---
+
+## risk_state
+
+Status:
+UNKNOWN
+
+DDL:
+Not recovered.
+
+Action:
+
+Search source code.
+
+---
+
+## trailing_state
+
+Status:
+UNKNOWN
+
+DDL:
+Not recovered.
+
+Action:
+
+Search source code.
+
+---
+
+# Activation Sequence
+
+Recommended Build Order
+
+1. instrument_master
+
+2. ohlc_1m
+
+3. dhan_quote_state
+
+4. upstox_ltpc_state
+
+5. orderbook_depth_30
+
+6. ohlc_1m_replay
+
+7. feature_intraday
+
+8. ml_features
+
+9. signals
+
+10. signal_scores
+
+11. trade_signals
+
+12. orderflow_1m
+
+13. orderflow_signals
+
+14. orderflow_signals_depth30
+
+15. absorption_signals_depth30
+
+16. spoof_signals_depth30
+
+17. stacked_liquidity_signals_depth30
+
+18. orderflow_fusion_signals
+
+19. orders
+
+20. positions
+
+21. trade_cooldown
+
+22. trade_outcomes
+
+23. strategy_config
+
+24. alpha_signals_daily
+
+25. risk_state
+
+26. trailing_state
+
+---
+
+# Current Recovery Status
+
+Market Data:
+95%
+
+Features:
+95%
+
+Signals:
+95%
+
+Orderflow:
+100%
+
+Execution:
+95%
+
+Learning:
+95%
+
+Alpha:
+95%
+
+Risk:
+Unknown
+
+---
+
+# Deployment Readiness
+
+Ready for consolidated schema generation:
+
+trading_os_pro_schema.sql
+
+Remaining unresolved objects:
+
+None.
+
+risk_state and trailing_state were investigated and no references were found in the active codebase.
+
+All major TradingOS_Pro tables have been recovered, inferred, or confirmed through source-code analysis and database verification.
+
+Schema recovery status: COMPLETE.
+

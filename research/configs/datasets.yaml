@@ -1,0 +1,35 @@
+bhavcopy:
+  include:
+    - "sec_bhavdata_full*.csv"
+    - "sme[0-9]*.csv"
+    - "Reports-Archives*/sec_bhavdata_full*.csv"
+    - "Reports-Archives*/sme[0-9]*.csv"
+    - "Reports-Daily*/sec_bhavdata_full*.csv"
+    - "Reports-Daily*/sme[0-9]*.csv"
+    - "nse-sme-bhavcopy-master/**/*.csv"
+  exclude:
+    - "*history.csv"
+    - "*ALL-N.csv"
+    - "*bands*"
+    - "SME_EQUITY_L.csv"
+    - "ind_niftysmelist*.csv"
+  loader: load_nse_bhavcopy_full.py
+
+india_vix:
+  include:
+    - "hist_india_vix*.csv"
+  exclude: []
+  loader: load_india_vix.py
+
+week52:
+  include:
+    - "CM_52*w*High*low*.csv"
+  exclude: []
+  loader: load_52week.py
+
+security_master:
+  include:
+    - "NSE_CM_security*.csv"
+    - "NSE_CM_security*.csv.gz"
+  exclude: []
+  loader: load_security_master.py

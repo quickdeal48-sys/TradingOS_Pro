@@ -1,0 +1,210 @@
+==================================================
+WSL POSTGRES 18 + TIMESCALE AUDIT
+==================================================
+Tue May 12 11:53:51 IST 2026
+
+---------------- CLUSTERS ----------------
+Ver Cluster Port Status Owner     Data directory                          Log file
+16  main    5432 online <unknown> /mnt/trading_nvme/postgres_data/16/main /var/log/postgresql/postgresql-16-main.log
+18  main    5433 online postgres  /mnt/trading_nvme/postgres_data         /var/log/postgresql/postgresql-18-main.log
+
+---------------- DATABASE VERSION ----------------
+                                                               version                                                               
+-------------------------------------------------------------------------------------------------------------------------------------
+ PostgreSQL 18.3 (Ubuntu 18.3-1.pgdg24.04+1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, 64-bit
+(1 row)
+
+
+---------------- EXTENSIONS ----------------
+   extname   
+-------------
+ plpgsql
+ timescaledb
+(2 rows)
+
+
+---------------- DATABASE SIZE ----------------
+ trading_db_size 
+-----------------
+ 124 GB
+(1 row)
+
+
+---------------- HYPERTABLES ----------------
+ hypertable_schema | hypertable_name |  owner   | num_dimensions | num_chunks | compression_enabled | primary_dimension |   primary_dimension_type    
+-------------------+-----------------+----------+----------------+------------+---------------------+-------------------+-----------------------------
+ public            | eq_1m           | postgres |              1 |          0 | f                   | ts                | timestamp without time zone
+ public            | ohlc_1d_nse     | postgres |              1 |          0 | t                   | ts                | date
+ public            | ohlc_intraday   | postgres |              1 |        432 | f                   | ts                | timestamp without time zone
+(3 rows)
+
+
+---------------- BIGGEST TABLES ----------------
+      schemaname       |      table_name       | total_size 
+-----------------------+-----------------------+------------
+ public                | nse_fo_eod            | 12 GB
+ public                | mcx_eod               | 3713 MB
+ public                | bse_cash_eod          | 2060 MB
+ public                | ohlc_eod              | 1809 MB
+ _timescaledb_internal | _hyper_4_1558_chunk   | 1274 MB
+ public                | eod_vwap_delivery     | 1220 MB
+ public                | nse_cash_eod          | 1204 MB
+ _timescaledb_internal | _hyper_4_1557_chunk   | 1154 MB
+ public                | equity_adjusted_daily | 1040 MB
+ trading_os_pro        | feature_intraday      | 845 MB
+ trading_os_pro        | ohlc_1m               | 587 MB
+ _timescaledb_internal | _hyper_4_1410_chunk   | 349 MB
+ _timescaledb_internal | _hyper_4_1456_chunk   | 327 MB
+ _timescaledb_internal | _hyper_4_1454_chunk   | 324 MB
+ _timescaledb_internal | _hyper_4_1455_chunk   | 322 MB
+ _timescaledb_internal | _hyper_4_1453_chunk   | 318 MB
+ _timescaledb_internal | _hyper_4_1448_chunk   | 318 MB
+ _timescaledb_internal | _hyper_4_1450_chunk   | 317 MB
+ _timescaledb_internal | _hyper_4_1452_chunk   | 316 MB
+ _timescaledb_internal | _hyper_4_1451_chunk   | 316 MB
+ _timescaledb_internal | _hyper_4_1446_chunk   | 314 MB
+ _timescaledb_internal | _hyper_4_1443_chunk   | 312 MB
+ _timescaledb_internal | _hyper_4_1428_chunk   | 311 MB
+ _timescaledb_internal | _hyper_4_1444_chunk   | 311 MB
+ _timescaledb_internal | _hyper_4_1442_chunk   | 311 MB
+ _timescaledb_internal | _hyper_4_1441_chunk   | 310 MB
+ _timescaledb_internal | _hyper_4_1431_chunk   | 310 MB
+ _timescaledb_internal | _hyper_4_1425_chunk   | 309 MB
+ _timescaledb_internal | _hyper_4_1427_chunk   | 309 MB
+ _timescaledb_internal | _hyper_4_1429_chunk   | 309 MB
+(30 rows)
+
+
+---------------- OHLC INTRADAY STATUS ----------------
+ total_rows |      oldest_ts      |      latest_ts      
+------------+---------------------+---------------------
+  462821620 | 2018-01-01 09:15:00 | 2026-04-02 15:29:00
+(1 row)
+
+
+---------------- DAILY COVERAGE (LAST 40 DAYS) ----------------
+ trade_date |  rows   
+------------+---------
+ 2026-04-02 |  885226
+ 2026-04-01 | 1455218
+ 2026-03-30 | 2059149
+ 2026-03-27 | 2601642
+ 2026-03-25 | 2587150
+ 2026-03-24 | 2560260
+ 2026-03-23 |  106730
+ 2026-03-20 |  104851
+ 2026-03-19 |  105282
+ 2026-03-18 |  104713
+ 2026-03-17 |  104175
+ 2026-03-16 |  106344
+ 2026-03-13 |  105525
+ 2026-03-12 |  106739
+ 2026-03-11 |  105538
+ 2026-03-10 |  104541
+ 2026-03-09 |  105791
+ 2026-03-06 |  103658
+ 2026-03-05 |  104122
+ 2026-03-04 |  104198
+ 2026-03-02 |  103500
+ 2026-02-27 |  101147
+ 2026-02-26 |  100269
+ 2026-02-25 |  101714
+ 2026-02-24 |  100177
+ 2026-02-23 |  101257
+ 2026-02-20 |  100167
+ 2026-02-19 |   99780
+ 2026-02-18 |   99061
+ 2026-02-17 |   99151
+ 2026-02-16 |   99222
+ 2026-02-13 |   97944
+ 2026-02-12 |   97849
+ 2026-02-11 |   97628
+ 2026-02-10 |   97426
+ 2026-02-09 |   97143
+ 2026-02-06 |   96425
+ 2026-02-05 |   96618
+ 2026-02-04 |   96753
+ 2026-02-03 |   97694
+(40 rows)
+
+
+---------------- FEATURE / SIGNAL STATUS ----------------
+    table_name    |         max         
+------------------+---------------------
+ feature_intraday | 2026-04-30 13:21:00
+ signals          | 2026-05-04 20:15:00
+(2 rows)
+
+
+---------------- OHLC INDEXES ----------------
+          indexname          |                                                   indexdef                                                    
+-----------------------------+---------------------------------------------------------------------------------------------------------------
+ idx_ohlc_intraday_symbol_ts | CREATE INDEX idx_ohlc_intraday_symbol_ts ON public.ohlc_intraday USING btree (symbol, ts DESC)
+ idx_ohlc_intraday_ts_brin   | CREATE INDEX idx_ohlc_intraday_ts_brin ON public.ohlc_intraday USING brin (ts)
+ ohlc_intraday_pkey          | CREATE UNIQUE INDEX ohlc_intraday_pkey ON public.ohlc_intraday USING btree (exchange, symbol, "interval", ts)
+ ohlc_intraday_ts_idx        | CREATE INDEX ohlc_intraday_ts_idx ON public.ohlc_intraday USING btree (ts DESC)
+(4 rows)
+
+
+---------------- TIMESCALE CHUNKS ----------------
+ hypertable_name |     chunk_name      |      range_start       |       range_end        
+-----------------+---------------------+------------------------+------------------------
+ ohlc_intraday   | _hyper_4_1571_chunk | 2026-04-02 00:00:00+00 | 2026-04-09 00:00:00+00
+ ohlc_intraday   | _hyper_4_1558_chunk | 2026-03-26 00:00:00+00 | 2026-04-02 00:00:00+00
+ ohlc_intraday   | _hyper_4_1557_chunk | 2026-03-19 00:00:00+00 | 2026-03-26 00:00:00+00
+ ohlc_intraday   | _hyper_4_1569_chunk | 2026-03-12 00:00:00+00 | 2026-03-19 00:00:00+00
+ ohlc_intraday   | _hyper_4_1568_chunk | 2026-03-05 00:00:00+00 | 2026-03-12 00:00:00+00
+ ohlc_intraday   | _hyper_4_1567_chunk | 2026-02-26 00:00:00+00 | 2026-03-05 00:00:00+00
+ ohlc_intraday   | _hyper_4_1566_chunk | 2026-02-19 00:00:00+00 | 2026-02-26 00:00:00+00
+ ohlc_intraday   | _hyper_4_1565_chunk | 2026-02-12 00:00:00+00 | 2026-02-19 00:00:00+00
+ ohlc_intraday   | _hyper_4_1564_chunk | 2026-02-05 00:00:00+00 | 2026-02-12 00:00:00+00
+ ohlc_intraday   | _hyper_4_1570_chunk | 2026-01-29 00:00:00+00 | 2026-02-05 00:00:00+00
+ ohlc_intraday   | _hyper_4_1563_chunk | 2026-01-22 00:00:00+00 | 2026-01-29 00:00:00+00
+ ohlc_intraday   | _hyper_4_1562_chunk | 2026-01-15 00:00:00+00 | 2026-01-22 00:00:00+00
+ ohlc_intraday   | _hyper_4_1561_chunk | 2026-01-08 00:00:00+00 | 2026-01-15 00:00:00+00
+ ohlc_intraday   | _hyper_4_1560_chunk | 2026-01-01 00:00:00+00 | 2026-01-08 00:00:00+00
+ ohlc_intraday   | _hyper_4_1559_chunk | 2025-12-25 00:00:00+00 | 2026-01-01 00:00:00+00
+ ohlc_intraday   | _hyper_4_1456_chunk | 2025-12-18 00:00:00+00 | 2025-12-25 00:00:00+00
+ ohlc_intraday   | _hyper_4_1455_chunk | 2025-12-11 00:00:00+00 | 2025-12-18 00:00:00+00
+ ohlc_intraday   | _hyper_4_1454_chunk | 2025-12-04 00:00:00+00 | 2025-12-11 00:00:00+00
+ ohlc_intraday   | _hyper_4_1453_chunk | 2025-11-27 00:00:00+00 | 2025-12-04 00:00:00+00
+ ohlc_intraday   | _hyper_4_1452_chunk | 2025-11-20 00:00:00+00 | 2025-11-27 00:00:00+00
+(20 rows)
+
+
+---------------- TOP SYMBOL COUNTS ----------------
+   symbol   |  rows  
+------------+--------
+ ROLEXRINGS | 811036
+ BEML       | 762572
+ BANKNIFTY1 | 760296
+ KOTAKBANK  | 753375
+ ASHOKLEY   | 742955
+ BHEL       | 742954
+ BAJFINANCE | 742954
+ BPCL       | 742948
+ HDFCLIFE   | 742945
+ ACC        | 742902
+ ADANIENT   | 742893
+ BALKRISIND | 742890
+ AXISBANK   | 742878
+ AMBUJACEM  | 742878
+ BATAINDIA  | 742878
+ CIPLA      | 742877
+ PIDILITIND | 742874
+ DRREDDY    | 742873
+ MARICO     | 742873
+ HDFCBANK   | 742872
+(20 rows)
+
+
+---------------- INTERVALS ----------------
+ interval 
+----------
+ 1m
+(1 row)
+
+
+==================================================
+AUDIT COMPLETE
+==================================================

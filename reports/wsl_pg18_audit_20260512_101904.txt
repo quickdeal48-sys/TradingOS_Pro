@@ -1,0 +1,18 @@
+==============================
+WSL POSTGRES 18 AUDIT
+==============================
+Tue May 12 10:19:04 IST 2026
+
+---- CLUSTERS ----
+Ver Cluster Port Status Owner     Data directory                          Log file
+16  main    5432 online <unknown> /mnt/trading_nvme/postgres_data/16/main /var/log/postgresql/postgresql-16-main.log
+18  main    5433 online postgres  /mnt/trading_nvme/postgres_data         /var/log/postgresql/postgresql-18-main.log
+
+---- DATABASE VERSION ----
+                                                               version                                                               
+-------------------------------------------------------------------------------------------------------------------------------------
+ PostgreSQL 18.3 (Ubuntu 18.3-1.pgdg24.04+1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, 64-bit
+(1 row)
+
+
+---- EXTENSIONS ----

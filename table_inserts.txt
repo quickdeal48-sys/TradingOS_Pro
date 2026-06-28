@@ -1,0 +1,31 @@
+./backups/weekend_20260523/execution/exit_engine.py:            INSERT INTO trading_os_pro.trade_outcomes
+./backups/weekend_20260523/execution/order_router.py:        INSERT INTO trading_os_pro.orders
+./backups/weekend_20260523/execution/order_router.py:        INSERT INTO trading_os_pro.trade_outcomes
+./backups/weekend_20260523/execution/paper_executor.py:            INSERT INTO trading_os_pro.orders
+./backups/weekend_20260523/execution/paper_executor.py:            INSERT INTO trading_os_pro.positions
+./backups/weekend_20260523/execution/paper_executor.py:            INSERT INTO trading_os_pro.trade_cooldown
+./backups/weekend_20260523/features/feature_intraday.py:            INSERT INTO trading_os_pro.feature_intraday
+./backups/weekend_20260523/features/feature_intraday_backfill.py:            INSERT INTO trading_os_pro.feature_intraday
+./backups/weekend_20260523/features/worldquant_20_alpha_engine.py:        INSERT INTO trading_os_pro.alpha_signals_daily (
+./backups/weekend_20260523/ingestion/dhan_ws_engine.py:            INSERT INTO trading_os_pro.ohlc_1m
+./backups/weekend_20260523/ingestion/dhan_ws_engine.py:            INSERT INTO trading_os_pro.dhan_quote_state (
+./backups/weekend_20260523/ingestion/replay_engine.py:                INSERT INTO trading_os_pro.ohlc_1m_replay
+./backups/weekend_20260523/intelligence/ml_rank_signals.py:            INSERT INTO trading_os_pro.signal_scores
+./clean_and_load_dhan_master.py:        INSERT INTO trading_os_pro.instrument_master
+./execution/exit_engine.py:            INSERT INTO trading_os_pro.trade_outcomes
+./execution/order_router.py:        INSERT INTO trading_os_pro.orders
+./execution/order_router.py:        INSERT INTO trading_os_pro.trade_outcomes
+./execution/paper_executor.py:            INSERT INTO trading_os_pro.orders
+./execution/paper_executor.py:            INSERT INTO trading_os_pro.positions
+./execution/paper_executor.py:            INSERT INTO trading_os_pro.trade_cooldown
+./features/feature_intraday.py:            INSERT INTO trading_os_pro.feature_intraday
+./features/feature_intraday_backfill.py:            INSERT INTO trading_os_pro.feature_intraday
+./features/worldquant_20_alpha_engine.py:        INSERT INTO trading_os_pro.alpha_signals_daily (
+./ingestion/dhan_ws_engine.py:            INSERT INTO trading_os_pro.ohlc_1m
+./ingestion/dhan_ws_engine.py:            INSERT INTO trading_os_pro.dhan_quote_state (
+./ingestion/replay_engine.py:                INSERT INTO trading_os_pro.ohlc_1m_replay
+./intelligence/ml_rank_signals.py:            INSERT INTO trading_os_pro.signal_scores
+./learning/auto_learning.py:        INSERT INTO trading_os_pro.strategy_config
+./learning/backtest_engine.py:        INSERT INTO trading_os_pro.trade_outcomes
+./signals/ohlc_signal_engine.py:                INSERT INTO trading_os_pro.signals
+./strategies/breakout.py:            INSERT INTO trading_os_pro.signals
