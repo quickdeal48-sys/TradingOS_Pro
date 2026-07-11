@@ -9,6 +9,8 @@ from typing import Any
 from .client import HTTPClient
 from .collector_config import CollectorConfig
 from .storage import StorageManager
+from .parameter_resolver import ParameterResolver
+
 
 
 @dataclass(slots=True)
@@ -33,6 +35,8 @@ class IntelligenceDrivenCollector:
         self.http = http
         self.config = collector_config or CollectorConfig()
         self.storage = StorageManager(self.config)
+        self.parameter_resolver = ParameterResolver({})
+
 
         if intelligence_path is None:
             intelligence_path = (
@@ -111,9 +115,14 @@ class IntelligenceDrivenCollector:
         request_params = dict(params or {})
 
         try:
+            resolved_params = self.parameter_resolver.resolve(
+                endpoint_info,
+                request_params,
+            )
+
             payload = self.http.json(
                 endpoint,
-                request_params or None,
+                resolved_params,
                 use_cache=use_cache,
             )
 
