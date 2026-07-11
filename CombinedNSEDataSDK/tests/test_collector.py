@@ -2,7 +2,11 @@ import json
 from pathlib import Path
 from typing import Any
 
-from nsedatasdk.collector import IntelligenceDrivenCollector
+from nsedatasdk.collector import (
+    CollectionResult,
+    CollectionSummary,
+    IntelligenceDrivenCollector,
+)
 
 
 class FakeHTTPClient:
@@ -119,4 +123,48 @@ def test_collect_endpoint(
 
     assert bad.success is False
     assert bad.error == "Endpoint not found in endpoint intelligence"
+
+def test_collection_summary() -> None:
+    results = [
+        CollectionResult(
+            endpoint="/api/one",
+            success=True,
+        ),
+        CollectionResult(
+            endpoint="/api/two",
+            success=False,
+            error="failed",
+        ),
+    ]
+
+    summary = CollectionSummary(
+        total=2,
+        successful=1,
+        failed=1,
+        duration_seconds=0.25,
+        results=results,
+    )
+
+    assert summary.total == 2
+    assert summary.successful == 1
+    assert summary.failed == 1
+    assert len(summary.results) == 2
+
+def test_collect_once() -> None:
+
+    collector = IntelligenceDrivenCollector(
+        http=FakeHTTPClient(),  # type: ignore[arg-type]
+    )
+
+    collector.intelligence["endpoints"] = [
+        {"path": "/api/marketStatus"},
+        {"path": "/api/not-real"},
+    ]
+
+    summary = collector.collect_once()
+
+    assert summary.total == 2
+    assert len(summary.results) == 2
+
+
 

@@ -21,6 +21,14 @@ class CollectionResult:
     metadata_path: Path | None = None
     error: str | None = None
 
+@dataclass(slots=True)
+class CollectionSummary:
+    total: int
+    successful: int
+    failed: int
+    duration_seconds: float
+    results: list[CollectionResult]
+
 
 class IntelligenceDrivenCollector:
     """Collector driven by endpoint_intelligence.json."""
@@ -168,4 +176,54 @@ class IntelligenceDrivenCollector:
                 success=False,
                 error=f"{type(exc).__name__}: {exc}",
             )
+
+    def collect_once(
+        self,
+        endpoints: list[str] | None = None,
+        *,
+        use_cache: bool | None = None,
+    ) -> CollectionSummary:
+
+        import time
+
+        started = time.perf_counter()
+
+        endpoint_list = (
+            endpoints
+            if endpoints is not None
+            else [
+                item["path"]
+                for item in self.endpoints
+            ]
+        )
+
+        results: list[CollectionResult] = []
+
+        successful = 0
+        failed = 0
+
+        for endpoint in endpoint_list:
+
+            result = self.collect_endpoint(
+                endpoint,
+                use_cache=use_cache,
+            )
+
+            results.append(result)
+
+            if result.success:
+                successful += 1
+            else:
+                failed += 1
+
+        duration = time.perf_counter() - started
+
+        return CollectionSummary(
+            total=len(endpoint_list),
+            successful=successful,
+            failed=failed,
+            duration_seconds=duration,
+            results=results,
+        )
+
 
