@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from typing import Any
 
+from .default_parameters import DEFAULT_PARAMETERS
 
 class ParameterResolver:
     """
@@ -24,6 +25,13 @@ class ParameterResolver:
 
         resolved: dict[str, Any] = {}
 
+        endpoint_path = endpoint_info.get("path")
+
+        if endpoint_path in DEFAULT_PARAMETERS:
+            resolved.update(
+                DEFAULT_PARAMETERS[endpoint_path]
+            )
+
         for parameter in endpoint_info.get("parameters", []):
 
             name = parameter.get("name")
@@ -32,7 +40,10 @@ class ParameterResolver:
                 continue
 
             if "default" in parameter:
-                resolved[name] = parameter["default"]
+                resolved.setdefault(
+                    name,
+                    parameter["default"],
+                )
 
         if overrides:
             resolved.update(overrides)
