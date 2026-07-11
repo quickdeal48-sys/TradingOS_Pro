@@ -1,0 +1,1089 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-07-11T00:12:10.648977Z",
+  "metadata": {
+    "path": "/api/marketStatus",
+    "samples": 25,
+    "model": "MarketStatusResponse"
+  },
+  "schema": {
+    "kinds": [
+      "object"
+    ],
+    "nullable": false,
+    "optional": false,
+    "properties": {
+      "giftnifty": {
+        "kinds": [
+          "object"
+        ],
+        "nullable": false,
+        "optional": false,
+        "properties": {
+          "CONTRACTSTRADED": {
+            "kinds": [
+              "integer"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              578,
+              583,
+              54426
+            ]
+          },
+          "DAYCHANGE": {
+            "kinds": [
+              "integer",
+              "number"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              4,
+              2,
+              105
+            ]
+          },
+          "EXPIRYDATE": {
+            "kinds": [
+              "date"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "28-Jul-2026"
+            ]
+          },
+          "INSTRUMENTTYPE": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "FUTIDX"
+            ]
+          },
+          "LASTPRICE": {
+            "kinds": [
+              "integer",
+              "number"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              24106.5,
+              24104.5,
+              24099.5
+            ]
+          },
+          "OPTIONTYPE": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "-"
+            ]
+          },
+          "PERCHANGE": {
+            "kinds": [
+              "number"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              0.02,
+              0.01,
+              0.44
+            ]
+          },
+          "STRIKEPRICE": {
+            "kinds": [
+              "integer"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              0
+            ]
+          },
+          "SYMBOL": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "NIFTY"
+            ]
+          },
+          "TIMESTMP": {
+            "kinds": [
+              "datetime"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "10-Jul-2026 07:06",
+              "10-Jul-2026 07:07",
+              "09-Jul-2026 23:34"
+            ]
+          },
+          "id": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "0/NIFTYFUTIDX28-Jul-2026--"
+            ]
+          }
+        },
+        "items": null,
+        "examples": [
+          {
+            "CONTRACTSTRADED": 578,
+            "DAYCHANGE": 4,
+            "EXPIRYDATE": "28-Jul-2026",
+            "INSTRUMENTTYPE": "FUTIDX",
+            "LASTPRICE": 24106.5,
+            "OPTIONTYPE": "-",
+            "PERCHANGE": 0.02,
+            "STRIKEPRICE": 0,
+            "SYMBOL": "NIFTY",
+            "TIMESTMP": "10-Jul-2026 07:06",
+            "id": "0/NIFTYFUTIDX28-Jul-2026--"
+          },
+          {
+            "CONTRACTSTRADED": 583,
+            "DAYCHANGE": 2,
+            "EXPIRYDATE": "28-Jul-2026",
+            "INSTRUMENTTYPE": "FUTIDX",
+            "LASTPRICE": 24104.5,
+            "OPTIONTYPE": "-",
+            "PERCHANGE": 0.01,
+            "STRIKEPRICE": 0,
+            "SYMBOL": "NIFTY",
+            "TIMESTMP": "10-Jul-2026 07:07",
+            "id": "0/NIFTYFUTIDX28-Jul-2026--"
+          },
+          {
+            "CONTRACTSTRADED": 54426,
+            "DAYCHANGE": 105,
+            "EXPIRYDATE": "28-Jul-2026",
+            "INSTRUMENTTYPE": "FUTIDX",
+            "LASTPRICE": 24099.5,
+            "OPTIONTYPE": "-",
+            "PERCHANGE": 0.44,
+            "STRIKEPRICE": 0,
+            "SYMBOL": "NIFTY",
+            "TIMESTMP": "09-Jul-2026 23:34",
+            "id": "0/NIFTYFUTIDX28-Jul-2026--"
+          }
+        ]
+      },
+      "indicativenifty50": {
+        "kinds": [
+          "object"
+        ],
+        "nullable": false,
+        "optional": false,
+        "properties": {
+          "change": {
+            "kinds": [
+              "number"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              80.72
+            ]
+          },
+          "closingValue": {
+            "kinds": [
+              "number"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              23962.8
+            ]
+          },
+          "dateTime": {
+            "kinds": [
+              "datetime"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "09-Jul-2026 15:30"
+            ]
+          },
+          "finalClosingValue": {
+            "kinds": [
+              "number"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              23962.8
+            ]
+          },
+          "indexLast": {
+            "kinds": [
+              "null"
+            ],
+            "nullable": true,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": []
+          },
+          "indexName": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "NIFTY 50"
+            ]
+          },
+          "indexPercChange": {
+            "kinds": [
+              "null"
+            ],
+            "nullable": true,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": []
+          },
+          "indexTimeVal": {
+            "kinds": [
+              "null"
+            ],
+            "nullable": true,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": []
+          },
+          "indicativeTime": {
+            "kinds": [
+              "null"
+            ],
+            "nullable": true,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": []
+          },
+          "perChange": {
+            "kinds": [
+              "number"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              0.34
+            ]
+          },
+          "status": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "CLOSE"
+            ]
+          }
+        },
+        "items": null,
+        "examples": [
+          {
+            "change": 80.72,
+            "closingValue": 23962.8,
+            "dateTime": "09-Jul-2026 15:30",
+            "finalClosingValue": 23962.8,
+            "indexLast": null,
+            "indexName": "NIFTY 50",
+            "indexPercChange": null,
+            "indexTimeVal": null,
+            "indicativeTime": null,
+            "perChange": 0.34,
+            "status": "CLOSE"
+          }
+        ]
+      },
+      "marketState": {
+        "kinds": [
+          "array"
+        ],
+        "nullable": false,
+        "optional": false,
+        "properties": {},
+        "items": {
+          "kinds": [
+            "object"
+          ],
+          "nullable": false,
+          "optional": false,
+          "properties": {
+            "expiryDate": {
+              "kinds": [
+                "date"
+              ],
+              "nullable": false,
+              "optional": true,
+              "properties": {},
+              "items": null,
+              "examples": [
+                "29-Jul-2026"
+              ]
+            },
+            "index": {
+              "kinds": [
+                "string"
+              ],
+              "nullable": false,
+              "optional": false,
+              "properties": {},
+              "items": null,
+              "examples": [
+                "NIFTY 50",
+                ""
+              ]
+            },
+            "last": {
+              "kinds": [
+                "number",
+                "string"
+              ],
+              "nullable": false,
+              "optional": false,
+              "properties": {},
+              "items": null,
+              "examples": [
+                23962.8,
+                "",
+                "95.6300"
+              ]
+            },
+            "market": {
+              "kinds": [
+                "string"
+              ],
+              "nullable": false,
+              "optional": false,
+              "properties": {},
+              "items": null,
+              "examples": [
+                "Capital Market",
+                "Currency",
+                "Commodity"
+              ]
+            },
+            "marketStatus": {
+              "kinds": [
+                "string"
+              ],
+              "nullable": false,
+              "optional": false,
+              "properties": {},
+              "items": null,
+              "examples": [
+                "Open",
+                "Closed"
+              ]
+            },
+            "marketStatusMessage": {
+              "kinds": [
+                "string"
+              ],
+              "nullable": false,
+              "optional": false,
+              "properties": {},
+              "items": null,
+              "examples": [
+                "Normal Market has Closed",
+                "Market is Closed"
+              ]
+            },
+            "percentChange": {
+              "kinds": [
+                "number",
+                "string"
+              ],
+              "nullable": false,
+              "optional": false,
+              "properties": {},
+              "items": null,
+              "examples": [
+                0.34,
+                ""
+              ]
+            },
+            "slickclass": {
+              "kinds": [
+                "string"
+              ],
+              "nullable": false,
+              "optional": true,
+              "properties": {},
+              "items": null,
+              "examples": [
+                "slick-item"
+              ]
+            },
+            "tradeDate": {
+              "kinds": [
+                "date",
+                "datetime"
+              ],
+              "nullable": false,
+              "optional": false,
+              "properties": {},
+              "items": null,
+              "examples": [
+                "09-Jul-2026 15:30",
+                "10-Jul-2026",
+                "09-Jul-2026"
+              ]
+            },
+            "tradeDateFormatted": {
+              "kinds": [
+                "datetime"
+              ],
+              "nullable": false,
+              "optional": true,
+              "properties": {},
+              "items": null,
+              "examples": [
+                "09-Jul-2026 17:00"
+              ]
+            },
+            "underlying": {
+              "kinds": [
+                "string"
+              ],
+              "nullable": false,
+              "optional": true,
+              "properties": {},
+              "items": null,
+              "examples": [
+                "USDINR"
+              ]
+            },
+            "updated_time": {
+              "kinds": [
+                "datetime"
+              ],
+              "nullable": false,
+              "optional": true,
+              "properties": {},
+              "items": null,
+              "examples": [
+                "09-Jul-2026 17:00"
+              ]
+            },
+            "variation": {
+              "kinds": [
+                "number",
+                "string"
+              ],
+              "nullable": false,
+              "optional": false,
+              "properties": {},
+              "items": null,
+              "examples": [
+                80.75,
+                ""
+              ]
+            }
+          },
+          "items": null,
+          "examples": [
+            {
+              "market": "Capital Market",
+              "marketStatus": "Open",
+              "tradeDate": "09-Jul-2026 15:30",
+              "index": "NIFTY 50",
+              "last": 23962.8,
+              "variation": 80.75,
+              "percentChange": 0.34,
+              "marketStatusMessage": "Normal Market has Closed"
+            },
+            {
+              "market": "Currency",
+              "marketStatus": "Open",
+              "tradeDate": "10-Jul-2026",
+              "index": "",
+              "last": "",
+              "variation": "",
+              "percentChange": "",
+              "marketStatusMessage": "Market is Closed"
+            },
+            {
+              "market": "Commodity",
+              "marketStatus": "Open",
+              "tradeDate": "10-Jul-2026",
+              "index": "",
+              "last": "",
+              "variation": "",
+              "percentChange": "",
+              "marketStatusMessage": "Market is Closed"
+            }
+          ]
+        },
+        "examples": [
+          [
+            {
+              "market": "Capital Market",
+              "marketStatus": "Open",
+              "tradeDate": "09-Jul-2026 15:30",
+              "index": "NIFTY 50",
+              "last": 23962.8,
+              "variation": 80.75,
+              "percentChange": 0.34,
+              "marketStatusMessage": "Normal Market has Closed"
+            },
+            {
+              "market": "Currency",
+              "marketStatus": "Open",
+              "tradeDate": "10-Jul-2026",
+              "index": "",
+              "last": "",
+              "variation": "",
+              "percentChange": "",
+              "marketStatusMessage": "Market is Closed"
+            },
+            {
+              "market": "Commodity",
+              "marketStatus": "Open",
+              "tradeDate": "10-Jul-2026",
+              "index": "",
+              "last": "",
+              "variation": "",
+              "percentChange": "",
+              "marketStatusMessage": "Market is Closed"
+            },
+            {
+              "market": "Debt",
+              "marketStatus": "Open",
+              "tradeDate": "10-Jul-2026",
+              "index": "",
+              "last": "",
+              "variation": "",
+              "percentChange": "",
+              "marketStatusMessage": "Market is Closed"
+            },
+            {
+              "market": "currencyfuture",
+              "marketStatus": "Open",
+              "tradeDate": "10-Jul-2026",
+              "index": "",
+              "last": "95.6300",
+              "variation": "",
+              "percentChange": "",
+              "marketStatusMessage": "Market is Closed",
+              "expiryDate": "29-Jul-2026",
+              "underlying": "USDINR",
+              "updated_time": "09-Jul-2026 17:00",
+              "tradeDateFormatted": "09-Jul-2026 17:00",
+              "slickclass": "slick-item"
+            }
+          ],
+          [
+            {
+              "market": "Capital Market",
+              "marketStatus": "Closed",
+              "tradeDate": "09-Jul-2026 15:30",
+              "index": "NIFTY 50",
+              "last": 23962.8,
+              "variation": 80.75,
+              "percentChange": 0.34,
+              "marketStatusMessage": "Normal Market has Closed"
+            },
+            {
+              "market": "Currency",
+              "marketStatus": "Closed",
+              "tradeDate": "09-Jul-2026",
+              "index": "",
+              "last": "",
+              "variation": "",
+              "percentChange": "",
+              "marketStatusMessage": "Market is Closed"
+            },
+            {
+              "market": "Commodity",
+              "marketStatus": "Closed",
+              "tradeDate": "09-Jul-2026",
+              "index": "",
+              "last": "",
+              "variation": "",
+              "percentChange": "",
+              "marketStatusMessage": "Market is Closed"
+            },
+            {
+              "market": "Debt",
+              "marketStatus": "Closed",
+              "tradeDate": "09-Jul-2026",
+              "index": "",
+              "last": "",
+              "variation": "",
+              "percentChange": "",
+              "marketStatusMessage": "Market is Closed"
+            },
+            {
+              "market": "currencyfuture",
+              "marketStatus": "Closed",
+              "tradeDate": "09-Jul-2026",
+              "index": "",
+              "last": "95.6300",
+              "variation": "",
+              "percentChange": "",
+              "marketStatusMessage": "Market is Closed",
+              "expiryDate": "29-Jul-2026",
+              "underlying": "USDINR",
+              "updated_time": "09-Jul-2026 17:00",
+              "tradeDateFormatted": "09-Jul-2026 17:00",
+              "slickclass": "slick-item"
+            }
+          ]
+        ]
+      },
+      "marketcap": {
+        "kinds": [
+          "object"
+        ],
+        "nullable": false,
+        "optional": false,
+        "properties": {
+          "marketCapinCRRupees": {
+            "kinds": [
+              "number"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              47557244.66
+            ]
+          },
+          "marketCapinCRRupeesFormatted": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "47,557,244.66"
+            ]
+          },
+          "marketCapinLACCRRupees": {
+            "kinds": [
+              "number"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              475.572446552446
+            ]
+          },
+          "marketCapinLACCRRupeesFormatted": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "475.57"
+            ]
+          },
+          "marketCapinTRDollars": {
+            "kinds": [
+              "number"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              4.99
+            ]
+          },
+          "timeStamp": {
+            "kinds": [
+              "date"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "09-Jul-2026"
+            ]
+          },
+          "underlying": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "Market Cap"
+            ]
+          }
+        },
+        "items": null,
+        "examples": [
+          {
+            "timeStamp": "09-Jul-2026",
+            "marketCapinTRDollars": 4.99,
+            "marketCapinLACCRRupees": 475.572446552446,
+            "marketCapinCRRupees": 47557244.66,
+            "marketCapinCRRupeesFormatted": "47,557,244.66",
+            "marketCapinLACCRRupeesFormatted": "475.57",
+            "underlying": "Market Cap"
+          }
+        ]
+      }
+    },
+    "items": null,
+    "examples": [
+      {
+        "marketState": [
+          {
+            "market": "Capital Market",
+            "marketStatus": "Open",
+            "tradeDate": "09-Jul-2026 15:30",
+            "index": "NIFTY 50",
+            "last": 23962.8,
+            "variation": 80.75,
+            "percentChange": 0.34,
+            "marketStatusMessage": "Normal Market has Closed"
+          },
+          {
+            "market": "Currency",
+            "marketStatus": "Open",
+            "tradeDate": "10-Jul-2026",
+            "index": "",
+            "last": "",
+            "variation": "",
+            "percentChange": "",
+            "marketStatusMessage": "Market is Closed"
+          },
+          {
+            "market": "Commodity",
+            "marketStatus": "Open",
+            "tradeDate": "10-Jul-2026",
+            "index": "",
+            "last": "",
+            "variation": "",
+            "percentChange": "",
+            "marketStatusMessage": "Market is Closed"
+          },
+          {
+            "market": "Debt",
+            "marketStatus": "Open",
+            "tradeDate": "10-Jul-2026",
+            "index": "",
+            "last": "",
+            "variation": "",
+            "percentChange": "",
+            "marketStatusMessage": "Market is Closed"
+          },
+          {
+            "market": "currencyfuture",
+            "marketStatus": "Open",
+            "tradeDate": "10-Jul-2026",
+            "index": "",
+            "last": "95.6300",
+            "variation": "",
+            "percentChange": "",
+            "marketStatusMessage": "Market is Closed",
+            "expiryDate": "29-Jul-2026",
+            "underlying": "USDINR",
+            "updated_time": "09-Jul-2026 17:00",
+            "tradeDateFormatted": "09-Jul-2026 17:00",
+            "slickclass": "slick-item"
+          }
+        ],
+        "marketcap": {
+          "timeStamp": "09-Jul-2026",
+          "marketCapinTRDollars": 4.99,
+          "marketCapinLACCRRupees": 475.572446552446,
+          "marketCapinCRRupees": 47557244.66,
+          "marketCapinCRRupeesFormatted": "47,557,244.66",
+          "marketCapinLACCRRupeesFormatted": "475.57",
+          "underlying": "Market Cap"
+        },
+        "indicativenifty50": {
+          "change": 80.72,
+          "closingValue": 23962.8,
+          "dateTime": "09-Jul-2026 15:30",
+          "finalClosingValue": 23962.8,
+          "indexLast": null,
+          "indexName": "NIFTY 50",
+          "indexPercChange": null,
+          "indexTimeVal": null,
+          "indicativeTime": null,
+          "perChange": 0.34,
+          "status": "CLOSE"
+        },
+        "giftnifty": {
+          "CONTRACTSTRADED": 578,
+          "DAYCHANGE": 4,
+          "EXPIRYDATE": "28-Jul-2026",
+          "INSTRUMENTTYPE": "FUTIDX",
+          "LASTPRICE": 24106.5,
+          "OPTIONTYPE": "-",
+          "PERCHANGE": 0.02,
+          "STRIKEPRICE": 0,
+          "SYMBOL": "NIFTY",
+          "TIMESTMP": "10-Jul-2026 07:06",
+          "id": "0/NIFTYFUTIDX28-Jul-2026--"
+        }
+      },
+      {
+        "marketState": [
+          {
+            "market": "Capital Market",
+            "marketStatus": "Open",
+            "tradeDate": "09-Jul-2026 15:30",
+            "index": "NIFTY 50",
+            "last": 23962.8,
+            "variation": 80.75,
+            "percentChange": 0.34,
+            "marketStatusMessage": "Normal Market has Closed"
+          },
+          {
+            "market": "Currency",
+            "marketStatus": "Open",
+            "tradeDate": "10-Jul-2026",
+            "index": "",
+            "last": "",
+            "variation": "",
+            "percentChange": "",
+            "marketStatusMessage": "Market is Closed"
+          },
+          {
+            "market": "Commodity",
+            "marketStatus": "Open",
+            "tradeDate": "10-Jul-2026",
+            "index": "",
+            "last": "",
+            "variation": "",
+            "percentChange": "",
+            "marketStatusMessage": "Market is Closed"
+          },
+          {
+            "market": "Debt",
+            "marketStatus": "Open",
+            "tradeDate": "10-Jul-2026",
+            "index": "",
+            "last": "",
+            "variation": "",
+            "percentChange": "",
+            "marketStatusMessage": "Market is Closed"
+          },
+          {
+            "market": "currencyfuture",
+            "marketStatus": "Open",
+            "tradeDate": "10-Jul-2026",
+            "index": "",
+            "last": "95.6300",
+            "variation": "",
+            "percentChange": "",
+            "marketStatusMessage": "Market is Closed",
+            "expiryDate": "29-Jul-2026",
+            "underlying": "USDINR",
+            "updated_time": "09-Jul-2026 17:00",
+            "tradeDateFormatted": "09-Jul-2026 17:00",
+            "slickclass": "slick-item"
+          }
+        ],
+        "marketcap": {
+          "timeStamp": "09-Jul-2026",
+          "marketCapinTRDollars": 4.99,
+          "marketCapinLACCRRupees": 475.572446552446,
+          "marketCapinCRRupees": 47557244.66,
+          "marketCapinCRRupeesFormatted": "47,557,244.66",
+          "marketCapinLACCRRupeesFormatted": "475.57",
+          "underlying": "Market Cap"
+        },
+        "indicativenifty50": {
+          "change": 80.72,
+          "closingValue": 23962.8,
+          "dateTime": "09-Jul-2026 15:30",
+          "finalClosingValue": 23962.8,
+          "indexLast": null,
+          "indexName": "NIFTY 50",
+          "indexPercChange": null,
+          "indexTimeVal": null,
+          "indicativeTime": null,
+          "perChange": 0.34,
+          "status": "CLOSE"
+        },
+        "giftnifty": {
+          "CONTRACTSTRADED": 583,
+          "DAYCHANGE": 2,
+          "EXPIRYDATE": "28-Jul-2026",
+          "INSTRUMENTTYPE": "FUTIDX",
+          "LASTPRICE": 24104.5,
+          "OPTIONTYPE": "-",
+          "PERCHANGE": 0.01,
+          "STRIKEPRICE": 0,
+          "SYMBOL": "NIFTY",
+          "TIMESTMP": "10-Jul-2026 07:07",
+          "id": "0/NIFTYFUTIDX28-Jul-2026--"
+        }
+      },
+      {
+        "marketState": [
+          {
+            "market": "Capital Market",
+            "marketStatus": "Closed",
+            "tradeDate": "09-Jul-2026 15:30",
+            "index": "NIFTY 50",
+            "last": 23962.8,
+            "variation": 80.75,
+            "percentChange": 0.34,
+            "marketStatusMessage": "Normal Market has Closed"
+          },
+          {
+            "market": "Currency",
+            "marketStatus": "Closed",
+            "tradeDate": "09-Jul-2026",
+            "index": "",
+            "last": "",
+            "variation": "",
+            "percentChange": "",
+            "marketStatusMessage": "Market is Closed"
+          },
+          {
+            "market": "Commodity",
+            "marketStatus": "Closed",
+            "tradeDate": "09-Jul-2026",
+            "index": "",
+            "last": "",
+            "variation": "",
+            "percentChange": "",
+            "marketStatusMessage": "Market is Closed"
+          },
+          {
+            "market": "Debt",
+            "marketStatus": "Closed",
+            "tradeDate": "09-Jul-2026",
+            "index": "",
+            "last": "",
+            "variation": "",
+            "percentChange": "",
+            "marketStatusMessage": "Market is Closed"
+          },
+          {
+            "market": "currencyfuture",
+            "marketStatus": "Closed",
+            "tradeDate": "09-Jul-2026",
+            "index": "",
+            "last": "95.6300",
+            "variation": "",
+            "percentChange": "",
+            "marketStatusMessage": "Market is Closed",
+            "expiryDate": "29-Jul-2026",
+            "underlying": "USDINR",
+            "updated_time": "09-Jul-2026 17:00",
+            "tradeDateFormatted": "09-Jul-2026 17:00",
+            "slickclass": "slick-item"
+          }
+        ],
+        "marketcap": {
+          "timeStamp": "09-Jul-2026",
+          "marketCapinTRDollars": 4.99,
+          "marketCapinLACCRRupees": 475.572446552446,
+          "marketCapinCRRupees": 47557244.66,
+          "marketCapinCRRupeesFormatted": "47,557,244.66",
+          "marketCapinLACCRRupeesFormatted": "475.57",
+          "underlying": "Market Cap"
+        },
+        "indicativenifty50": {
+          "change": 80.72,
+          "closingValue": 23962.8,
+          "dateTime": "09-Jul-2026 15:30",
+          "finalClosingValue": 23962.8,
+          "indexLast": null,
+          "indexName": "NIFTY 50",
+          "indexPercChange": null,
+          "indexTimeVal": null,
+          "indicativeTime": null,
+          "perChange": 0.34,
+          "status": "CLOSE"
+        },
+        "giftnifty": {
+          "CONTRACTSTRADED": 54426,
+          "DAYCHANGE": 105,
+          "EXPIRYDATE": "28-Jul-2026",
+          "INSTRUMENTTYPE": "FUTIDX",
+          "LASTPRICE": 24099.5,
+          "OPTIONTYPE": "-",
+          "PERCHANGE": 0.44,
+          "STRIKEPRICE": 0,
+          "SYMBOL": "NIFTY",
+          "TIMESTMP": "09-Jul-2026 23:34",
+          "id": "0/NIFTYFUTIDX28-Jul-2026--"
+        }
+      }
+    ]
+  }
+}

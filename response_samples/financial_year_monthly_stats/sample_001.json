@@ -1,0 +1,119 @@
+{
+  "_meta": {
+    "path": "/api/financial-year-monthlyStats",
+    "url": "https://www.nseindia.com/api/financial-year-monthlyStats",
+    "source": "www.nseindia.com.har",
+    "status": 200,
+    "content_type": "application/json"
+  },
+  "data": [
+    {
+      "from_date": "2026",
+      "to_date": "2027"
+    },
+    {
+      "from_date": "2025",
+      "to_date": "2026"
+    },
+    {
+      "from_date": "2024",
+      "to_date": "2025"
+    },
+    {
+      "from_date": "2023",
+      "to_date": "2024"
+    },
+    {
+      "from_date": "2022",
+      "to_date": "2023"
+    },
+    {
+      "from_date": "2021",
+      "to_date": "2022"
+    },
+    {
+      "from_date": "2020",
+      "to_date": "2021"
+    },
+    {
+      "from_date": "2019",
+      "to_date": "2020"
+    },
+    {
+      "from_date": "2018",
+      "to_date": "2019"
+    },
+    {
+      "from_date": "2017",
+      "to_date": "2018"
+    },
+    {
+      "from_date": "2016",
+      "to_date": "2017"
+    },
+    {
+      "from_date": "2015",
+      "to_date": "2016"
+    },
+    {
+      "from_date": "2014",
+      "to_date": "2015"
+    },
+    {
+      "from_date": "2013",
+      "to_date": "2014"
+    },
+    {
+      "from_date": "2012",
+      "to_date": "2013"
+    },
+    {
+      "from_date": "2011",
+      "to_date": "2012"
+    },
+    {
+      "from_date": "2010",
+      "to_date": "2011"
+    },
+    {
+      "from_date": "2009",
+      "to_date": "2010"
+    },
+    {
+      "from_date": "2008",
+      "to_date": "2009"
+    },
+    {
+      "from_date": "2007",
+      "to_date": "2008"
+    },
+    {
+      "from_date": "2006",
+      "to_date": "2007"
+    },
+    {
+      "from_date": "2005",
+      "to_date": "2006"
+    },
+    {
+      "from_date": "2004",
+      "to_date": "2005"
+    },
+    {
+      "from_date": "2003",
+      "to_date": "2004"
+    },
+    {
+      "from_date": "2002",
+      "to_date": "2003"
+    },
+    {
+      "from_date": "2001",
+      "to_date": "2002"
+    },
+    {
+      "from_date": "2000",
+      "to_date": "2001"
+    }
+  ]
+}

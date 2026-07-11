@@ -1,0 +1,178 @@
+{
+  "added": [],
+  "removed": [
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/all-cd-symbols"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/all-upcoming-issues"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/allMarketStatus"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/chart-databyindex-preopen"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/commodity-futures"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/currency-derivatives"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/daily-reports"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/eventnotification"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/financial-monthlyStats"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/financial-year-monthlyStats"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/getNotes20"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/historical-spot-price"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/historical-spot-price-master"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/historicalOR/monthly-sett-stats-data"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/historicalOR/monthly-sett-stats-year"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/irf-derivatives"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/live-analysis-most-active-underlying"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/live-analysis-oi-spurts-contracts"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/live-analysis-oi-spurts-underlyings"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/live-ofs-active-issues"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/live-ofs-past-issues"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/liveCurrency-derivatives"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/liveEquity-derivatives"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/liveInterest-rate-future"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/liveIppActive-issues"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/liveIppPast-issues"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/lwf"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/market-data-pre-open-fno"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/marketStatus"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/master-quote"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/merged-daily-reports"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/monthly-reports"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/ncbgsec-pastissues"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/noncompbid-issue"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/option-chain-contract-info"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/option-chain-currency"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/option-chain-v3"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/refrates"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/regulatorymodulestatus"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/reports"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/snapshot-derivatives-equity"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/zczp-active-issue"
+    },
+    {
+      "host": "www.nseindia.com",
+      "path": "/api/zipem"
+    }
+  ],
+  "changed": []
+}

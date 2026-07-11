@@ -1,0 +1,383 @@
+{
+  "source_hars": 3,
+  "total_unique_endpoints": 43,
+  "endpoints": {
+    "/api/all-cd-symbols": {
+      "count": 1,
+      "statuses": {
+        "200": 1
+      },
+      "parameters": []
+    },
+    "/api/all-upcoming-issues": {
+      "count": 3,
+      "statuses": {
+        "200": 3
+      },
+      "parameters": [
+        "category"
+      ]
+    },
+    "/api/allMarketStatus": {
+      "count": 6,
+      "statuses": {
+        "200": 6
+      },
+      "parameters": []
+    },
+    "/api/chart-databyindex-preopen": {
+      "count": 1,
+      "statuses": {
+        "200": 1
+      },
+      "parameters": []
+    },
+    "/api/commodity-futures": {
+      "count": 5,
+      "statuses": {
+        "200": 5
+      },
+      "parameters": [
+        "csv",
+        "selectValFormat",
+        "type"
+      ]
+    },
+    "/api/currency-derivatives": {
+      "count": 3,
+      "statuses": {
+        "200": 3
+      },
+      "parameters": [
+        "index"
+      ]
+    },
+    "/api/daily-reports": {
+      "count": 72,
+      "statuses": {
+        "200": 72
+      },
+      "parameters": [
+        "key"
+      ]
+    },
+    "/api/eventnotification": {
+      "count": 56,
+      "statuses": {
+        "200": 56
+      },
+      "parameters": []
+    },
+    "/api/financial-monthlyStats": {
+      "count": 5,
+      "statuses": {
+        "200": 5
+      },
+      "parameters": [
+        "from_date",
+        "to_date"
+      ]
+    },
+    "/api/financial-year-monthlyStats": {
+      "count": 2,
+      "statuses": {
+        "200": 2
+      },
+      "parameters": []
+    },
+    "/api/getNotes20": {
+      "count": 48,
+      "statuses": {
+        "200": 48
+      },
+      "parameters": [
+        "url"
+      ]
+    },
+    "/api/historical-spot-price": {
+      "count": 2,
+      "statuses": {
+        "200": 2
+      },
+      "parameters": [
+        "fromDate",
+        "toDate"
+      ]
+    },
+    "/api/historical-spot-price-master": {
+      "count": 1,
+      "statuses": {
+        "200": 1
+      },
+      "parameters": []
+    },
+    "/api/historicalOR/monthly-sett-stats-data": {
+      "count": 2,
+      "statuses": {
+        "200": 2
+      },
+      "parameters": [
+        "finYear"
+      ]
+    },
+    "/api/historicalOR/monthly-sett-stats-year": {
+      "count": 1,
+      "statuses": {
+        "200": 1
+      },
+      "parameters": []
+    },
+    "/api/irf-derivatives": {
+      "count": 3,
+      "statuses": {
+        "200": 3
+      },
+      "parameters": [
+        "index"
+      ]
+    },
+    "/api/live-analysis-most-active-underlying": {
+      "count": 5,
+      "statuses": {
+        "200": 5
+      },
+      "parameters": []
+    },
+    "/api/live-analysis-oi-spurts-contracts": {
+      "count": 1,
+      "statuses": {
+        "200": 1
+      },
+      "parameters": []
+    },
+    "/api/live-analysis-oi-spurts-underlyings": {
+      "count": 1,
+      "statuses": {
+        "200": 1
+      },
+      "parameters": []
+    },
+    "/api/live-ofs-active-issues": {
+      "count": 4,
+      "statuses": {
+        "200": 4
+      },
+      "parameters": []
+    },
+    "/api/live-ofs-past-issues": {
+      "count": 3,
+      "statuses": {
+        "200": 3
+      },
+      "parameters": [
+        "index"
+      ]
+    },
+    "/api/liveCurrency-derivatives": {
+      "count": 2,
+      "statuses": {
+        "200": 2
+      },
+      "parameters": [
+        "csv",
+        "index",
+        "key",
+        "selectValFormat"
+      ]
+    },
+    "/api/liveEquity-derivatives": {
+      "count": 2,
+      "statuses": {
+        "200": 2
+      },
+      "parameters": [
+        "csv",
+        "index",
+        "selectValFormat"
+      ]
+    },
+    "/api/liveInterest-rate-future": {
+      "count": 9,
+      "statuses": {
+        "200": 9
+      },
+      "parameters": [
+        "csv",
+        "index",
+        "key",
+        "selectValFormat",
+        "type"
+      ]
+    },
+    "/api/liveIppActive-issues": {
+      "count": 1,
+      "statuses": {
+        "200": 1
+      },
+      "parameters": []
+    },
+    "/api/liveIppPast-issues": {
+      "count": 1,
+      "statuses": {
+        "200": 1
+      },
+      "parameters": []
+    },
+    "/api/lwf": {
+      "count": 1,
+      "statuses": {
+        "200": 1
+      },
+      "parameters": [
+        "type"
+      ]
+    },
+    "/api/market-data-pre-open-fno": {
+      "count": 5,
+      "statuses": {
+        "200": 5
+      },
+      "parameters": [
+        "csv",
+        "key",
+        "selectValFormat"
+      ]
+    },
+    "/api/marketStatus": {
+      "count": 252,
+      "statuses": {
+        "200": 251,
+        "0": 1
+      },
+      "parameters": []
+    },
+    "/api/master-quote": {
+      "count": 5,
+      "statuses": {
+        "200": 5
+      },
+      "parameters": []
+    },
+    "/api/merged-daily-reports": {
+      "count": 216,
+      "statuses": {
+        "200": 216
+      },
+      "parameters": [
+        "key"
+      ]
+    },
+    "/api/monthly-reports": {
+      "count": 54,
+      "statuses": {
+        "200": 54
+      },
+      "parameters": [
+        "key"
+      ]
+    },
+    "/api/ncbgsec-pastissues": {
+      "count": 1,
+      "statuses": {
+        "200": 1
+      },
+      "parameters": [
+        "index"
+      ]
+    },
+    "/api/noncompbid-issue": {
+      "count": 2,
+      "statuses": {
+        "200": 2
+      },
+      "parameters": [
+        "index"
+      ]
+    },
+    "/api/option-chain-contract-info": {
+      "count": 13,
+      "statuses": {
+        "200": 13
+      },
+      "parameters": [
+        "symbol"
+      ]
+    },
+    "/api/option-chain-currency": {
+      "count": 6,
+      "statuses": {
+        "200": 6
+      },
+      "parameters": [
+        "symbol"
+      ]
+    },
+    "/api/option-chain-v3": {
+      "count": 15,
+      "statuses": {
+        "200": 15
+      },
+      "parameters": [
+        "expiry",
+        "strike",
+        "symbol",
+        "type"
+      ]
+    },
+    "/api/refrates": {
+      "count": 1,
+      "statuses": {
+        "200": 1
+      },
+      "parameters": [
+        "index"
+      ]
+    },
+    "/api/regulatorymodulestatus": {
+      "count": 56,
+      "statuses": {
+        "200": 56
+      },
+      "parameters": []
+    },
+    "/api/reports": {
+      "count": 42,
+      "statuses": {
+        "200": 16,
+        "404": 26
+      },
+      "parameters": [
+        "archives",
+        "date",
+        "type"
+      ]
+    },
+    "/api/snapshot-derivatives-equity": {
+      "count": 15,
+      "statuses": {
+        "200": 15
+      },
+      "parameters": [
+        "index",
+        "limit"
+      ]
+    },
+    "/api/zczp-active-issue": {
+      "count": 2,
+      "statuses": {
+        "200": 2
+      },
+      "parameters": []
+    },
+    "/api/zipem": {
+      "count": 13,
+      "statuses": {
+        "200": 13
+      },
+      "parameters": [
+        "fileURLs",
+        "type"
+      ]
+    }
+  }
+}

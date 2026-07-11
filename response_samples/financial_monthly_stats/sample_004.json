@@ -1,0 +1,107 @@
+{
+  "_meta": {
+    "path": "/api/financial-monthlyStats",
+    "url": "https://www.nseindia.com/api/financial-monthlyStats?from_date=Apr-2024&to_date=Mar-2025",
+    "source": "www.nseindia.com.har",
+    "status": 200,
+    "content_type": "application/json"
+  },
+  "data": [
+    {
+      "st_date": "Apr-2024",
+      "st_Mtm": "24836.54",
+      "st_Final": "435.98",
+      "st_Premium": "11915.18",
+      "st_Excercise": "3958.25",
+      "st_Total": "41145.95"
+    },
+    {
+      "st_date": "May-2024",
+      "st_Mtm": "37390.64",
+      "st_Final": "862.45",
+      "st_Premium": "14393.78",
+      "st_Excercise": "3302.45",
+      "st_Total": "55949.32"
+    },
+    {
+      "st_date": "Jan-2025",
+      "st_Mtm": "61325.35",
+      "st_Final": "302.65",
+      "st_Premium": "14662.91",
+      "st_Excercise": "3383.26",
+      "st_Total": "79674.17"
+    },
+    {
+      "st_date": "Jun-2024",
+      "st_Mtm": "58839.05",
+      "st_Final": "348.6",
+      "st_Premium": "13912.5",
+      "st_Excercise": "5283.66",
+      "st_Total": "78383.82"
+    },
+    {
+      "st_date": "Jul-2024",
+      "st_Mtm": "34038.46",
+      "st_Final": "270.26",
+      "st_Premium": "12522.08",
+      "st_Excercise": "3257.71",
+      "st_Total": "50088.51"
+    },
+    {
+      "st_date": "Aug-2024",
+      "st_Mtm": "43639.07",
+      "st_Final": "254.13",
+      "st_Premium": "12203.92",
+      "st_Excercise": "3449.75",
+      "st_Total": "59546.87"
+    },
+    {
+      "st_date": "Sep-2024",
+      "st_Mtm": "34679.74",
+      "st_Final": "330.37",
+      "st_Premium": "14041.29",
+      "st_Excercise": "4358.4",
+      "st_Total": "53409.8"
+    },
+    {
+      "st_date": "Oct-2024",
+      "st_Mtm": "50274.54",
+      "st_Final": "490.31",
+      "st_Premium": "16228.75",
+      "st_Excercise": "4598.49",
+      "st_Total": "71592.09"
+    },
+    {
+      "st_date": "Nov-2024",
+      "st_Mtm": "44264.24",
+      "st_Final": "424.79",
+      "st_Premium": "13388",
+      "st_Excercise": "3590.1",
+      "st_Total": "61667.13"
+    },
+    {
+      "st_date": "Dec-2024",
+      "st_Mtm": "29602.03",
+      "st_Final": "130.06",
+      "st_Premium": "14565.06",
+      "st_Excercise": "3523.93",
+      "st_Total": "47821.08"
+    },
+    {
+      "st_date": "Mar-2025",
+      "st_Mtm": "34106.32",
+      "st_Final": "251.33",
+      "st_Premium": "11465.27",
+      "st_Excercise": "2522.23",
+      "st_Total": "48345.14"
+    },
+    {
+      "st_date": "Feb-2025",
+      "st_Mtm": "41989.95",
+      "st_Final": "496.47",
+      "st_Premium": "12131.93",
+      "st_Excercise": "2128.1",
+      "st_Total": "56746.44"
+    }
+  ]
+}

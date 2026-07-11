@@ -1,0 +1,49 @@
+{
+  "_meta": {
+    "path": "/api/eventnotification",
+    "url": "https://www.nseindia.com/api/eventnotification",
+    "source": "www.nseindia.com.har",
+    "status": 200,
+    "content_type": "application/json"
+  },
+  "data": {
+    "success": true,
+    "message": "Data fetched successfully",
+    "data": [
+      {
+        "ID": 46,
+        "EVENT_DATE": "2026-06-12T00:00:00.000Z",
+        "TITLE": "Hexagon Nutrition Limited listing on NSE",
+        "CATEGORY_NAME": "Listing Ceremony",
+        "SLUG_URL": "/hexagon-nutrition-limited-listing-on-nse",
+        "EVENT_START_TIMESTAMP": "2026-06-12T12:08:00.000Z",
+        "EVENT_END_TIMESTAMP": "2026-06-12T12:08:00.000Z",
+        "EVENT_DATE_LABEL": "PAST",
+        "THUMBNAIL_URL": "https://nsearchives.nseindia.com//web/event/2026-06/300x200_20260615173807.jpg"
+      },
+      {
+        "ID": 45,
+        "EVENT_DATE": "2026-06-02T00:00:00.000Z",
+        "TITLE": "Mercury EV- Tech Limited on getting listed on NSE ",
+        "CATEGORY_NAME": "Listing Ceremony",
+        "SLUG_URL": "/mercury-ev--tech-limited-on-getting-listed-on-nse",
+        "EVENT_START_TIMESTAMP": "2026-06-02T11:15:00.000Z",
+        "EVENT_END_TIMESTAMP": "2026-06-02T11:15:00.000Z",
+        "EVENT_DATE_LABEL": "PAST",
+        "THUMBNAIL_URL": "https://nsearchives.nseindia.com//web/event/2026-06/300x200_20260602164425.jpg"
+      },
+      {
+        "ID": 43,
+        "EVENT_DATE": "2026-05-21T00:00:00.000Z",
+        "TITLE": "Visit of the President of the Republic of Cyprus ",
+        "CATEGORY_NAME": "Others",
+        "SLUG_URL": "/visit-of-the-president-of-the-republic-of-cyprus",
+        "EVENT_START_TIMESTAMP": "2026-05-21T05:50:00.000Z",
+        "EVENT_END_TIMESTAMP": "2026-05-21T05:50:00.000Z",
+        "EVENT_DATE_LABEL": "PAST",
+        "THUMBNAIL_URL": "https://nsearchives.nseindia.com//web/event/2026-05/300x200_20260525112026.jpg"
+      }
+    ],
+    "responseCode": 200
+  }
+}

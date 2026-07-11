@@ -1,0 +1,1859 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-07-11T00:12:10.711396Z",
+  "metadata": {
+    "path": "/api/regulatorymodulestatus",
+    "samples": 4,
+    "model": "RegulatorymodulestatusResponse"
+  },
+  "schema": {
+    "kinds": [
+      "object"
+    ],
+    "nullable": false,
+    "optional": false,
+    "properties": {
+      "data": {
+        "kinds": [
+          "object"
+        ],
+        "nullable": false,
+        "optional": false,
+        "properties": {
+          "52week_high": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "52week_low": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "IS_NRML_EQ_ENABLE": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "IS_NRML_ORDERBOOK_CLEAR_ENABLE": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "ca2_auction": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "ca2_symbols": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "ca2_timings": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "callautiontiming": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "cd_contract": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "cd_currency_chain": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "cd_getquote_data": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "cd_master": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "cd_mostactive": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "cd_mostactive_oi": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "cd_online": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "cd_reference_rate": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "cd_refrarate_futric": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "cd_suggest": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "cd_trade_stats": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "circular_listed_companies": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "cm_adv_dec_unch": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "cm_blstock_data": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "cm_etf_data": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "cm_etfgold_data": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "cm_gainer_losser": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "cm_most_active": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "cm_price_band_hitters": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "cm_sgb_data": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "cm_sme_data": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "cm_suggest": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "cm_t0_data": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "cms_removal": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "cor_ann_mutual_fund_pit_dis": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "corp_announce_cradisclosures": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "false"
+            ]
+          },
+          "corp_announce_dtdisclosures": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "corporate_governance": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "csp_policy": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "currency_derivative_data": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "currency_spread": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "currency_summary": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "daily_report": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "dashboard_preopen_index": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "debt_suggest": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "dissemination_flag": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "equity_derivative_data": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "equity_indices_category": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "etf_master": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "fo_master_data": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "fo_mostactive_by_oi": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "fo_mostactive_calls_puts": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "fo_mostactive_contract": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "fo_mostactive_underlying": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "fo_oi_spurts_contracts": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "fo_oi_spurts_underlying": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "fo_spread": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "fo_suggest": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "getCommodityGetquote": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "getQuoteBonds": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "getQuoteEquity": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "getQuoteVolatility": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "getRegulationNewIndicators": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "graph_charts_index": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "home_market_turnover": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "ilq_master": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "index_advance_declines": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "index_equity_data": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "index_equity_graph": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "index_indicative_close": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "indicative_close": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "indices_homepage": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "intraday_graph": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "ipo_active_category": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "ipo_active_mid": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "ipo_bid_details_debt": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "ird_currency_chain": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "ird_master": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "ird_mostactive": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "ird_nbf": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "ird_spread": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "ird_suggest": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "ird_trade_stats": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "issuer_offer_documents": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "large_deals": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "market_stat": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "mdr_algo_turnover_cds": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "mdr_algo_turnover_cm": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "mdr_algo_turnover_commodity": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "mdr_algo_turnover_fao": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "media_coverages": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "mf_suggest": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "mongoHistoricalCM": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "false"
+            ]
+          },
+          "mongoHistoricalDM": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "false"
+            ]
+          },
+          "newGetQuote": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "new_corporates_home_page": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "new_get_quote_page": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "niftynxt": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "nsdl_loading": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "nse_cd_contract_ddmmyyyy_csv_gz": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "nse_cd_spdcontract_ddmmyyyy_csv_gz": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "nse_cm_security_ddmmyyyy_csv_gz": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "nse_com_contract_ddmmyyyy_csv_gz": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "nse_fo_contract_ddmmyyyy_csv_gz": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "nse_fo_spdcontract_ddmmyyyy_csv_gz": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "ofs_issue_info": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "optionchain_oracle": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "pit_ebd": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "pit_qd": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "preOpen_charts_allOnline": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "preOpen_status": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "preopen_data_list": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "preopen_data_symbol": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "preopen_indices_advdec": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "preopen_indices_homepage": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "press_releases": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "priceWatch_slb_seriesmaster": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "priceWatch_slb_serieswise": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "priceWatch_slb_symbolwise": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "quotesurveillanceindicator": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "rights_issue_info": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "scheme_summary_mf": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "secretrial_regulatory": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "sgb_suggest": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "sme_ipo_issue_info": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "statementimpact": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "t0settlement": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "tender_issue_info": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "viewmaster_indexname": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "xbrl": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "xcurr_mostactive": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          },
+          "zczpsse": {
+            "kinds": [
+              "string"
+            ],
+            "nullable": false,
+            "optional": false,
+            "properties": {},
+            "items": null,
+            "examples": [
+              "true"
+            ]
+          }
+        },
+        "items": null,
+        "examples": [
+          {
+            "optionchain_oracle": "true",
+            "intraday_graph": "true",
+            "cd_suggest": "true",
+            "currency_spread": "true",
+            "cd_currency_chain": "true",
+            "getRegulationNewIndicators": "true",
+            "ipo_active_mid": "true",
+            "zczpsse": "true",
+            "mdr_algo_turnover_cm": "true",
+            "media_coverages": "true",
+            "cm_etfgold_data": "true",
+            "ird_suggest": "true",
+            "cor_ann_mutual_fund_pit_dis": "true",
+            "cd_reference_rate": "true",
+            "ca2_auction": "true",
+            "sgb_suggest": "true",
+            "getQuoteVolatility": "true",
+            "nse_com_contract_ddmmyyyy_csv_gz": "true",
+            "pit_qd": "true",
+            "fo_master_data": "true",
+            "fo_mostactive_contract": "true",
+            "daily_report": "true",
+            "viewmaster_indexname": "true",
+            "equity_indices_category": "true",
+            "nse_cd_spdcontract_ddmmyyyy_csv_gz": "true",
+            "getCommodityGetquote": "true",
+            "sme_ipo_issue_info": "true",
+            "getQuoteEquity": "true",
+            "cm_etf_data": "true",
+            "quotesurveillanceindicator": "true",
+            "52week_high": "true",
+            "cd_getquote_data": "true",
+            "cd_mostactive_oi": "true",
+            "cm_t0_data": "true",
+            "mongoHistoricalDM": "false",
+            "new_corporates_home_page": "true",
+            "nsdl_loading": "true",
+            "ird_spread": "true",
+            "ird_master": "true",
+            "corporate_governance": "true",
+            "rights_issue_info": "true",
+            "indices_homepage": "true",
+            "fo_spread": "true",
+            "52week_low": "true",
+            "statementimpact": "true",
+            "ca2_timings": "true",
+            "preOpen_charts_allOnline": "true",
+            "cm_sme_data": "true",
+            "fo_suggest": "true",
+            "nse_cm_security_ddmmyyyy_csv_gz": "true",
+            "cm_adv_dec_unch": "true",
+            "equity_derivative_data": "true",
+            "fo_oi_spurts_contracts": "true",
+            "mongoHistoricalCM": "false",
+            "priceWatch_slb_serieswise": "true",
+            "cd_master": "true",
+            "priceWatch_slb_seriesmaster": "true",
+            "fo_oi_spurts_underlying": "true",
+            "index_advance_declines": "true",
+            "ipo_active_category": "true",
+            "cd_mostactive": "true",
+            "preopen_indices_homepage": "true",
+            "graph_charts_index": "true",
+            "press_releases": "true",
+            "ilq_master": "true",
+            "IS_NRML_ORDERBOOK_CLEAR_ENABLE": "true",
+            "newGetQuote": "true",
+            "market_stat": "true",
+            "cd_online": "true",
+            "ca2_symbols": "true",
+            "fo_mostactive_calls_puts": "true",
+            "cm_sgb_data": "true",
+            "xcurr_mostactive": "true",
+            "preopen_data_symbol": "true",
+            "tender_issue_info": "true",
+            "preopen_data_list": "true",
+            "ird_mostactive": "true",
+            "large_deals": "true",
+            "dashboard_preopen_index": "true",
+            "currency_derivative_data": "true",
+            "cd_contract": "true",
+            "corp_announce_dtdisclosures": "true",
+            "mdr_algo_turnover_fao": "true",
+            "index_equity_data": "true",
+            "priceWatch_slb_symbolwise": "true",
+            "issuer_offer_documents": "true",
+            "xbrl": "true",
+            "cm_blstock_data": "true",
+            "cd_refrarate_futric": "true",
+            "t0settlement": "true",
+            "circular_listed_companies": "true",
+            "cm_suggest": "true",
+            "secretrial_regulatory": "true",
+            "mdr_algo_turnover_cds": "true",
+            "ird_trade_stats": "true",
+            "cd_trade_stats": "true",
+            "indicative_close": "true",
+            "pit_ebd": "true",
+            "fo_mostactive_underlying": "true",
+            "corp_announce_cradisclosures": "false",
+            "dissemination_flag": "true",
+            "etf_master": "true",
+            "niftynxt": "true",
+            "currency_summary": "true",
+            "nse_fo_spdcontract_ddmmyyyy_csv_gz": "true",
+            "preOpen_status": "true",
+            "new_get_quote_page": "true",
+            "csp_policy": "true",
+            "mf_suggest": "true",
+            "index_equity_graph": "true",
+            "nse_cd_contract_ddmmyyyy_csv_gz": "true",
+            "fo_mostactive_by_oi": "true",
+            "IS_NRML_EQ_ENABLE": "true",
+            "cms_removal": "true",
+            "debt_suggest": "true",
+            "preopen_indices_advdec": "true",
+            "scheme_summary_mf": "true",
+            "ird_nbf": "true",
+            "ipo_bid_details_debt": "true",
+            "mdr_algo_turnover_commodity": "true",
+            "home_market_turnover": "true",
+            "index_indicative_close": "true",
+            "ird_currency_chain": "true",
+            "cm_most_active": "true",
+            "cm_gainer_losser": "true",
+            "cm_price_band_hitters": "true",
+            "ofs_issue_info": "true",
+            "nse_fo_contract_ddmmyyyy_csv_gz": "true",
+            "getQuoteBonds": "true",
+            "callautiontiming": "true"
+          }
+        ]
+      }
+    },
+    "items": null,
+    "examples": [
+      {
+        "data": {
+          "optionchain_oracle": "true",
+          "intraday_graph": "true",
+          "cd_suggest": "true",
+          "currency_spread": "true",
+          "cd_currency_chain": "true",
+          "getRegulationNewIndicators": "true",
+          "ipo_active_mid": "true",
+          "zczpsse": "true",
+          "mdr_algo_turnover_cm": "true",
+          "media_coverages": "true",
+          "cm_etfgold_data": "true",
+          "ird_suggest": "true",
+          "cor_ann_mutual_fund_pit_dis": "true",
+          "cd_reference_rate": "true",
+          "ca2_auction": "true",
+          "sgb_suggest": "true",
+          "getQuoteVolatility": "true",
+          "nse_com_contract_ddmmyyyy_csv_gz": "true",
+          "pit_qd": "true",
+          "fo_master_data": "true",
+          "fo_mostactive_contract": "true",
+          "daily_report": "true",
+          "viewmaster_indexname": "true",
+          "equity_indices_category": "true",
+          "nse_cd_spdcontract_ddmmyyyy_csv_gz": "true",
+          "getCommodityGetquote": "true",
+          "sme_ipo_issue_info": "true",
+          "getQuoteEquity": "true",
+          "cm_etf_data": "true",
+          "quotesurveillanceindicator": "true",
+          "52week_high": "true",
+          "cd_getquote_data": "true",
+          "cd_mostactive_oi": "true",
+          "cm_t0_data": "true",
+          "mongoHistoricalDM": "false",
+          "new_corporates_home_page": "true",
+          "nsdl_loading": "true",
+          "ird_spread": "true",
+          "ird_master": "true",
+          "corporate_governance": "true",
+          "rights_issue_info": "true",
+          "indices_homepage": "true",
+          "fo_spread": "true",
+          "52week_low": "true",
+          "statementimpact": "true",
+          "ca2_timings": "true",
+          "preOpen_charts_allOnline": "true",
+          "cm_sme_data": "true",
+          "fo_suggest": "true",
+          "nse_cm_security_ddmmyyyy_csv_gz": "true",
+          "cm_adv_dec_unch": "true",
+          "equity_derivative_data": "true",
+          "fo_oi_spurts_contracts": "true",
+          "mongoHistoricalCM": "false",
+          "priceWatch_slb_serieswise": "true",
+          "cd_master": "true",
+          "priceWatch_slb_seriesmaster": "true",
+          "fo_oi_spurts_underlying": "true",
+          "index_advance_declines": "true",
+          "ipo_active_category": "true",
+          "cd_mostactive": "true",
+          "preopen_indices_homepage": "true",
+          "graph_charts_index": "true",
+          "press_releases": "true",
+          "ilq_master": "true",
+          "IS_NRML_ORDERBOOK_CLEAR_ENABLE": "true",
+          "newGetQuote": "true",
+          "market_stat": "true",
+          "cd_online": "true",
+          "ca2_symbols": "true",
+          "fo_mostactive_calls_puts": "true",
+          "cm_sgb_data": "true",
+          "xcurr_mostactive": "true",
+          "preopen_data_symbol": "true",
+          "tender_issue_info": "true",
+          "preopen_data_list": "true",
+          "ird_mostactive": "true",
+          "large_deals": "true",
+          "dashboard_preopen_index": "true",
+          "currency_derivative_data": "true",
+          "cd_contract": "true",
+          "corp_announce_dtdisclosures": "true",
+          "mdr_algo_turnover_fao": "true",
+          "index_equity_data": "true",
+          "priceWatch_slb_symbolwise": "true",
+          "issuer_offer_documents": "true",
+          "xbrl": "true",
+          "cm_blstock_data": "true",
+          "cd_refrarate_futric": "true",
+          "t0settlement": "true",
+          "circular_listed_companies": "true",
+          "cm_suggest": "true",
+          "secretrial_regulatory": "true",
+          "mdr_algo_turnover_cds": "true",
+          "ird_trade_stats": "true",
+          "cd_trade_stats": "true",
+          "indicative_close": "true",
+          "pit_ebd": "true",
+          "fo_mostactive_underlying": "true",
+          "corp_announce_cradisclosures": "false",
+          "dissemination_flag": "true",
+          "etf_master": "true",
+          "niftynxt": "true",
+          "currency_summary": "true",
+          "nse_fo_spdcontract_ddmmyyyy_csv_gz": "true",
+          "preOpen_status": "true",
+          "new_get_quote_page": "true",
+          "csp_policy": "true",
+          "mf_suggest": "true",
+          "index_equity_graph": "true",
+          "nse_cd_contract_ddmmyyyy_csv_gz": "true",
+          "fo_mostactive_by_oi": "true",
+          "IS_NRML_EQ_ENABLE": "true",
+          "cms_removal": "true",
+          "debt_suggest": "true",
+          "preopen_indices_advdec": "true",
+          "scheme_summary_mf": "true",
+          "ird_nbf": "true",
+          "ipo_bid_details_debt": "true",
+          "mdr_algo_turnover_commodity": "true",
+          "home_market_turnover": "true",
+          "index_indicative_close": "true",
+          "ird_currency_chain": "true",
+          "cm_most_active": "true",
+          "cm_gainer_losser": "true",
+          "cm_price_band_hitters": "true",
+          "ofs_issue_info": "true",
+          "nse_fo_contract_ddmmyyyy_csv_gz": "true",
+          "getQuoteBonds": "true",
+          "callautiontiming": "true"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "endpoints": 9,
+  "models": [
+    {
+      "endpoint": "/api/eventnotification",
+      "model": "EventnotificationResponse",
+      "module": "eventnotification",
+      "samples": 4
+    },
+    {
+      "endpoint": "/api/financial-monthlyStats",
+      "model": "FinancialMonthlyStatsResponse",
+      "module": "financial_monthlystats",
+      "samples": 4
+    },
+    {
+      "endpoint": "/api/financial-year-monthlyStats",
+      "model": "FinancialYearMonthlyStatsResponse",
+      "module": "financial_year_monthlystats",
+      "samples": 1
+    },
+    {
+      "endpoint": "/api/live-analysis-most-active-underlying",
+      "model": "AnalysisMostActiveUnderlyingResponse",
+      "module": "live_analysis_most_active_underlying",
+      "samples": 1
+    },
+    {
+      "endpoint": "/api/marketStatus",
+      "model": "MarketStatusResponse",
+      "module": "marketstatus",
+      "samples": 25
+    },
+    {
+      "endpoint": "/api/master-quote",
+      "model": "MasterQuoteResponse",
+      "module": "master_quote",
+      "samples": 2
+    },
+    {
+      "endpoint": "/api/option-chain-contract-info",
+      "model": "OptionChainContractInfoResponse",
+      "module": "option_chain_contract_info",
+      "samples": 2
+    },
+    {
+      "endpoint": "/api/option-chain-v3",
+      "model": "OptionChainV3Response",
+      "module": "option_chain_v3",
+      "samples": 2
+    },
+    {
+      "endpoint": "/api/regulatorymodulestatus",
+      "model": "RegulatorymodulestatusResponse",
+      "module": "regulatorymodulestatus",
+      "samples": 4
+    }
+  ],
+  "diffs": {}
+}

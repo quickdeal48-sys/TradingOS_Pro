@@ -1,0 +1,1939 @@
+{
+  "files_scanned": 3,
+  "har_files_scanned": 3,
+  "total_requests": 1221,
+  "nse_requests": 940,
+  "api_requests": 939,
+  "failures": [],
+  "endpoints": [
+    {
+      "endpoint_id": "a813383d8175",
+      "host": "www.nseindia.com",
+      "path": "/api/live-analysis-most-active-underlying",
+      "methods": [
+        "GET"
+      ],
+      "category": "analysis",
+      "calls": 5,
+      "statuses": {
+        "200": 5
+      },
+      "content_types": {
+        "application/json": 5
+      },
+      "parameters": [],
+      "response_shapes": [
+        "{data:[{futTurnover:float,futVolume:int,latestOI:int,optTurnover:float,optVolume:int,preTurnover:float,symbol:str,totTurnover:float,totVolume:int,underlying:float}|{futTurnover:float,futVolume:int,latestOI:int,optTurnover:float,optVolume:int,preTurnover:float,symbol:str,totTurnover:float,totVolume:int,underlying:int}],timestamp:string}"
+      ],
+      "response_top_level_keys": [
+        "data",
+        "timestamp"
+      ],
+      "sample_urls": [
+        "https://www.nseindia.com/api/live-analysis-most-active-underlying"
+      ],
+      "source_files": [
+        "/mnt/data/9f0059c0-638e-4d9e-832f-5583c06ef0a0.zip!HAR Last/www.nseindia.com.har",
+        "/mnt/data/c77038c1-77af-4143-8423-d722cb2575f0.zip!www.nseindia.com.har",
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 528,
+      "notes": []
+    },
+    {
+      "endpoint_id": "a4e5b45d483b",
+      "host": "www.nseindia.com",
+      "path": "/api/live-analysis-oi-spurts-contracts",
+      "methods": [
+        "GET"
+      ],
+      "category": "analysis",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/json": 1
+      },
+      "parameters": [],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/live-analysis-oi-spurts-contracts"
+      ],
+      "source_files": [
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 557,
+      "notes": []
+    },
+    {
+      "endpoint_id": "27022c4d865b",
+      "host": "www.nseindia.com",
+      "path": "/api/live-analysis-oi-spurts-underlyings",
+      "methods": [
+        "GET"
+      ],
+      "category": "analysis",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/json": 1
+      },
+      "parameters": [],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/live-analysis-oi-spurts-underlyings"
+      ],
+      "source_files": [
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 556,
+      "notes": []
+    },
+    {
+      "endpoint_id": "2a09f5002ebd",
+      "host": "www.nseindia.com",
+      "path": "/api/snapshot-derivatives-equity",
+      "methods": [
+        "GET"
+      ],
+      "category": "analysis",
+      "calls": 15,
+      "statuses": {
+        "200": 15
+      },
+      "content_types": {
+        "application/json": 15
+      },
+      "parameters": [
+        {
+          "name": "index",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "contracts",
+            "futures",
+            "puts-stocks-vol",
+            "puts-stocks-val",
+            "oi"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": true
+        },
+        {
+          "name": "limit",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "20"
+          ],
+          "inferred_type": "integer",
+          "required_in_samples": false
+        }
+      ],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/snapshot-derivatives-equity?index=contracts&limit=20",
+        "https://www.nseindia.com/api/snapshot-derivatives-equity?index=futures",
+        "https://www.nseindia.com/api/snapshot-derivatives-equity?index=puts-stocks-vol"
+      ],
+      "source_files": [
+        "/mnt/data/9f0059c0-638e-4d9e-832f-5583c06ef0a0.zip!HAR Last/www.nseindia.com.har",
+        "/mnt/data/c77038c1-77af-4143-8423-d722cb2575f0.zip!www.nseindia.com.har",
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 537,
+      "notes": []
+    },
+    {
+      "endpoint_id": "f6f2d653aaab",
+      "host": "www.nseindia.com",
+      "path": "/api/commodity-futures",
+      "methods": [
+        "GET"
+      ],
+      "category": "derivatives",
+      "calls": 5,
+      "statuses": {
+        "200": 5
+      },
+      "content_types": {
+        "application/json": 4,
+        "text/csv": 1
+      },
+      "parameters": [
+        {
+          "name": "csv",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "true"
+          ],
+          "inferred_type": "boolean",
+          "required_in_samples": false
+        },
+        {
+          "name": "selectValFormat",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "crores"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": false
+        },
+        {
+          "name": "type",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "volume"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": false
+        }
+      ],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/commodity-futures",
+        "https://www.nseindia.com/api/commodity-futures?type=volume&csv=true&selectValFormat=crores"
+      ],
+      "source_files": [
+        "/mnt/data/9f0059c0-638e-4d9e-832f-5583c06ef0a0.zip!HAR Last/www.nseindia.com.har",
+        "/mnt/data/c77038c1-77af-4143-8423-d722cb2575f0.zip!www.nseindia.com.har",
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 502,
+      "notes": []
+    },
+    {
+      "endpoint_id": "e6dce0eca5c1",
+      "host": "www.nseindia.com",
+      "path": "/api/currency-derivatives",
+      "methods": [
+        "GET"
+      ],
+      "category": "derivatives",
+      "calls": 3,
+      "statuses": {
+        "200": 3
+      },
+      "content_types": {
+        "application/json": 3
+      },
+      "parameters": [
+        {
+          "name": "index",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "most_act_cont"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": true
+        }
+      ],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/currency-derivatives?index=most_act_cont"
+      ],
+      "source_files": [
+        "/mnt/data/9f0059c0-638e-4d9e-832f-5583c06ef0a0.zip!HAR Last/www.nseindia.com.har",
+        "/mnt/data/c77038c1-77af-4143-8423-d722cb2575f0.zip!www.nseindia.com.har",
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 538,
+      "notes": []
+    },
+    {
+      "endpoint_id": "a7a64de70feb",
+      "host": "www.nseindia.com",
+      "path": "/api/irf-derivatives",
+      "methods": [
+        "GET"
+      ],
+      "category": "derivatives",
+      "calls": 3,
+      "statuses": {
+        "200": 3
+      },
+      "content_types": {
+        "application/json": 3
+      },
+      "parameters": [
+        {
+          "name": "index",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "most_act"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": true
+        }
+      ],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/irf-derivatives?index=most_act"
+      ],
+      "source_files": [
+        "/mnt/data/9f0059c0-638e-4d9e-832f-5583c06ef0a0.zip!HAR Last/www.nseindia.com.har",
+        "/mnt/data/c77038c1-77af-4143-8423-d722cb2575f0.zip!www.nseindia.com.har",
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 539,
+      "notes": []
+    },
+    {
+      "endpoint_id": "904f6f97c35a",
+      "host": "www.nseindia.com",
+      "path": "/api/liveCurrency-derivatives",
+      "methods": [
+        "GET"
+      ],
+      "category": "derivatives",
+      "calls": 2,
+      "statuses": {
+        "200": 2
+      },
+      "content_types": {
+        "application/json": 1,
+        "text/csv": 1
+      },
+      "parameters": [
+        {
+          "name": "csv",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "true"
+          ],
+          "inferred_type": "boolean",
+          "required_in_samples": false
+        },
+        {
+          "name": "index",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "live_market_currency"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": true
+        },
+        {
+          "name": "key",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "INR"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": true
+        },
+        {
+          "name": "selectValFormat",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "crores"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": false
+        }
+      ],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/liveCurrency-derivatives?index=live_market_currency&key=INR",
+        "https://www.nseindia.com/api/liveCurrency-derivatives?csv=true&index=live_market_currency&key=INR&selectValFormat=crores"
+      ],
+      "source_files": [
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 491,
+      "notes": []
+    },
+    {
+      "endpoint_id": "8255f2473242",
+      "host": "www.nseindia.com",
+      "path": "/api/liveEquity-derivatives",
+      "methods": [
+        "GET"
+      ],
+      "category": "derivatives",
+      "calls": 2,
+      "statuses": {
+        "200": 2
+      },
+      "content_types": {
+        "application/json": 1,
+        "text/csv": 1
+      },
+      "parameters": [
+        {
+          "name": "csv",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "true"
+          ],
+          "inferred_type": "boolean",
+          "required_in_samples": false
+        },
+        {
+          "name": "index",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "top20_contracts"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": true
+        },
+        {
+          "name": "selectValFormat",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "crores"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": false
+        }
+      ],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/liveEquity-derivatives?index=top20_contracts",
+        "https://www.nseindia.com/api/liveEquity-derivatives?index=top20_contracts&csv=true&selectValFormat=crores"
+      ],
+      "source_files": [
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 481,
+      "notes": []
+    },
+    {
+      "endpoint_id": "65202e7e0fb1",
+      "host": "www.nseindia.com",
+      "path": "/api/historical-spot-price",
+      "methods": [
+        "GET"
+      ],
+      "category": "historical",
+      "calls": 2,
+      "statuses": {
+        "200": 2
+      },
+      "content_types": {
+        "application/json": 2
+      },
+      "parameters": [
+        {
+          "name": "fromDate",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "03-07-2026"
+          ],
+          "inferred_type": "date",
+          "required_in_samples": true
+        },
+        {
+          "name": "symbol",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            ""
+          ],
+          "inferred_type": "string",
+          "required_in_samples": false
+        },
+        {
+          "name": "toDate",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "10-07-2026"
+          ],
+          "inferred_type": "date",
+          "required_in_samples": true
+        }
+      ],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/historical-spot-price?symbol=&fromDate=03-07-2026&toDate=10-07-2026",
+        "https://www.nseindia.com/api/historical-spot-price?fromDate=03-07-2026&toDate=10-07-2026"
+      ],
+      "source_files": [
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 45,
+      "notes": []
+    },
+    {
+      "endpoint_id": "25ae71f93426",
+      "host": "www.nseindia.com",
+      "path": "/api/historical-spot-price-master",
+      "methods": [
+        "GET"
+      ],
+      "category": "historical",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/json": 1
+      },
+      "parameters": [],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/historical-spot-price-master"
+      ],
+      "source_files": [
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 40,
+      "notes": []
+    },
+    {
+      "endpoint_id": "c54409fbc9ab",
+      "host": "www.nseindia.com",
+      "path": "/api/historicalOR/monthly-sett-stats-data",
+      "methods": [
+        "GET"
+      ],
+      "category": "historical",
+      "calls": 2,
+      "statuses": {
+        "200": 2
+      },
+      "content_types": {
+        "application/json": 2
+      },
+      "parameters": [
+        {
+          "name": "finYear",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "2024-2025",
+            "2006-2007"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": true
+        }
+      ],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/historicalOR/monthly-sett-stats-data?finYear=2024-2025",
+        "https://www.nseindia.com/api/historicalOR/monthly-sett-stats-data?finYear=2006-2007"
+      ],
+      "source_files": [
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 2,
+      "notes": []
+    },
+    {
+      "endpoint_id": "e24dd9a5077a",
+      "host": "www.nseindia.com",
+      "path": "/api/historicalOR/monthly-sett-stats-year",
+      "methods": [
+        "GET"
+      ],
+      "category": "historical",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/json": 1
+      },
+      "parameters": [],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/historicalOR/monthly-sett-stats-year"
+      ],
+      "source_files": [
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 1,
+      "notes": []
+    },
+    {
+      "endpoint_id": "f5c5037430ff",
+      "host": "www.nseindia.com",
+      "path": "/api/allMarketStatus",
+      "methods": [
+        "GET"
+      ],
+      "category": "market",
+      "calls": 6,
+      "statuses": {
+        "200": 6
+      },
+      "content_types": {
+        "application/json": 6
+      },
+      "parameters": [],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/allMarketStatus"
+      ],
+      "source_files": [
+        "/mnt/data/9f0059c0-638e-4d9e-832f-5583c06ef0a0.zip!HAR Last/www.nseindia.com.har",
+        "/mnt/data/c77038c1-77af-4143-8423-d722cb2575f0.zip!www.nseindia.com.har",
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 172,
+      "notes": []
+    },
+    {
+      "endpoint_id": "e671f0028efb",
+      "host": "www.nseindia.com",
+      "path": "/api/marketStatus",
+      "methods": [
+        "GET"
+      ],
+      "category": "market",
+      "calls": 252,
+      "statuses": {
+        "0": 1,
+        "200": 251
+      },
+      "content_types": {
+        "application/json": 251,
+        "unknown": 1
+      },
+      "parameters": [],
+      "response_shapes": [
+        "{giftnifty:{CONTRACTSTRADED:int,DAYCHANGE:float,EXPIRYDATE:string,INSTRUMENTTYPE:string,LASTPRICE:int,OPTIONTYPE:string,PERCHANGE:float,STRIKEPRICE:int,SYMBOL:string,TIMESTMP:string,id:string},indicativenifty50:{change:float,closingValue:float,dateTime:string,finalClosingValue:float,indexLast:null,indexName:string,indexPercChange:null,indexTimeVal:null,indicativeTime:null,perChange:float,status:string},marketState:[{index:str,last:float,market:str,marketStatus:str,marketStatusMessage:str,percentChange:float,tradeDate:str,variation:float}|{index:str,last:str,market:str,marketStatus:str,marketStatusMessage:str,percentChange:str,tradeDate:str,variation:str}|{expiryDate:str,index:str,last:str,market:str,marketStatus:str,marketStatusMessage:str,percentChange:str,slickclass:str,tradeDate:str,tradeDateFormatted:str,underlying:str,updated_time:str,variation:str}],marketcap:{marketCapinCRRupees:float,marketCapinCRRupeesFormatted:string,marketCapinLACCRRupees:float,marketCapinLACCRRupeesFormatted:string,marketCapinTRDollars:float,timeStamp:string,underlying:string}}",
+        "{giftnifty:{CONTRACTSTRADED:int,DAYCHANGE:int,EXPIRYDATE:string,INSTRUMENTTYPE:string,LASTPRICE:float,OPTIONTYPE:string,PERCHANGE:float,STRIKEPRICE:int,SYMBOL:string,TIMESTMP:string,id:string},indicativenifty50:{change:float,closingValue:float,dateTime:string,finalClosingValue:float,indexLast:null,indexName:string,indexPercChange:null,indexTimeVal:null,indicativeTime:null,perChange:float,status:string},marketState:[{index:str,last:float,market:str,marketStatus:str,marketStatusMessage:str,percentChange:float,tradeDate:str,variation:float}|{index:str,last:str,market:str,marketStatus:str,marketStatusMessage:str,percentChange:str,tradeDate:str,variation:str}|{expiryDate:str,index:str,last:str,market:str,marketStatus:str,marketStatusMessage:str,percentChange:str,slickclass:str,tradeDate:str,tradeDateFormatted:str,underlying:str,updated_time:str,variation:str}],marketcap:{marketCapinCRRupees:float,marketCapinCRRupeesFormatted:string,marketCapinLACCRRupees:float,marketCapinLACCRRupeesFormatted:string,marketCapinTRDollars:float,timeStamp:string,underlying:string}}"
+      ],
+      "response_top_level_keys": [
+        "marketState",
+        "marketcap",
+        "indicativenifty50",
+        "giftnifty"
+      ],
+      "sample_urls": [
+        "https://www.nseindia.com/api/marketStatus"
+      ],
+      "source_files": [
+        "/mnt/data/9f0059c0-638e-4d9e-832f-5583c06ef0a0.zip!HAR Last/www.nseindia.com.har",
+        "/mnt/data/c77038c1-77af-4143-8423-d722cb2575f0.zip!www.nseindia.com.har",
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 9,
+      "notes": []
+    },
+    {
+      "endpoint_id": "4567ee05ad1e",
+      "host": "www.nseindia.com",
+      "path": "/api/master-quote",
+      "methods": [
+        "GET"
+      ],
+      "category": "market",
+      "calls": 5,
+      "statuses": {
+        "200": 5
+      },
+      "content_types": {
+        "application/json": 5
+      },
+      "parameters": [],
+      "response_shapes": [
+        "[string]"
+      ],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/master-quote"
+      ],
+      "source_files": [
+        "/mnt/data/9f0059c0-638e-4d9e-832f-5583c06ef0a0.zip!HAR Last/www.nseindia.com.har",
+        "/mnt/data/c77038c1-77af-4143-8423-d722cb2575f0.zip!www.nseindia.com.har",
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 429,
+      "notes": []
+    },
+    {
+      "endpoint_id": "777e6c5e0558",
+      "host": "www.nseindia.com",
+      "path": "/api/refrates",
+      "methods": [
+        "GET"
+      ],
+      "category": "market",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/json": 1
+      },
+      "parameters": [
+        {
+          "name": "index",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "commodityspotrates"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": true
+        }
+      ],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/refrates?index=commodityspotrates"
+      ],
+      "source_files": [
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 498,
+      "notes": []
+    },
+    {
+      "endpoint_id": "67447d8a5cc8",
+      "host": "www.nseindia.com",
+      "path": "/api/option-chain-contract-info",
+      "methods": [
+        "GET"
+      ],
+      "category": "option",
+      "calls": 13,
+      "statuses": {
+        "200": 13
+      },
+      "content_types": {
+        "application/json": 13
+      },
+      "parameters": [
+        {
+          "name": "symbol",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "NIFTY",
+            "AMBER",
+            "MIDCPNIFTY",
+            "BANKNIFTY",
+            "FINNIFTY",
+            "NIFTYNXT50",
+            "ADANIENSOL"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": true
+        }
+      ],
+      "response_shapes": [
+        "{expiryDates:[string],strikePrice:[string]}"
+      ],
+      "response_top_level_keys": [
+        "expiryDates",
+        "strikePrice"
+      ],
+      "sample_urls": [
+        "https://www.nseindia.com/api/option-chain-contract-info?symbol=NIFTY",
+        "https://www.nseindia.com/api/option-chain-contract-info?symbol=AMBER",
+        "https://www.nseindia.com/api/option-chain-contract-info?symbol=MIDCPNIFTY"
+      ],
+      "source_files": [
+        "/mnt/data/9f0059c0-638e-4d9e-832f-5583c06ef0a0.zip!HAR Last/www.nseindia.com.har",
+        "/mnt/data/c77038c1-77af-4143-8423-d722cb2575f0.zip!www.nseindia.com.har",
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 428,
+      "notes": []
+    },
+    {
+      "endpoint_id": "da88a1534fa1",
+      "host": "www.nseindia.com",
+      "path": "/api/option-chain-currency",
+      "methods": [
+        "GET"
+      ],
+      "category": "option",
+      "calls": 6,
+      "statuses": {
+        "200": 6
+      },
+      "content_types": {
+        "application/json": 6
+      },
+      "parameters": [
+        {
+          "name": "symbol",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "USDINR",
+            "EURINR",
+            "JPYINR",
+            "EURUSD",
+            "GBPUSD",
+            "USDJPY"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": true
+        }
+      ],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/option-chain-currency?symbol=USDINR",
+        "https://www.nseindia.com/api/option-chain-currency?symbol=EURINR",
+        "https://www.nseindia.com/api/option-chain-currency?symbol=JPYINR"
+      ],
+      "source_files": [
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 450,
+      "notes": []
+    },
+    {
+      "endpoint_id": "6459d589c2a3",
+      "host": "www.nseindia.com",
+      "path": "/api/option-chain-v3",
+      "methods": [
+        "GET"
+      ],
+      "category": "option",
+      "calls": 15,
+      "statuses": {
+        "200": 15
+      },
+      "content_types": {
+        "application/json": 15
+      },
+      "parameters": [
+        {
+          "name": "expiry",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "14-Jul-2026",
+            "29-Jun-2027",
+            "28-Jul-2026"
+          ],
+          "inferred_type": "date",
+          "required_in_samples": false
+        },
+        {
+          "name": "strike",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "17,000.00"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": false
+        },
+        {
+          "name": "symbol",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "NIFTY",
+            "AMBER",
+            "MIDCPNIFTY",
+            "BANKNIFTY",
+            "FINNIFTY",
+            "NIFTYNXT50",
+            "ADANIENSOL"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": true
+        },
+        {
+          "name": "type",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "Indices",
+            "Equity"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": true
+        }
+      ],
+      "response_shapes": [
+        "{filtered:{CE:{totOI:int,totVol:int},PE:{totOI:int,totVol:int},data:[dict]},records:{data:[dict],expiryDates:[str],strikePrices:[str],timestamp:string,underlyingValue:float}}"
+      ],
+      "response_top_level_keys": [
+        "records",
+        "filtered"
+      ],
+      "sample_urls": [
+        "https://www.nseindia.com/api/option-chain-v3?type=Indices&symbol=NIFTY&expiry=14-Jul-2026",
+        "https://www.nseindia.com/api/option-chain-v3?type=Indices&symbol=NIFTY&strike=17,000.00",
+        "https://www.nseindia.com/api/option-chain-v3?type=Indices&symbol=NIFTY&expiry=29-Jun-2027"
+      ],
+      "source_files": [
+        "/mnt/data/9f0059c0-638e-4d9e-832f-5583c06ef0a0.zip!HAR Last/www.nseindia.com.har",
+        "/mnt/data/c77038c1-77af-4143-8423-d722cb2575f0.zip!www.nseindia.com.har",
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 433,
+      "notes": []
+    },
+    {
+      "endpoint_id": "227bcaf9567a",
+      "host": "www.nseindia.com",
+      "path": "/api/all-upcoming-issues",
+      "methods": [
+        "GET"
+      ],
+      "category": "other",
+      "calls": 3,
+      "statuses": {
+        "200": 3
+      },
+      "content_types": {
+        "application/json": 3
+      },
+      "parameters": [
+        {
+          "name": "category",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "ipp",
+            "forthcoming",
+            "gsec"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": true
+        }
+      ],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/all-upcoming-issues?category=ipp",
+        "https://www.nseindia.com/api/all-upcoming-issues?category=forthcoming",
+        "https://www.nseindia.com/api/all-upcoming-issues?category=gsec"
+      ],
+      "source_files": [
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 63,
+      "notes": []
+    },
+    {
+      "endpoint_id": "19b0e9bd858a",
+      "host": "www.nseindia.com",
+      "path": "/api/financial-monthlyStats",
+      "methods": [
+        "GET"
+      ],
+      "category": "other",
+      "calls": 5,
+      "statuses": {
+        "200": 5
+      },
+      "content_types": {
+        "application/json": 5
+      },
+      "parameters": [
+        {
+          "name": "from_date",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "Apr-2000",
+            "Apr-2024",
+            "Apr-2025"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": true
+        },
+        {
+          "name": "to_date",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "Mar-2001",
+            "Mar-2025",
+            "Mar-2026"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": true
+        }
+      ],
+      "response_shapes": [
+        "[{st_Excercise:string,st_Final:string,st_Mtm:string,st_Premium:string,st_Total:string,st_date:string}]"
+      ],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/financial-monthlyStats?from_date=Apr-2000&to_date=Mar-2001",
+        "https://www.nseindia.com/api/financial-monthlyStats?from_date=Apr-2024&to_date=Mar-2025",
+        "https://www.nseindia.com/api/financial-monthlyStats?from_date=Apr-2025&to_date=Mar-2026"
+      ],
+      "source_files": [
+        "/mnt/data/9f0059c0-638e-4d9e-832f-5583c06ef0a0.zip!HAR Last/www.nseindia.com.har",
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 5,
+      "notes": []
+    },
+    {
+      "endpoint_id": "5bac7e8292a5",
+      "host": "www.nseindia.com",
+      "path": "/api/financial-year-monthlyStats",
+      "methods": [
+        "GET"
+      ],
+      "category": "other",
+      "calls": 2,
+      "statuses": {
+        "200": 2
+      },
+      "content_types": {
+        "application/json": 2
+      },
+      "parameters": [],
+      "response_shapes": [
+        "[{from_date:string,to_date:string}]"
+      ],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/financial-year-monthlyStats"
+      ],
+      "source_files": [
+        "/mnt/data/9f0059c0-638e-4d9e-832f-5583c06ef0a0.zip!HAR Last/www.nseindia.com.har",
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 4,
+      "notes": []
+    },
+    {
+      "endpoint_id": "f2d944279ac9",
+      "host": "www.nseindia.com",
+      "path": "/api/live-ofs-active-issues",
+      "methods": [
+        "GET"
+      ],
+      "category": "other",
+      "calls": 4,
+      "statuses": {
+        "200": 4
+      },
+      "content_types": {
+        "application/json": 4
+      },
+      "parameters": [],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/live-ofs-active-issues"
+      ],
+      "source_files": [
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 53,
+      "notes": []
+    },
+    {
+      "endpoint_id": "c18da68e432e",
+      "host": "www.nseindia.com",
+      "path": "/api/live-ofs-past-issues",
+      "methods": [
+        "GET"
+      ],
+      "category": "other",
+      "calls": 3,
+      "statuses": {
+        "200": 3
+      },
+      "content_types": {
+        "application/json": 3
+      },
+      "parameters": [
+        {
+          "name": "index",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "GENERAL",
+            "RETAIL"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": false
+        }
+      ],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/live-ofs-past-issues",
+        "https://www.nseindia.com/api/live-ofs-past-issues?index=GENERAL",
+        "https://www.nseindia.com/api/live-ofs-past-issues?index=RETAIL"
+      ],
+      "source_files": [
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 107,
+      "notes": []
+    },
+    {
+      "endpoint_id": "ea068dbc4bb0",
+      "host": "www.nseindia.com",
+      "path": "/api/liveInterest-rate-future",
+      "methods": [
+        "GET"
+      ],
+      "category": "other",
+      "calls": 9,
+      "statuses": {
+        "200": 9
+      },
+      "content_types": {
+        "application/json": 5,
+        "text/csv": 4
+      },
+      "parameters": [
+        {
+          "name": "csv",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "true"
+          ],
+          "inferred_type": "boolean",
+          "required_in_samples": false
+        },
+        {
+          "name": "index",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "refrates",
+            "nbf",
+            "spread"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": true
+        },
+        {
+          "name": "key",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "FUTIRC",
+            "OPTIRC",
+            "MIBOR"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": false
+        },
+        {
+          "name": "selectValFormat",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "crores"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": false
+        },
+        {
+          "name": "type",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "spread"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": false
+        }
+      ],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/liveInterest-rate-future?index=refrates",
+        "https://www.nseindia.com/api/liveInterest-rate-future?index=nbf&key=FUTIRC",
+        "https://www.nseindia.com/api/liveInterest-rate-future?index=nbf&key=FUTIRC&csv=true&selectValFormat=crores"
+      ],
+      "source_files": [
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 509,
+      "notes": []
+    },
+    {
+      "endpoint_id": "ed82b5f91a21",
+      "host": "www.nseindia.com",
+      "path": "/api/liveIppActive-issues",
+      "methods": [
+        "GET"
+      ],
+      "category": "other",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/json": 1
+      },
+      "parameters": [],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/liveIppActive-issues"
+      ],
+      "source_files": [
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 61,
+      "notes": []
+    },
+    {
+      "endpoint_id": "a363cae58f72",
+      "host": "www.nseindia.com",
+      "path": "/api/liveIppPast-issues",
+      "methods": [
+        "GET"
+      ],
+      "category": "other",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/json": 1
+      },
+      "parameters": [],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/liveIppPast-issues"
+      ],
+      "source_files": [
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 62,
+      "notes": []
+    },
+    {
+      "endpoint_id": "fe9f4ec8f1e0",
+      "host": "www.nseindia.com",
+      "path": "/api/lwf",
+      "methods": [
+        "GET"
+      ],
+      "category": "other",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/json": 1
+      },
+      "parameters": [
+        {
+          "name": "type",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "activeIssues"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": true
+        }
+      ],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/lwf?type=activeIssues"
+      ],
+      "source_files": [
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 80,
+      "notes": []
+    },
+    {
+      "endpoint_id": "6c157b852a19",
+      "host": "www.nseindia.com",
+      "path": "/api/ncbgsec-pastissues",
+      "methods": [
+        "GET"
+      ],
+      "category": "other",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/json": 1
+      },
+      "parameters": [
+        {
+          "name": "index",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "pastissues"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": true
+        }
+      ],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/ncbgsec-pastissues?index=pastissues"
+      ],
+      "source_files": [
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 119,
+      "notes": []
+    },
+    {
+      "endpoint_id": "8485ca94f2cb",
+      "host": "www.nseindia.com",
+      "path": "/api/noncompbid-issue",
+      "methods": [
+        "GET"
+      ],
+      "category": "other",
+      "calls": 2,
+      "statuses": {
+        "200": 2
+      },
+      "content_types": {
+        "application/json": 2
+      },
+      "parameters": [
+        {
+          "name": "index",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "activeissues"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": true
+        }
+      ],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/noncompbid-issue?index=activeissues"
+      ],
+      "source_files": [
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 95,
+      "notes": []
+    },
+    {
+      "endpoint_id": "2f5cd0e3de99",
+      "host": "www.nseindia.com",
+      "path": "/api/zczp-active-issue",
+      "methods": [
+        "GET"
+      ],
+      "category": "other",
+      "calls": 2,
+      "statuses": {
+        "200": 2
+      },
+      "content_types": {
+        "application/json": 2
+      },
+      "parameters": [],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/zczp-active-issue"
+      ],
+      "source_files": [
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 87,
+      "notes": []
+    },
+    {
+      "endpoint_id": "feb082d37d73",
+      "host": "www.nseindia.com",
+      "path": "/api/chart-databyindex-preopen",
+      "methods": [
+        "GET"
+      ],
+      "category": "preopen",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/json": 1
+      },
+      "parameters": [],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/chart-databyindex-preopen"
+      ],
+      "source_files": [
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 462,
+      "notes": []
+    },
+    {
+      "endpoint_id": "b3f2f899364a",
+      "host": "www.nseindia.com",
+      "path": "/api/market-data-pre-open-fno",
+      "methods": [
+        "GET"
+      ],
+      "category": "preopen",
+      "calls": 5,
+      "statuses": {
+        "200": 5
+      },
+      "content_types": {
+        "application/json": 3,
+        "text/csv": 2
+      },
+      "parameters": [
+        {
+          "name": "csv",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "true"
+          ],
+          "inferred_type": "boolean",
+          "required_in_samples": false
+        },
+        {
+          "name": "key",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "FUTIDX",
+            "FUTSTK"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": true
+        },
+        {
+          "name": "selectValFormat",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "crores"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": false
+        }
+      ],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/market-data-pre-open-fno?key=FUTIDX",
+        "https://www.nseindia.com/api/market-data-pre-open-fno?key=FUTSTK",
+        "https://www.nseindia.com/api/market-data-pre-open-fno?key=FUTSTK&csv=true&selectValFormat=crores"
+      ],
+      "source_files": [
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 467,
+      "notes": []
+    },
+    {
+      "endpoint_id": "7034a392dd21",
+      "host": "www.nseindia.com",
+      "path": "/api/all-cd-symbols",
+      "methods": [
+        "GET"
+      ],
+      "category": "reference",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/json": 1
+      },
+      "parameters": [],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/all-cd-symbols"
+      ],
+      "source_files": [
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 449,
+      "notes": []
+    },
+    {
+      "endpoint_id": "88debf2f5eff",
+      "host": "www.nseindia.com",
+      "path": "/api/eventnotification",
+      "methods": [
+        "GET"
+      ],
+      "category": "reference",
+      "calls": 56,
+      "statuses": {
+        "200": 56
+      },
+      "content_types": {
+        "application/json": 56
+      },
+      "parameters": [],
+      "response_shapes": [
+        "{data:[{CATEGORY_NAME:str,EVENT_DATE:str,EVENT_DATE_LABEL:str,EVENT_END_TIMESTAMP:str,EVENT_START_TIMESTAMP:str,ID:int,SLUG_URL:str,THUMBNAIL_URL:str,TITLE:str}],message:string,responseCode:int,success:bool}"
+      ],
+      "response_top_level_keys": [
+        "success",
+        "message",
+        "data",
+        "responseCode"
+      ],
+      "sample_urls": [
+        "https://www.nseindia.com/api/eventnotification"
+      ],
+      "source_files": [
+        "/mnt/data/9f0059c0-638e-4d9e-832f-5583c06ef0a0.zip!HAR Last/www.nseindia.com.har",
+        "/mnt/data/c77038c1-77af-4143-8423-d722cb2575f0.zip!www.nseindia.com.har",
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 11,
+      "notes": []
+    },
+    {
+      "endpoint_id": "d75c2fce395b",
+      "host": "www.nseindia.com",
+      "path": "/api/getNotes20",
+      "methods": [
+        "GET"
+      ],
+      "category": "reference",
+      "calls": 48,
+      "statuses": {
+        "200": 48
+      },
+      "content_types": {
+        "text/html": 48
+      },
+      "parameters": [
+        {
+          "name": "url",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "/historical/day-wise-turnover-archives-currency-derivatives",
+            "/historical-spot-price",
+            "/market-data/all-upcoming-issues-ofs-active",
+            "/market-data/all-upcoming-issues-ofs-past",
+            "/market-data/all-upcoming-issues-ofs-upcoming",
+            "/all-reports-derivatives",
+            "/option-chain-equity",
+            "/option-chain-currency"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": true
+        }
+      ],
+      "response_shapes": [
+        "content:text/html"
+      ],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/getNotes20?url=/historical/day-wise-turnover-archives-currency-derivatives",
+        "https://www.nseindia.com/api/getNotes20?url=/historical-spot-price",
+        "https://www.nseindia.com/api/getNotes20?url=/market-data/all-upcoming-issues-ofs-active"
+      ],
+      "source_files": [
+        "/mnt/data/9f0059c0-638e-4d9e-832f-5583c06ef0a0.zip!HAR Last/www.nseindia.com.har",
+        "/mnt/data/c77038c1-77af-4143-8423-d722cb2575f0.zip!www.nseindia.com.har",
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 26,
+      "notes": []
+    },
+    {
+      "endpoint_id": "32163c15e52d",
+      "host": "www.nseindia.com",
+      "path": "/api/regulatorymodulestatus",
+      "methods": [
+        "GET"
+      ],
+      "category": "reference",
+      "calls": 56,
+      "statuses": {
+        "200": 56
+      },
+      "content_types": {
+        "application/json": 56
+      },
+      "parameters": [],
+      "response_shapes": [
+        "{data:{52week_high:string,52week_low:string,IS_NRML_EQ_ENABLE:string,IS_NRML_ORDERBOOK_CLEAR_ENABLE:string,ca2_auction:string,ca2_symbols:string,ca2_timings:string,callautiontiming:string,cd_contract:string,cd_currency_chain:string,cd_getquote_data:string,cd_master:string,cd_mostactive:string,cd_mostactive_oi:string,cd_online:string,cd_reference_rate:string,cd_refrarate_futric:string,cd_suggest:string,cd_trade_stats:string,circular_listed_companies:string,…}}"
+      ],
+      "response_top_level_keys": [
+        "data"
+      ],
+      "sample_urls": [
+        "https://www.nseindia.com/api/regulatorymodulestatus"
+      ],
+      "source_files": [
+        "/mnt/data/9f0059c0-638e-4d9e-832f-5583c06ef0a0.zip!HAR Last/www.nseindia.com.har",
+        "/mnt/data/c77038c1-77af-4143-8423-d722cb2575f0.zip!www.nseindia.com.har",
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 10,
+      "notes": []
+    },
+    {
+      "endpoint_id": "92d1c9b11b65",
+      "host": "www.nseindia.com",
+      "path": "/api/daily-reports",
+      "methods": [
+        "GET"
+      ],
+      "category": "reports",
+      "calls": 72,
+      "statuses": {
+        "200": 72
+      },
+      "content_types": {
+        "application/json": 72
+      },
+      "parameters": [
+        {
+          "name": "key",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "CM",
+            "INDEX",
+            "SLBS",
+            "SME",
+            "FO",
+            "COM",
+            "CD",
+            "NBF"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": true
+        }
+      ],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/daily-reports?key=CM",
+        "https://www.nseindia.com/api/daily-reports?key=INDEX",
+        "https://www.nseindia.com/api/daily-reports?key=SLBS"
+      ],
+      "source_files": [
+        "/mnt/data/9f0059c0-638e-4d9e-832f-5583c06ef0a0.zip!HAR Last/www.nseindia.com.har",
+        "/mnt/data/c77038c1-77af-4143-8423-d722cb2575f0.zip!www.nseindia.com.har",
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 182,
+      "notes": []
+    },
+    {
+      "endpoint_id": "1bfa14111604",
+      "host": "www.nseindia.com",
+      "path": "/api/merged-daily-reports",
+      "methods": [
+        "GET"
+      ],
+      "category": "reports",
+      "calls": 216,
+      "statuses": {
+        "200": 216
+      },
+      "content_types": {
+        "application/json": 216
+      },
+      "parameters": [
+        {
+          "name": "key",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "favCapital",
+            "favDerivatives",
+            "favDebt"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": true
+        }
+      ],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/merged-daily-reports?key=favCapital",
+        "https://www.nseindia.com/api/merged-daily-reports?key=favDerivatives",
+        "https://www.nseindia.com/api/merged-daily-reports?key=favDebt"
+      ],
+      "source_files": [
+        "/mnt/data/9f0059c0-638e-4d9e-832f-5583c06ef0a0.zip!HAR Last/www.nseindia.com.har",
+        "/mnt/data/c77038c1-77af-4143-8423-d722cb2575f0.zip!www.nseindia.com.har",
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 194,
+      "notes": []
+    },
+    {
+      "endpoint_id": "faaeb6110544",
+      "host": "www.nseindia.com",
+      "path": "/api/monthly-reports",
+      "methods": [
+        "GET"
+      ],
+      "category": "reports",
+      "calls": 54,
+      "statuses": {
+        "200": 54
+      },
+      "content_types": {
+        "application/json": 54
+      },
+      "parameters": [
+        {
+          "name": "key",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "CM",
+            "INDICES",
+            "SLBS",
+            "FO",
+            "CD",
+            "COM",
+            "IRD",
+            "WDM"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": true
+        }
+      ],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/monthly-reports?key=CM",
+        "https://www.nseindia.com/api/monthly-reports?key=INDICES",
+        "https://www.nseindia.com/api/monthly-reports?key=SLBS"
+      ],
+      "source_files": [
+        "/mnt/data/9f0059c0-638e-4d9e-832f-5583c06ef0a0.zip!HAR Last/www.nseindia.com.har",
+        "/mnt/data/c77038c1-77af-4143-8423-d722cb2575f0.zip!www.nseindia.com.har",
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 173,
+      "notes": []
+    },
+    {
+      "endpoint_id": "a4feed75799e",
+      "host": "www.nseindia.com",
+      "path": "/api/reports",
+      "methods": [
+        "GET"
+      ],
+      "category": "reports",
+      "calls": 42,
+      "statuses": {
+        "200": 16,
+        "404": 26
+      },
+      "content_types": {
+        "application/json": 26,
+        "application/zip": 16
+      },
+      "parameters": [
+        {
+          "name": "archives",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "[{\"name\":\"CD - Span Risk Parameter File (1st intra-day)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Span Risk Parameter Fil…",
+            "[{\"name\":\"EGR-Bhavcopy File (DAT)\",\"type\":\"archives\",\"category\":\"debt\",\"section\":\"debt-segment\"}]",
+            "[{\"name\":\"F&O - Span Risk Parameter File (1st intra-day)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"equity\"},{\"name\":\"F&O - Span Risk Parameter Fil…",
+            "[{\"name\":\"Haircut for Approved Securities (csv)\",\"type\":\"common\",\"category\":\"derivatives\",\"section\":\"equity\"},{\"name\":\"Haircut for Mutual Funds(csv)\",\"type\":\"c…",
+            "[{\"name\":\"NSE Market Pulse (.pdf)\",\"type\":\"archives\",\"category\":\"capital-market\",\"section\":\"equities\"},{\"name\":\"CM - VaR Margin Rates (1st intra-day)\",\"type\":\"…",
+            "[{\"name\":\"Haircut for Approved Securities\",\"type\":\"common\",\"category\":\"capital-market\",\"section\":\"equities\"},{\"name\":\"Haircut for Mutual Funds(csv)\",\"type\":\"co…"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": true
+        },
+        {
+          "name": "date",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "10-Feb-2026",
+            "09-Mar-2000",
+            "12-Apr-2001",
+            "10-Aug-2005",
+            "10-Nov-2010",
+            "15-Nov-2006",
+            "10-May-2007",
+            "14-May-2008"
+          ],
+          "inferred_type": "date",
+          "required_in_samples": true
+        },
+        {
+          "name": "type",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "Archives",
+            "Common"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": true
+        }
+      ],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/reports?archives=[{\"name\":\"CD - Span Risk Parameter File (1st intra-day)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Span Risk Parameter File (2nd intra-day)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Span Risk Parameter File (3rd intra-day)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Span Risk Parameter File (4th intra-day)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Span Risk Parameter File (5th intra-day)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Span Risk Parameter File (6th intra-day)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Span Risk Parameter File (End of day)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Span Risk Parameter File (Begin of day)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - SPAN PRO EOD file\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"Cross Currency - Settlement Prices\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Settlement Prices\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Volatility\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Bhavcopy\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Clientwise OI Limits\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Trading Memberwise OI Limits\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Base Price\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Market Activity Report\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Proprietarywise OI Limits(lst) in INR\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Daily Proprietarywise OI Limits\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Common Bhavcopy(csv)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Mode of Trading\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD-UDiFF Common Bhavcopy Final (zip)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD-Bhavcopy File (DAT)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD-MII - Contract Files (.gz)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD-MII - Spd Contract Files (.gz)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Participant wise Open Interest (csv)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Participant wise Trading Volumes (xlsx)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"}]&date=10-Feb-2026&type=Archives",
+        "https://www.nseindia.com/api/reports?archives=[{\"name\":\"CD - Span Risk Parameter File (1st intra-day)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Span Risk Parameter File (2nd intra-day)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Span Risk Parameter File (3rd intra-day)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Span Risk Parameter File (4th intra-day)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Span Risk Parameter File (5th intra-day)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Span Risk Parameter File (6th intra-day)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Span Risk Parameter File (End of day)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Span Risk Parameter File (Begin of day)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - SPAN PRO EOD file\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"Cross Currency - Settlement Prices\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Settlement Prices\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Volatility\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Bhavcopy\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Clientwise OI Limits\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Trading Memberwise OI Limits\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Base Price\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Market Activity Report\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Proprietarywise OI Limits(lst) in INR\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Daily Proprietarywise OI Limits\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Common Bhavcopy(csv)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Mode of Trading\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD-UDiFF Common Bhavcopy Final (zip)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD-Bhavcopy File (DAT)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD-MII - Contract Files (.gz)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD-MII - Spd Contract Files (.gz)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Participant wise Open Interest (csv)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Participant wise Trading Volumes (xlsx)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"}]&date=09-Mar-2000&type=Archives",
+        "https://www.nseindia.com/api/reports?archives=[{\"name\":\"CD - Span Risk Parameter File (1st intra-day)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Span Risk Parameter File (2nd intra-day)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Span Risk Parameter File (3rd intra-day)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Span Risk Parameter File (4th intra-day)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Span Risk Parameter File (5th intra-day)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Span Risk Parameter File (6th intra-day)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Span Risk Parameter File (End of day)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Span Risk Parameter File (Begin of day)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - SPAN PRO EOD file\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"Cross Currency - Settlement Prices\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Settlement Prices\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Volatility\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Bhavcopy\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Clientwise OI Limits\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Trading Memberwise OI Limits\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Base Price\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Market Activity Report\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Proprietarywise OI Limits(lst) in INR\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Daily Proprietarywise OI Limits\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Common Bhavcopy(csv)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Mode of Trading\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD-UDiFF Common Bhavcopy Final (zip)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD-Bhavcopy File (DAT)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD-MII - Contract Files (.gz)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD-MII - Spd Contract Files (.gz)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Participant wise Open Interest (csv)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"},{\"name\":\"CD - Participant wise Trading Volumes (xlsx)\",\"type\":\"archives\",\"category\":\"derivatives\",\"section\":\"currency\"}]&date=12-Apr-2001&type=Archives"
+      ],
+      "source_files": [
+        "/mnt/data/9f0059c0-638e-4d9e-832f-5583c06ef0a0.zip!HAR Last/www.nseindia.com.har",
+        "/mnt/data/c77038c1-77af-4143-8423-d722cb2575f0.zip!www.nseindia.com.har",
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 235,
+      "notes": []
+    },
+    {
+      "endpoint_id": "38bd53748ef9",
+      "host": "www.nseindia.com",
+      "path": "/api/zipem",
+      "methods": [
+        "GET"
+      ],
+      "category": "reports",
+      "calls": 13,
+      "statuses": {
+        "200": 13
+      },
+      "content_types": {
+        "application/zip": 13
+      },
+      "parameters": [
+        {
+          "name": "fileURLs",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "[\"https://nsearchives.nseindia.com/archives/nsccl/span/nsccl.20260710.i1.zip\",\"https://nsearchives.nseindia.com/content/equities/APPSEC_COLLVAL_10072026.csv\",\"…",
+            "[\"https://nsearchives.nseindia.com/archives/com/span/nsccl_o.20260710.i1.zip\",\"https://nsearchives.nseindia.com/content/equities/APPSEC_COLLVAL_10072026.csv\",\"…",
+            "[\"https://nsearchives.nseindia.com/archives/cd/span/nsccl_x.20260710.i1.zip\",\"https://nsearchives.nseindia.com/content/equities/APPSEC_COLLVAL_10072026.csv\",\"h…",
+            "[\"https://nsearchives.nseindia.com/archives/nsccl/span/nsccl.20260710.i1.zip\",\"https://nsearchives.nseindia.com/content/nsccl/oi_cli_limit_10-JUL-2026.lst\",\"ht…",
+            "[\"https://nsearchives.nseindia.com/archives/nsccl/var/C_VAR1_10072026_1.DAT\",\"https://nsearchives.nseindia.com/content/equities/eq_band_changes_10072026.csv\",\"…",
+            "[\"https://nsearchives.nseindia.com/content/nsccl/C_CATG_JUL2026.T01\",\"https://nsearchives.nseindia.com/content/equities/cm_mode_of_trading_Jun2026.pdf\"]"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": true
+        },
+        {
+          "name": "type",
+          "locations": [
+            "query"
+          ],
+          "values": [
+            "Daily",
+            "Monthly"
+          ],
+          "inferred_type": "string",
+          "required_in_samples": true
+        }
+      ],
+      "response_shapes": [],
+      "response_top_level_keys": [],
+      "sample_urls": [
+        "https://www.nseindia.com/api/zipem?fileURLs=[\"https://nsearchives.nseindia.com/archives/nsccl/span/nsccl.20260710.i1.zip\",\"https://nsearchives.nseindia.com/content/equities/APPSEC_COLLVAL_10072026.csv\",\"https://nsearchives.nseindia.com/archives/fo/mf_haircut/MF_VAR_10072026.csv\",\"https://nsearchives.nseindia.com/content/nsccl/mwpl_cli_09072026.xls\",\"https://nsearchives.nseindia.com/content/nsccl/oi_cli_limit_10-JUL-2026.lst\",\"https://nsearchives.nseindia.com/archives/exp_lim/ael_10072026.csv\",\"https://nsearchives.nseindia.com/archives/nsccl/span/nsccl.20260709.i1.zip\",\"https://nsearchives.nseindia.com/archives/nsccl/span/nsccl.20260709.i2.zip\",\"https://nsearchives.nseindia.com/archives/nsccl/span/nsccl.20260709.i3.zip\",\"https://nsearchives.nseindia.com/archives/nsccl/span/nsccl.20260709.i4.zip\",\"https://nsearchives.nseindia.com/archives/nsccl/span/nsccl.20260709.i5.zip\",\"https://nsearchives.nseindia.com/archives/nsccl/span/nsccl.20260709.s.zip\",\"https://nsearchives.nseindia.com/content/equities/APPSEC_COLLVAL_09072026.csv\",\"https://nsearchives.nseindia.com/archives/fo/mf_haircut/MF_VAR_09072026.csv\",\"https://nsearchives.nseindia.com/archives/fo/sec_ban/fo_secban_10072026.csv\",\"https://nsearchives.nseindia.com/content/fo/fo.zip\",\"https://nsearchives.nseindia.com/archives/nsccl/mwpl/ncloi_09072026.zip\",\"https://nsearchives.nseindia.com/archives/nsccl/mwpl/combineoi_09072026.zip\",\"https://nsearchives.nseindia.com/content/nsccl/mwpl_cli_08072026.xls\",\"https://nsearchives.nseindia.com/content/nsccl/fao_participant_vol_09072026.csv\",\"https://nsearchives.nseindia.com/content/nsccl/fao_participant_oi_09072026.csv\",\"https://nsearchives.nseindia.com/content/nsccl/fao_top10cm_to_09072026.csv\",\"https://nsearchives.nseindia.com/archives/fo/mkt/fo09072026.zip\",\"https://nsearchives.nseindia.com/archives/nsccl/sett/FOSett_prce_09072026.csv\",\"https://nsearchives.nseindia.com/archives/nsccl/volt/FOVOLT_09072026.csv\",\"https://nsearchives.nseindia.com/content/nsccl/oi_cli_limit_09-JUL-2026.lst\",\"https://nsearchives.nseindia.com/content/fo/fii_stats_09-Jul-2026.xls\",\"https://nsearchives.nseindia.com/archives/exp_lim/ael_09072026.csv\",\"https://nsearchives.nseindia.com/content/FO_Latency_stats08072026.csv\",\"https://nsearchives.nseindia.com/content/trdops/FNO_BC09072026.DAT\",\"https://nsearchives.nseindia.com/archives/nsccl/mwpl/combineoi_deleq_09072026.csv\",\"https://nsearchives.nseindia.com/content/fo/NSE_FO_contract_09072026.csv.gz\",\"https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20260709_F_0000.csv.zip\",\"https://nsearchives.nseindia.com/content/fo/NSE_FO_spdcontract_09072026.csv.gz\",\"https://nsearchives.nseindia.com/content/nsccl/Contract_Delta_09072026.csv\",\"https://nsearchives.nseindia.com/content/fo/interop/NSE_FO_contract_09072026.csv.gz\"]&type=Daily",
+        "https://www.nseindia.com/api/zipem?fileURLs=[\"https://nsearchives.nseindia.com/archives/com/span/nsccl_o.20260710.i1.zip\",\"https://nsearchives.nseindia.com/content/equities/APPSEC_COLLVAL_10072026.csv\",\"https://nsearchives.nseindia.com/archives/fo/mf_haircut/MF_VAR_10072026.csv\",\"https://nsearchives.nseindia.com/archives/com/span/nsccl_o.20260709.i1.zip\",\"https://nsearchives.nseindia.com/archives/com/span/nsccl_o.20260709.i2.zip\",\"https://nsearchives.nseindia.com/archives/com/span/nsccl_o.20260709.i3.zip\",\"https://nsearchives.nseindia.com/archives/com/span/nsccl_o.20260709.i4.zip\",\"https://nsearchives.nseindia.com/archives/com/span/nsccl_o.20260709.i5.zip\",\"https://nsearchives.nseindia.com/archives/com/span/nsccl_o.20260709.i6.zip\",\"https://nsearchives.nseindia.com/archives/com/span/nsccl_o.20260709.i7.zip\",\"https://nsearchives.nseindia.com/archives/com/span/nsccl_o.20260709.i8.zip\",\"https://nsearchives.nseindia.com/archives/com/span/nsccl_o.20260709.i9.zip\",\"https://nsearchives.nseindia.com/archives/com/span/nsccl_o.20260709.s.zip\",\"https://nsearchives.nseindia.com/archives/com/bhavcopy/com.zip\",\"https://nsearchives.nseindia.com/archives/com/mkt_act/comm09072026.zip\",\"https://nsearchives.nseindia.com/archives/com/volt/CO_VOLT_09072026.csv\",\"https://nsearchives.nseindia.com/archives/com/sett/CO_sett_prce_09072026.csv\",\"https://nsearchives.nseindia.com/archives/com/cli/CO_oi_cli_limit_09-JUL-2026.lst\",\"https://nsearchives.nseindia.com/archives/com/cli/CO_oi_tm_limit_09-JUL-2026.lst\",\"https://nsearchives.nseindia.com/content/equities/APPSEC_COLLVAL_09072026.csv\",\"https://nsearchives.nseindia.com/archives/fo/mf_haircut/MF_VAR_09072026.csv\",\"https://nsearchives.nseindia.com/content/com/BhavCopy_NSE_CO_0_0_0_20260709_F_0000.csv.zip\",\"https://nsearchives.nseindia.com/content/trdops/CO_BC09072026.DAT\",\"https://nsearchives.nseindia.com/content/com/NSE_COM_contract_09072026.csv.gz\"]&type=Daily",
+        "https://www.nseindia.com/api/zipem?fileURLs=[\"https://nsearchives.nseindia.com/archives/com/span/nsccl_o.20260710.i1.zip\",\"https://nsearchives.nseindia.com/content/equities/APPSEC_COLLVAL_10072026.csv\",\"https://nsearchives.nseindia.com/archives/fo/mf_haircut/MF_VAR_10072026.csv\",\"https://nsearchives.nseindia.com/archives/com/span/nsccl_o.20260709.i1.zip\",\"https://nsearchives.nseindia.com/archives/com/span/nsccl_o.20260709.i2.zip\",\"https://nsearchives.nseindia.com/archives/com/span/nsccl_o.20260709.i3.zip\",\"https://nsearchives.nseindia.com/archives/com/span/nsccl_o.20260709.i4.zip\",\"https://nsearchives.nseindia.com/archives/com/span/nsccl_o.20260709.i5.zip\",\"https://nsearchives.nseindia.com/archives/com/span/nsccl_o.20260709.i6.zip\",\"https://nsearchives.nseindia.com/archives/com/span/nsccl_o.20260709.i7.zip\",\"https://nsearchives.nseindia.com/archives/com/span/nsccl_o.20260709.i8.zip\",\"https://nsearchives.nseindia.com/archives/com/span/nsccl_o.20260709.i9.zip\",\"https://nsearchives.nseindia.com/archives/com/span/nsccl_o.20260709.s.zip\",\"https://nsearchives.nseindia.com/archives/com/bhavcopy/com.zip\",\"https://nsearchives.nseindia.com/archives/com/mkt_act/comm09072026.zip\",\"https://nsearchives.nseindia.com/archives/com/volt/CO_VOLT_09072026.csv\",\"https://nsearchives.nseindia.com/archives/com/sett/CO_sett_prce_09072026.csv\",\"https://nsearchives.nseindia.com/archives/com/cli/CO_oi_cli_limit_09-JUL-2026.lst\",\"https://nsearchives.nseindia.com/archives/com/cli/CO_oi_tm_limit_09-JUL-2026.lst\",\"https://nsearchives.nseindia.com/content/equities/APPSEC_COLLVAL_09072026.csv\",\"https://nsearchives.nseindia.com/archives/fo/mf_haircut/MF_VAR_09072026.csv\",\"https://nsearchives.nseindia.com/content/com/BhavCopy_NSE_CO_0_0_0_20260709_F_0000.csv.zip\",\"https://nsearchives.nseindia.com/content/trdops/CO_BC09072026.DAT\",\"https://nsearchives.nseindia.com/content/com/NSE_COM_contract_09072026.csv.gz\"]&type=Daily"
+      ],
+      "source_files": [
+        "/mnt/data/9f0059c0-638e-4d9e-832f-5583c06ef0a0.zip!HAR Last/www.nseindia.com.har",
+        "/mnt/data/c77038c1-77af-4143-8423-d722cb2575f0.zip!www.nseindia.com.har",
+        "/mnt/data/ec3ea3b5-ec53-42f8-8ac3-e0b6b4e24a81.zip!HAR 107 7AM last ++/www.nseindia.com.har"
+      ],
+      "first_seen_index": 230,
+      "notes": []
+    }
+  ]
+}
