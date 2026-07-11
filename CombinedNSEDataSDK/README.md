@@ -122,3 +122,17 @@ python tools/generate_models.py response_samples_new \
   --schemas schemas_new \
   --diff-against schemas
 ```
+
+
+## Version 1.5 — Endpoint Intelligence Engine
+
+Build an operational profile for every discovered endpoint:
+
+```bash
+python tools/build_endpoint_intelligence.py \
+  docs/discovery_3_hars/endpoint_registry.json \
+  /path/to/capture.har /path/to/capture.zip \
+  --output endpoint_intelligence
+```
+
+The engine records stability, success rate, schema variants, observed header names, cookie/referer requirements, latency percentiles, response size, parameter likelihood, cache cadence, and retry/session policies. Sensitive header values are never persisted.

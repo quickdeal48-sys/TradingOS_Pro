@@ -23,3 +23,5 @@ __all__ = [
 __version__ = "1.1.0"
 
 from .discovery import EndpointDiscoveryEngine, DiscoverySummary, EndpointRecord
+
+from .intelligence import EndpointIntelligence, IntelligenceReport, build_intelligence, write_intelligence

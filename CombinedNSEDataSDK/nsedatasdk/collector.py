@@ -1,0 +1,162 @@
+from __future__ import annotations
+
+import json
+from dataclasses import dataclass
+from datetime import UTC, datetime
+from pathlib import Path
+from typing import Any
+
+from .client import HTTPClient
+from .collector_config import CollectorConfig
+from .storage import StorageManager
+
+
+@dataclass(slots=True)
+class CollectionResult:
+    endpoint: str
+    success: bool
+    payload_path: Path | None = None
+    metadata_path: Path | None = None
+    error: str | None = None
+
+
+class IntelligenceDrivenCollector:
+    """Collector driven by endpoint_intelligence.json."""
+
+    def __init__(
+        self,
+        http: HTTPClient,
+        collector_config: CollectorConfig | None = None,
+        intelligence_path: str | Path | None = None,
+    ) -> None:
+
+        self.http = http
+        self.config = collector_config or CollectorConfig()
+        self.storage = StorageManager(self.config)
+
+        if intelligence_path is None:
+            intelligence_path = (
+                Path(__file__).resolve().parent.parent
+                / "docs"
+                / "endpoint_intelligence"
+                / "endpoint_intelligence.json"
+            )
+
+        self.intelligence_path = Path(intelligence_path)
+        self.intelligence = self._load_intelligence()
+
+    def _load_intelligence(self) -> dict[str, Any]:
+
+        if not self.intelligence_path.exists():
+            raise FileNotFoundError(
+                f"Endpoint intelligence file not found: "
+                f"{self.intelligence_path}"
+            )
+
+        data = json.loads(
+            self.intelligence_path.read_text(
+                encoding="utf-8"
+            )
+        )
+
+        if not isinstance(data, dict):
+            raise ValueError(
+                "endpoint_intelligence.json must contain a JSON object"
+            )
+
+        if "endpoints" not in data:
+            raise ValueError(
+                "endpoint_intelligence.json has no 'endpoints' key"
+            )
+
+        if not isinstance(data["endpoints"], list):
+            raise ValueError(
+                "'endpoints' must be a list"
+            )
+
+        return data
+
+    @property
+    def endpoints(self) -> list[dict[str, Any]]:
+        return self.intelligence["endpoints"]
+
+    def find_endpoint(
+        self,
+        endpoint: str,
+    ) -> dict[str, Any] | None:
+
+        for item in self.endpoints:
+            if item.get("path") == endpoint:
+                return item
+
+        return None
+
+    def collect_endpoint(
+        self,
+        endpoint: str,
+        params: dict[str, Any] | None = None,
+        *,
+        use_cache: bool | None = None,
+    ) -> CollectionResult:
+
+        endpoint_info = self.find_endpoint(endpoint)
+
+        if endpoint_info is None:
+            return CollectionResult(
+                endpoint=endpoint,
+                success=False,
+                error="Endpoint not found in endpoint intelligence",
+            )
+
+        request_params = dict(params or {})
+
+        try:
+            payload = self.http.json(
+                endpoint,
+                request_params or None,
+                use_cache=use_cache,
+            )
+
+            metadata = {
+                "endpoint": endpoint,
+                "parameters": request_params,
+                "category": endpoint_info.get("category"),
+                "stability_label": endpoint_info.get(
+                    "stability_label"
+                ),
+                "stability_score": endpoint_info.get(
+                    "stability_score"
+                ),
+                "cache_ttl_seconds": endpoint_info.get(
+                    "cache_ttl_seconds"
+                ),
+                "cadence": endpoint_info.get("cadence"),
+                "response_model_hint": endpoint_info.get(
+                    "response_model_hint"
+                ),
+                "collected_at_utc": datetime.now(
+                    UTC
+                ).isoformat(),
+                "validation_status": "not_run",
+            }
+
+            storage_result = self.storage.save_payload(
+                endpoint=endpoint,
+                payload=payload,
+                metadata=metadata,
+            )
+
+            return CollectionResult(
+                endpoint=endpoint,
+                success=True,
+                payload_path=storage_result.payload_path,
+                metadata_path=storage_result.metadata_path,
+            )
+
+        except Exception as exc:
+            return CollectionResult(
+                endpoint=endpoint,
+                success=False,
+                error=f"{type(exc).__name__}: {exc}",
+            )
+

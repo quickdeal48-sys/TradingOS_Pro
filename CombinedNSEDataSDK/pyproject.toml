@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "nsedatasdk"
-version = "1.4.0"
+version = "1.5.0"
 description = "Combined NSE India data SDK generated from three captured HAR datasets"
 readme = "README.md"
 requires-python = ">=3.10"

@@ -33,3 +33,17 @@ downloads/
 
 # Windows
 Thumbs.db
+
+# NSE SDK backups
+CombinedNSEDataSDK_before_phase1_*/
+CombinedNSEDataSDK_v*_backup/
+
+# Runtime data
+data/
+
+# Local endpoint exports
+/endpoint_intelligence/
+
+# ZIP archives
+*.zip
+
