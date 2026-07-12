@@ -3,6 +3,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 
 from .collector import IntelligenceDrivenCollector
+from .logging_utils import get_logger
 
 
 @dataclass(slots=True)
@@ -45,6 +46,9 @@ class CollectionScheduler:
         self.config = config or SchedulerConfig()
 
 
+        self.logger = get_logger("scheduler")
+
+
         import time
 
 
@@ -62,9 +66,8 @@ class CollectionScheduler:
 
         import time
 
-        print("Starting scheduler...")
-        print("Press Ctrl+C to stop.")
-        print()
+        self.logger.info("Starting scheduler")
+        self.logger.info("Press Ctrl+C to stop")
 
         try:
 
@@ -74,8 +77,9 @@ class CollectionScheduler:
                     "%Y-%m-%d %H:%M:%S"
                 )
 
-                print(
-                    f"[{started}] Starting collection cycle"
+                self.logger.info(
+                    "Starting collection cycle at %s",
+                    started,
                 )
 
                 summary = self.collector.collect_once(
@@ -97,18 +101,19 @@ class CollectionScheduler:
                 )
 
 
-                print(
-                    f"Completed: "
-                    f"{summary.successful}/{summary.total} successful, "
-                    f"{summary.failed} failed "
-                    f"in {summary.duration_seconds:.2f}s"
+                self.logger.info(
+                    "Completed: %s/%s successful, %s failed in %.2fs",
+                    summary.successful,
+                    summary.total,
+                    summary.failed,
+                    summary.duration_seconds,
                 )
 
-                print(
-                    f"Sleeping {self.config.interval_seconds} seconds..."
+                self.logger.info(
+                    "Sleeping %.1f seconds",
+                    self.config.interval_seconds,
                 )
 
-                print()
 
                 time.sleep(
                     self.config.interval_seconds
@@ -117,13 +122,35 @@ class CollectionScheduler:
         except KeyboardInterrupt:
 
             print()
-            print("Scheduler stopped by user.")
+
+            self.logger.info(
+                "Scheduler stopped by user"
+            )
 
     def print_statistics(self) -> None:
 
         import time
 
         runtime = time.time() - self.statistics.started_at
+        runtime_seconds = int(runtime)
+
+        hours = runtime_seconds // 3600
+        minutes = (runtime_seconds % 3600) // 60
+        seconds = runtime_seconds % 60
+
+        if hours:
+            runtime_text = (
+                f"{hours}h {minutes:02d}m {seconds:02d}s"
+            )
+        elif minutes:
+            runtime_text = (
+                f"{minutes}m {seconds:02d}s"
+            )
+        else:
+            runtime_text = (
+                f"{seconds}s"
+            )
+
 
         success_rate = (
             100.0 * self.statistics.successful
@@ -143,8 +170,7 @@ class CollectionScheduler:
         print("=" * 60)
         print("NSE SDK Runtime Statistics")
         print("=" * 60)
-
-        print(f"Runtime          : {runtime:.1f} sec")
+        print(f"Runtime          : {runtime_text}")
         print(f"Cycles           : {self.statistics.cycles}")
         print(f"Requests         : {self.statistics.requests}")
         print(f"Successful       : {self.statistics.successful}")
