@@ -48,8 +48,7 @@ class CollectionScheduler:
 
         self.logger = get_logger("scheduler")
 
-        self.next_run: dict[str, float] = {}
-
+        self.next_run_time: dict[str, float] = {}
 
         import time
 
@@ -64,7 +63,7 @@ class CollectionScheduler:
         now: float,
     ) -> bool:
 
-        next_allowed = self.next_run.get(endpoint)
+        next_allowed = self.next_run_time.get(endpoint)
 
         if next_allowed is None:
             return True
@@ -78,9 +77,71 @@ class CollectionScheduler:
         now: float,
     ) -> None:
 
-        self.next_run[endpoint] = (
+        self.next_run_time[endpoint] = (
             now + interval_seconds
         )
+
+    def _get_runnable_endpoints(
+        self,
+        endpoints: list[str] | None,
+        now: float,
+    ) -> list[str]:
+
+        endpoint_list = (
+            endpoints
+            if endpoints is not None
+            else [
+                item["path"]
+                for item in self.collector.endpoints
+            ]
+        )
+
+        runnable: list[str] = []
+
+        for endpoint in endpoint_list:
+
+            if self.should_collect(
+                endpoint,
+                now,
+            ):
+                runnable.append(endpoint)
+            else:
+                remaining = (
+                    self.next_run_time[endpoint]
+                    - now
+                )
+
+                self.logger.debug(
+                    "Skipping %s (next run in %.1fs)",
+                    endpoint,
+                    remaining,
+                )
+
+        return runnable
+
+    def _get_endpoint_ttl(
+        self,
+        endpoint: str,
+    ) -> float:
+
+        info = self.collector.find_endpoint(
+            endpoint,
+        )
+
+        if info is None:
+            return self.config.interval_seconds
+
+        ttl = info.get(
+            "cache_ttl_seconds",
+        )
+
+        if ttl is None:
+            return self.config.interval_seconds
+
+        try:
+            return float(ttl)
+        except (TypeError, ValueError):
+            return self.config.interval_seconds
 
     def run(
         self,
@@ -109,24 +170,10 @@ class CollectionScheduler:
 
                 now = time.time()
 
-                endpoint_list = (
-                    endpoints
-                    if endpoints is not None
-                    else [
-                        item["path"]
-                        for item in self.collector.endpoints
-                    ]
+                runnable = self._get_runnable_endpoints(
+                    endpoints,
+                    now,
                 )
-
-                runnable: list[str] = []
-
-                for endpoint in endpoint_list:
-
-                    if self.should_collect(
-                        endpoint,
-                        now,
-                    ):
-                        runnable.append(endpoint)
 
                 summary = self.collector.collect_once(
                     endpoints=runnable,
@@ -137,7 +184,9 @@ class CollectionScheduler:
 
                     self.schedule_next_run(
                         endpoint,
-                        self.config.interval_seconds,
+                        self._get_endpoint_ttl(
+                            endpoint,
+                        ),
                         now,
                     )
 
