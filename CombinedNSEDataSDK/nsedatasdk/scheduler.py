@@ -48,6 +48,8 @@ class CollectionScheduler:
 
         self.logger = get_logger("scheduler")
 
+        self.next_run: dict[str, float] = {}
+
 
         import time
 
@@ -56,6 +58,29 @@ class CollectionScheduler:
             started_at=time.time(),
         )
 
+    def should_collect(
+        self,
+        endpoint: str,
+        now: float,
+    ) -> bool:
+
+        next_allowed = self.next_run.get(endpoint)
+
+        if next_allowed is None:
+            return True
+
+        return now >= next_allowed
+
+    def schedule_next_run(
+        self,
+        endpoint: str,
+        interval_seconds: float,
+        now: float,
+    ) -> None:
+
+        self.next_run[endpoint] = (
+            now + interval_seconds
+        )
 
     def run(
         self,
@@ -82,10 +107,39 @@ class CollectionScheduler:
                     started,
                 )
 
+                now = time.time()
+
+                endpoint_list = (
+                    endpoints
+                    if endpoints is not None
+                    else [
+                        item["path"]
+                        for item in self.collector.endpoints
+                    ]
+                )
+
+                runnable: list[str] = []
+
+                for endpoint in endpoint_list:
+
+                    if self.should_collect(
+                        endpoint,
+                        now,
+                    ):
+                        runnable.append(endpoint)
+
                 summary = self.collector.collect_once(
-                    endpoints=endpoints,
+                    endpoints=runnable,
                     use_cache=use_cache,
                 )
+
+                for endpoint in runnable:
+
+                    self.schedule_next_run(
+                        endpoint,
+                        self.config.interval_seconds,
+                        now,
+                    )
 
                 self.statistics.cycles += 1
                 self.statistics.requests += summary.total
@@ -99,7 +153,6 @@ class CollectionScheduler:
                 self.statistics.total_cycle_time += (
                     summary.duration_seconds
                 )
-
 
                 self.logger.info(
                     "Completed: %s/%s successful, %s failed in %.2fs",
