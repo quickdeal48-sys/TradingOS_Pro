@@ -38,12 +38,14 @@ class IntelligenceDrivenCollector:
         http: HTTPClient,
         collector_config: CollectorConfig | None = None,
         intelligence_path: str | Path | None = None,
+        processor: Any | None = None,
     ) -> None:
 
         self.http = http
         self.config = collector_config or CollectorConfig()
         self.storage = StorageManager(self.config)
         self.parameter_resolver = ParameterResolver({})
+        self.processor = processor
 
 
         if intelligence_path is None:

@@ -4,8 +4,9 @@ Market Status Information Asset loader.
 
 from __future__ import annotations
 
+from datetime import datetime
+from decimal import Decimal
 import logging
-
 from typing import Any
 
 from nsedatasdk.generated_models.marketstatus import (
@@ -15,6 +16,44 @@ from nsedatasdk.generated_models.marketstatus import (
 from .base import BaseLoader
 
 logger = logging.getLogger(__name__)
+
+
+def to_decimal(value: Any) -> Decimal | None:
+    """
+    Convert NSE numeric values to Decimal.
+    """
+
+    if value in ("", None):
+        return None
+
+    return Decimal(str(value))
+
+
+def to_datetime(value: Any) -> datetime | None:
+    """
+    Convert NSE date/time strings to datetime.
+    """
+
+    if value in ("", None):
+        return None
+
+    formats = (
+        "%d-%b-%Y %H:%M",
+        "%d-%b-%Y",
+    )
+
+    for fmt in formats:
+        try:
+            return datetime.strptime(str(value), fmt)
+        except ValueError:
+            pass
+
+    logger.warning(
+        "Unable to parse datetime value: %r",
+        value,
+    )
+
+    return None
 
 
 class MarketStatusLoader(BaseLoader):
@@ -33,12 +72,6 @@ class MarketStatusLoader(BaseLoader):
         payload: dict[str, Any],
         metadata: dict[str, Any],
     ) -> list[dict[str, Any]]:
-        """
-        Validate Market Status payload.
-
-        Transformation into database rows
-        will be implemented next.
-        """
 
         model = MarketStatusResponse.model_validate(payload)
 
@@ -47,7 +80,7 @@ class MarketStatusLoader(BaseLoader):
             len(model.market_state),
         )
 
-        rows = []
+        rows: list[dict[str, Any]] = []
 
         for state in model.market_state:
 
@@ -57,12 +90,12 @@ class MarketStatusLoader(BaseLoader):
                     "market_index": state.index,
                     "market_status": state.market_status,
                     "market_status_message": state.market_status_message,
-                    "trade_date": state.trade_date,
-                    "last": state.last,
-                    "variation": state.variation,
-                    "percent_change": state.percent_change,
+                    "trade_date": to_datetime(state.trade_date),
+                    "last": to_decimal(state.last),
+                    "variation": to_decimal(state.variation),
+                    "percent_change": to_decimal(state.percent_change),
                     "underlying": state.underlying,
-                    "updated_time": state.updated_time,
+                    "updated_time": to_datetime(state.updated_time),
                     "expiry_date": state.expiry_date,
                 }
             )
