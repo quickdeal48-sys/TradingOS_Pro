@@ -232,9 +232,14 @@ def generate_pydantic_module(schema: SchemaNode, root_name: str, module_doc: str
         "from __future__ import annotations\n\n"
         "from datetime import date, datetime\n"
         "from typing import Any\n\n"
-        "from pydantic import BaseModel, ConfigDict, Field, RootModel\n\n"
+        "from pydantic import BaseModel, ConfigDict, Field, RootModel, field_validator\n"
+        "from nsedatasdk.utils.datetime_parser import (\n"
+        "    parse_nse_date,\n"
+        "    parse_nse_datetime,\n"
+        ")\n\n"
         f"\"\"\"{module_doc}\"\"\"\n\n"
     )
+
     # Child classes must appear before parents that reference them.
     return header + "\n\n".join(reversed(models)) + "\n"
 
