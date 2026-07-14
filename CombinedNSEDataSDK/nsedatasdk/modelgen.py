@@ -188,16 +188,50 @@ def _pydantic_type(node: SchemaNode, nested_name: str, models: list[str], seen: 
         if class_name not in seen:
             seen.add(class_name)
             fields = []
+            validators = []
+
             for raw_key, child in node.properties.items():
                 field_name = snake_case(raw_key)
                 child_name = class_name + pascal_case(raw_key)
                 child_type = _pydantic_type(child, child_name, models, seen)
+
+
+                base_type = child_type.replace(" | None", "")
+
+
+                if "datetime" in base_type:
+                    validators.append(
+                        (
+                            field_name,
+                            "parse_nse_datetime",
+                        )
+                    )
+                elif "date" in base_type:
+                    validators.append(
+                        (
+                            field_name,
+                            "parse_nse_date",
+                        )
+                    )
+
                 nullable = child.nullable or child.optional
                 annotation = f"{child_type} | None" if nullable and "None" not in child_type else child_type
                 default = " = None" if nullable else ""
                 alias = f", alias={raw_key!r}" if field_name != raw_key else ""
                 fields.append(f"    {field_name}: {annotation} = Field({default[3:] if default else '...'}{alias})")
             body = "\n".join(fields) if fields else "    pass"
+
+            if validators:
+                body += "\n\n"
+
+                for field_name, parser_name in validators:
+                    body += (
+                        f"    @field_validator({field_name!r}, mode='before')\n"
+                        f"    @classmethod\n"
+                        f"    def _parse_{field_name}(cls, v):\n"
+                        f"        return {parser_name}(v)\n\n"
+                    )
+
             models.append(f"class {class_name}(BaseModel):\n    model_config = ConfigDict(populate_by_name=True, extra='allow')\n{body}\n")
         typ = class_name
     elif "array" in kinds:

@@ -35,6 +35,15 @@ def parse_nse_datetime(value: Any) -> datetime | None:
         except ValueError:
             pass
 
+    # Accept date-only values as midnight.
+
+    for fmt in NSE_DATE_FORMATS:
+        try:
+            return datetime.strptime(str(value), fmt)
+        except ValueError:
+            pass
+
+
     try:
         return datetime.fromisoformat(
             str(value).replace("Z", "+00:00")

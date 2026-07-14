@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import gzip
 import json
 import sys
 from pathlib import Path
@@ -21,19 +22,51 @@ def collect_samples(path: Path) -> dict[str, list[object]]:
     if path.is_file():
         files = [path]
     else:
-        files = sorted(path.rglob("*.json"))
+        files = [
+            f
+            for f in sorted(path.rglob("*"))
+            if (
+                f.suffix in (".json", ".gz")
+                and not f.name.endswith(".meta.json")
+            )
+        ]
+
     grouped: dict[str, list[object]] = {}
     for file in files:
         try:
-            payload = json.loads(file.read_text(encoding="utf-8"))
+            if file.suffix == ".gz":
+                with gzip.open(file, "rt", encoding="utf-8") as fp:
+                    payload = json.load(fp)
+            else:
+                payload = json.loads(
+                    file.read_text(encoding="utf-8")
+                )
         except Exception:
             continue
+
         endpoint = None
         data = payload
+
+
+        # Skip collector status files.
+        if (
+            isinstance(payload, dict)
+            and payload.get("status") == "ok"
+            and "endpoint" in payload
+            and "marketState" not in payload
+        ):
+            continue
+
         if isinstance(payload, dict) and "_meta" in payload and "data" in payload:
             endpoint = payload.get("_meta", {}).get("path")
             data = payload["data"]
-        endpoint = endpoint or f"/api/{file.stem}"
+
+        if endpoint is None:
+            if "api_marketStatus" in str(file):
+                endpoint = "/api/marketStatus"
+            else:
+                endpoint = f"/api/{file.stem}"
+
         grouped.setdefault(endpoint, []).append(data)
     return grouped
 

@@ -37,6 +37,10 @@ def to_datetime(value: Any) -> datetime | None:
     if value in ("", None):
         return None
 
+    if isinstance(value, datetime):
+        return value
+
+
     formats = (
         "%d-%b-%Y %H:%M",
         "%d-%b-%Y",
